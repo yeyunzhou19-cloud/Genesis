@@ -2,6 +2,12 @@
 
 研究固定参数规模下，增加内部计算步数能否改善推理表现。实验覆盖前缀奇偶性、延迟复制、关联检索和连续学习。
 
+## S11 历史反馈与记忆更新策略
+
+[实验报告](experiments/s11/README.md) · [配对比较](experiments/s11/paired.csv) · [汇总](experiments/s11/summary.csv)
+
+二值实验中，保留历史比每轮重置提高 5.98 个百分点，比四次滑动窗口高 0.49 个百分点。四分类及三跳查询尚未显示对一致表决的优势。校验与实际反馈可靠性相反时，准确率降到 30.25%。
+
 ## S10 持续校验与可逆写回
 
 [实验报告](experiments/s10/README.md) · [复测结果](experiments/s10/holdout-summary.csv) · [逐轮记录](experiments/s10/holdout-rounds.csv)
