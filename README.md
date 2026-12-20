@@ -2,6 +2,12 @@
 
 研究固定参数规模下，增加内部计算步数能否改善推理表现。实验覆盖前缀奇偶性、延迟复制、关联检索和连续学习。
 
+## S12 延迟抽查与记忆回滚
+
+[实验报告](experiments/s12/README.md) · [复测汇总](experiments/s12/holdout-summary.csv) · [报警情况](experiments/s12/holdout-alarms.csv)
+
+100 轮二值实验中，独立抽查有助于纠正反向反馈。固定事实下累计抽查投票优于报警反转加回滚。抽查和业务同步失真时，检测器无法识别故障。
+
 ## S11 历史反馈与记忆更新策略
 
 [实验报告](experiments/s11/README.md) · [配对比较](experiments/s11/paired.csv) · [汇总](experiments/s11/summary.csv)
