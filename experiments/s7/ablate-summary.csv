@@ -1,0 +1,5 @@
+policy,task,condition,correct_pct,exact_pct,min_pct,max_pct
+compact,0,clean,99.5365,98.1458,94.375,100.0
+compact,0,repeat,97.1823,89.0,72.8125,100.0
+compact,1,clean,99.5365,98.1458,94.375,100.0
+compact,1,repeat,97.1823,89.0,72.8125,100.0

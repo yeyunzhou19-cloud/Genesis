@@ -2,6 +2,12 @@
 
 研究固定参数规模下，增加内部计算步数能否改善推理表现。实验覆盖前缀奇偶性、延迟复制、关联检索和连续学习。
 
+## S7 裁剪、陌生键与持续学习
+
+[结论](experiments/s7/README.md) · [方法](experiments/s7/METHODS.md) · [联合测试](experiments/s7/combined-summary.csv)
+
+五种子等回放预算下，学习型选题未超过随机回放。任务切换时加入干扰训练后，连续干扰下的新题全对率达到 89.71%。陌生键寻址和选择性保留使用独立模块，尚未并入联合模型。
+
 ## S6 联合记忆与干扰
 
 [实验结果](experiments/s6/README.md) · [复现方法](experiments/s6/METHODS.md) · [逐种子数据](experiments/s6/scores.csv) · [追加复核](experiments/s6/confirmation.csv)
