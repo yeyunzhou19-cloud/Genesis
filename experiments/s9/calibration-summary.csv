@@ -1,0 +1,15 @@
+case,model,original,retained_accuracy,brier,ece_pct
+standard,margin,67.8107,73.8981,0.23841,17.624
+standard,learned,67.8107,74.0234,0.19459,1.911
+stable,margin,81.1066,83.2609,0.15695,8.221
+stable,learned,81.1066,83.4546,0.17219,12.053
+shift,margin,56.7792,66.0116,0.30478,28.379
+shift,learned,56.7792,66.3184,0.21276,12.271
+stale,margin,55.0092,56.6309,0.35266,30.426
+stale,learned,55.0092,57.5684,0.26585,14.891
+bad_history,margin,67.8107,73.8981,0.23841,17.624
+bad_history,learned,67.8107,74.0234,0.19459,1.911
+copied,margin,67.8107,73.8981,0.23841,17.624
+copied,learned,67.8107,74.0234,0.19459,1.911
+inverted,margin,67.8107,73.8981,0.23841,17.624
+inverted,learned,67.8107,74.0234,0.19459,1.911

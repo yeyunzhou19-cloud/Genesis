@@ -2,6 +2,12 @@
 
 研究固定参数规模下，增加内部计算步数能否改善推理表现。实验覆盖前缀奇偶性、延迟复制、关联检索和连续学习。
 
+## S9 选择性复查和记忆写回
+
+[实验结论](experiments/s9/README.md) · [实验协议](experiments/s9/METHODS.md) · [写回汇总](experiments/s9/writeback-summary.csv) · [追加复核](experiments/s9/controls-summary.csv)
+
+在每库复查四分之一记录的预算下，标准组准确率从 67.81% 升至 78.12%。按低置信度排序也达到 77.96%。追加测试表明，反馈在校验后反向时，自动写回仍会损害记忆。
+
 ## S8 来源变化与旧答案重评
 
 [结论](experiments/s8/README.md) · [评估协议](experiments/s8/METHODS.md) · [随机时点切换](experiments/s8/random-summary.csv)
