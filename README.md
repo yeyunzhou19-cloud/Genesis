@@ -2,6 +2,12 @@
 
 研究固定参数规模下，增加内部计算步数能否改善推理表现。实验覆盖前缀奇偶性、延迟复制、关联检索和连续学习。
 
+## S13 自适应记忆和架构审计
+
+[实验报告](experiments/s13/README.md) · [新样本汇总](experiments/s13/fresh-summary.csv) · [S1–S13 架构审计](experiments/s13/ARCHITECTURE.md)
+
+稳定库以累计投票领先，快变库以最新抽查领先。混合库中平票取新达到 76.11%，学习选择为 74.98%。下一步优先验证陌生键寻址和版本化更新的组合。
+
 ## S12 延迟抽查与记忆回滚
 
 [实验报告](experiments/s12/README.md) · [复测汇总](experiments/s12/holdout-summary.csv) · [报警情况](experiments/s12/holdout-alarms.csv)
