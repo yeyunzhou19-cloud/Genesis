@@ -2,6 +2,12 @@
 
 研究固定参数规模下，增加内部计算步数能否改善推理表现。当前实验使用小型神经网络完成 16 位前缀奇偶性任务。每个位置都要判断从开头到当前位置出现的负数个数是否为奇数。
 
+## S3 记忆与读出实验
+
+[结果与复现](experiments/s3/README.md) · [汇总](experiments/s3/summary.csv) · [逐位置诊断](experiments/s3/positions.csv)
+
+比较 CTM、完整 CMM 与关闭长期记忆槽的 CMM，分开评估整题输入与顺序输入。
+
 ## S2 独立训练对照
 
 [实验结论与复现方法](experiments/s2/README.md) · [10 组汇总](experiments/s2/summary.csv) · [90 条读出记录](experiments/s2/scores.csv) · [CTM、CMM 与第三方项目核对](experiments/s2/REUSE.md)
