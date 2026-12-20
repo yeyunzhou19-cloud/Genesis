@@ -2,6 +2,12 @@
 
 研究固定参数规模下，增加内部计算步数能否改善推理表现。实验覆盖前缀奇偶性、延迟复制、关联检索和连续学习。
 
+## S10 持续校验与可逆写回
+
+[实验报告](experiments/s10/README.md) · [复测结果](experiments/s10/holdout-summary.csv) · [逐轮记录](experiments/s10/holdout-rounds.csv)
+
+冻结参数连续更新 12 轮。双路反馈同时反向时，复测中只采纳一致意见的准确率为 30.55%，分组回滚加暂停写入为 67.61%，保留旧值为 68.02%。
+
 ## S9 选择性复查和记忆写回
 
 [实验结论](experiments/s9/README.md) · [实验协议](experiments/s9/METHODS.md) · [写回汇总](experiments/s9/writeback-summary.csv) · [追加复核](experiments/s9/controls-summary.csv)
