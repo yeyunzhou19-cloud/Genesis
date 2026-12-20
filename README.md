@@ -2,6 +2,12 @@
 
 研究固定参数规模下，增加内部计算步数能否改善推理表现。实验覆盖前缀奇偶性、延迟复制、关联检索和连续学习。
 
+## S5 延迟、检索与回放
+
+[实验结果](experiments/s5/README.md) · [复现协议](experiments/s5/METHODS.md) · [汇总数据](experiments/s5/summary.csv)
+
+加入旧题回放后，原复制任务全对率达到 99.84%，CMM 平衡题检索为 55.73%。独立四槽记忆的全组合对照达到 92.50% 单键准确率，尚未与 CMM 联合训练。
+
 ## S4 记忆与长度泛化
 
 [结果与决策](experiments/s4/README.md) · [复现方法](experiments/s4/METHODS.md) · [训练稳定性复核](experiments/s4/controls.csv)
