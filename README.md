@@ -2,6 +2,12 @@
 
 研究固定参数规模下，增加内部计算步数能否改善推理表现。当前实验使用小型神经网络完成 16 位前缀奇偶性任务。每个位置都要判断从开头到当前位置出现的负数个数是否为奇数。
 
+## S2 独立训练对照
+
+[实验结论与复现方法](experiments/s2/README.md) · [10 组汇总](experiments/s2/summary.csv) · [90 条读出记录](experiments/s2/scores.csv) · [CTM、CMM 与第三方项目核对](experiments/s2/REUSE.md)
+
+在三个种子下分别训练 8、16、32 步的 CTM 和 LSTM，使用单独划分的测试集，同时比较相同更新次数与相同累计内部步数。
+
 ## S1 与 S1.1
 
 在 [S1 基线](experiments/s1/README.md) 中，CTM 和 LSTM 均按 8 个内部步训练。随后[固定六组权重](experiments/s1/实验说明.md)，在同一批 2,048 条留出序列上把推理延长到 32 步。下表为三个种子的平均逐位准确率。
@@ -25,6 +31,6 @@ python verify.py
 python depth.py
 ```
 
-[逐步结果](experiments/s1/depth.csv)共 192 行。复跑会重写该 CSV。下一轮计划独立训练 8、16、32 步模型，分别比较相同更新次数和相同总内部步数下的整题正确率。
+[逐步结果](experiments/s1/depth.csv)共 192 行。复跑会重写该 CSV。
 
 项目原创代码沿用根目录 MIT 许可证。[上游代码](experiments/s1/upstream/)保留其 [Apache 2.0 许可证](experiments/s1/upstream/LICENSE)。
