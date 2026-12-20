@@ -2,6 +2,12 @@
 
 研究固定参数规模下，增加内部计算步数能否改善推理表现。实验覆盖前缀奇偶性、延迟复制、关联检索和连续学习。
 
+## S6 联合记忆与干扰
+
+[实验结果](experiments/s6/README.md) · [复现方法](experiments/s6/METHODS.md) · [逐种子数据](experiments/s6/scores.csv) · [追加复核](experiments/s6/confirmation.csv)
+
+CMM 与八槽模块联合训练，主测试四键全对率为 84.06%。另做重复干扰训练后，在剩余 60 种排列上的压力测试全对率从 10.44% 升至 83.96%。任务切换与回放独立测试。
+
 ## S5 延迟、检索与回放
 
 [实验结果](experiments/s5/README.md) · [复现协议](experiments/s5/METHODS.md) · [汇总数据](experiments/s5/summary.csv)
