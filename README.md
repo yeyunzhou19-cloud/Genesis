@@ -2,6 +2,12 @@
 
 研究固定参数规模下，增加内部计算步数能否改善推理表现。实验覆盖前缀奇偶性、延迟复制、关联检索和连续学习。
 
+## S8 来源变化与旧答案重评
+
+[结论](experiments/s8/README.md) · [评估协议](experiments/s8/METHODS.md) · [随机时点切换](experiments/s8/random-summary.csv)
+
+使用 S7 地址投影和 CMM 可信度评分。随机切换后十六轮内，即时反馈下 CMM 为 85.70%，指数加权为 85.86%。无新反馈时保留旧信任记录会导致误判。
+
 ## S7 裁剪、陌生键与持续学习
 
 [结论](experiments/s7/README.md) · [方法](experiments/s7/METHODS.md) · [联合测试](experiments/s7/combined-summary.csv)
