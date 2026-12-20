@@ -1,0 +1,5 @@
+Using neuron select type: random
+Synch representation size action: 528
+Synch representation size out: 528
+smoke_ctm_42 5719714
+{"step": 1, "train_batch_loss": 0.692763090133667, "norm": 0.03156689926981926, "seconds": 56.13848022000002, "rss_kib": 847064}

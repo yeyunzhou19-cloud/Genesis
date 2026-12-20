@@ -1,0 +1,30 @@
+# Genesis
+
+研究固定参数规模下，增加内部计算步数能否改善推理表现。当前实验使用小型神经网络完成 16 位前缀奇偶性任务。每个位置都要判断从开头到当前位置出现的负数个数是否为奇数。
+
+## S1 与 S1.1
+
+在 [S1 基线](experiments/s1/README.md) 中，CTM 和 LSTM 均按 8 个内部步训练。随后[固定六组权重](experiments/s1/实验说明.md)，在同一批 2,048 条留出序列上把推理延长到 32 步。下表为三个种子的平均逐位准确率。
+
+| 模型 | 第 8 步 | 第 16 步 | 第 32 步 |
+|---|---:|---:|---:|
+| CTM | 69.43% | 58.74% | 55.52% |
+| LSTM | 65.89% | 61.15% | 59.99% |
+
+两组模型末四位的准确率均接近随机猜测。直接延长推理没有改善完整序列的求解表现。这项试验没有测试语言能力或递归自我改进。
+
+## 复核
+
+使用 Linux 与 Python 3.12，按 [环境说明](experiments/s1/README.md) 安装依赖。在仓库根目录执行以下命令。
+
+```bash
+cd experiments/s1
+sha256sum -c SHA256SUMS
+sha256sum -c SHA256SUMS.depth
+python verify.py
+python depth.py
+```
+
+[逐步结果](experiments/s1/depth.csv)共 192 行。复跑会重写该 CSV。下一轮计划独立训练 8、16、32 步模型，分别比较相同更新次数和相同总内部步数下的整题正确率。
+
+项目原创代码沿用根目录 MIT 许可证。[上游代码](experiments/s1/upstream/)保留其 [Apache 2.0 许可证](experiments/s1/upstream/LICENSE)。

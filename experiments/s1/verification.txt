@@ -1,0 +1,21 @@
+Using neuron select type: random
+Synch representation size action: 78
+Synch representation size out: 78
+small_ctm_42 27358
+PASS small_ctm_42 3 0.69744873046875
+Using neuron select type: random
+Synch representation size action: 78
+Synch representation size out: 78
+small_ctm_43 27358
+PASS small_ctm_43 2 0.690948486328125
+Using neuron select type: random
+Synch representation size action: 78
+Synch representation size out: 78
+small_ctm_44 27358
+PASS small_ctm_44 2 0.718597412109375
+small_lstm_42 34880
+PASS small_lstm_42 1 0.64166259765625
+small_lstm_43 34880
+PASS small_lstm_43 0 0.657623291015625
+small_lstm_44 34880
+PASS small_lstm_44 0 0.67730712890625
