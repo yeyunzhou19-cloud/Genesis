@@ -2,6 +2,12 @@
 
 研究固定参数规模下，增加内部计算步数能否改善推理表现。实验覆盖前缀奇偶性、延迟复制、关联检索和连续学习。
 
+## S18 基础训练量与上下文对照
+
+[实验报告](experiments/s18/README.md) · [结果汇总](experiments/s18/summary.csv) · [训练曲线](experiments/s18/learning.png) · [生成样本](experiments/s18/samples.csv)
+
+在两本测试书上，约 100 万参数的 CTM 从 128 步训练到 5,000 步，已知汉字命中率从 0.28% 增至 7.12%。同样训练 5,000 步，将状态重置间隔从 12 字符延长到 64 字符仅提高 0.17 个百分点。GRU 达到 8.31%，五字前缀计数达到 9.69%。本轮没有改变每字符内部计算步数。
+
 ## S17 自适应计算步数
 
 [实验报告](experiments/s17/README.md) · [预测结果](experiments/s17/summary.csv) · [单线程计时](experiments/s17/timing-summary.csv) · [续写重复率](experiments/s17/repeat-summary.csv)
