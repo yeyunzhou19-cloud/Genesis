@@ -2,6 +2,12 @@
 
 研究固定参数规模下，增加内部计算步数能否改善推理表现。实验覆盖前缀奇偶性、延迟复制、关联检索和连续学习。
 
+## S22 两步训练与两步推理
+
+[实验报告](experiments/s22/README.md) · [两种预算的配对结果](experiments/s22/paired.csv) · [计时](experiments/s22/timing.csv)
+
+使用相同语料时，两步 CTM 在 12,955 个汉字位置上比单步少命中 1 个，GRU 少命中 56 个。限制有效内部更新次数时，两步模型只能读一半字符，命中率分别低 0.72 和 2.18 个百分点。本轮使用种子 42。
+
 ## S21 单步训练后的推理步数对照
 
 [实验报告](experiments/s21/README.md) · [覆盖率复核](experiments/s21/summary.csv) · [推理计时](experiments/s21/timing.csv)
