@@ -2,6 +2,12 @@
 
 研究固定参数规模下，增加内部计算步数能否改善推理表现。实验覆盖前缀奇偶性、延迟复制、关联检索和连续学习。
 
+## S19 同等训练量下的语料覆盖
+
+[实验报告](experiments/s19/README.md) · [配对结果](experiments/s19/summary.csv)
+
+五字前缀计数模型处理相同的 644 万个目标时，完整遍历比有放回抽样多覆盖约 237 万个位置。在《老残游记》和《平妖传》上，合并已知汉字命中率从 13.07% 提高到 13.82%。CTM 和 GRU 尚待验证。
+
 ## S18 基础训练量与上下文对照
 
 [实验报告](experiments/s18/README.md) · [结果汇总](experiments/s18/summary.csv) · [训练曲线](experiments/s18/learning.png) · [生成样本](experiments/s18/samples.csv)
