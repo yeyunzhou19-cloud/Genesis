@@ -1,0 +1,3 @@
+kind,ticks,step,mode,doc,bpc,accuracy,han_accuracy
+paired_counts,1,128,off,later,7.19061,23.3106,15.0329
+paired_counts,1,128,off,other,9.53982,10.7881,2.3654

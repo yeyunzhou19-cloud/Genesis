@@ -1,0 +1,58 @@
+[
+  {
+    "model": "ctm",
+    "ticks": 1,
+    "seed": 42,
+    "history": false,
+    "text": "行者道：「你你，不不不知，不知了。」行者道：「你你，不不不知，不知了。」"
+  },
+  {
+    "model": "ctm",
+    "ticks": 1,
+    "seed": 42,
+    "history": true,
+    "text": "行者道：「你你，不不不不不不不不不不不不不不不不不不不不不不不不不不不不"
+  },
+  {
+    "model": "ctm",
+    "ticks": 4,
+    "seed": 42,
+    "history": false,
+    "text": "行者道：「你這個妖精，不知他，不知他。」那怪物，不知他。」那怪物，不知他"
+  },
+  {
+    "model": "ctm",
+    "ticks": 4,
+    "seed": 42,
+    "history": true,
+    "text": "行者道：「你這個妖精，不知他，不知他，不知他，不知他，不知他，不知他，不"
+  },
+  {
+    "model": "cmm",
+    "ticks": 2,
+    "seed": 42,
+    "history": false,
+    "text": "行者道：「你不是那，不是那，不是那，不是那，不是那，不是那，不是那，不是"
+  },
+  {
+    "model": "cmm",
+    "ticks": 2,
+    "seed": 42,
+    "history": true,
+    "text": "行者道：「你不是那，不是那，不是那，不是那，不是那，不是那，不是那，不是"
+  },
+  {
+    "model": "transformer",
+    "ticks": 1,
+    "seed": 42,
+    "history": false,
+    "text": "行者道：「你，不知，不知，不知，不知，不知，不知，不知，不知，不知，不知"
+  },
+  {
+    "model": "transformer",
+    "ticks": 1,
+    "seed": 42,
+    "history": true,
+    "text": "行者道：「你，不知，不知，不知，不知，不知，不知，不知，不知，不知，不知"
+  }
+]

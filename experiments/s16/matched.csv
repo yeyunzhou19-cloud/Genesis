@@ -1,0 +1,5 @@
+kind,ticks,seed,step,mode,doc,n,hits,correct,bits,han_n,han_correct
+paired_counts,1,42,128,off,later,4691,0,1104,33720.04178633399,3795,575
+paired_counts,1,42,128,off,other,4403,0,476,41953.23963870894,3530,83
+paired_counts,1,43,128,off,later,4691,0,1083,33742.26777033933,3795,566
+paired_counts,1,43,128,off,other,4403,0,474,42054.392173991124,3530,84

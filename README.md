@@ -2,6 +2,12 @@
 
 研究固定参数规模下，增加内部计算步数能否改善推理表现。实验覆盖前缀奇偶性、延迟复制、关联检索和连续学习。
 
+## S16 中文语料与多步训练
+
+[实验报告](experiments/s16/README.md) · [结果汇总](experiments/s16/summary.csv) · [同窗口计数对照](experiments/s16/matched-summary.csv) · [续写](experiments/s16/samples.json)
+
+用《西游记》前 80 回作训练池。固定训练字符数时，四步 CTM 的同书下一字符命中率从一步的 18.64% 升至 20.68%。固定循环次数时，四步降至 15.92%。跨作品未见稳定提升。
+
 ## S15 百万参数字符语言模型
 
 [实验报告与复现](experiments/s15/README.md) · [按文档评分](experiments/s15/scores.csv) · [汉字复核](experiments/s15/chinese-summary.csv) · [续写样本](experiments/s15/samples.json)
