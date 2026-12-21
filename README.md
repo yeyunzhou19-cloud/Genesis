@@ -2,6 +2,12 @@
 
 研究固定参数规模下，增加内部计算步数能否改善推理表现。实验覆盖前缀奇偶性、延迟复制、关联检索和连续学习。
 
+## S17 自适应计算步数
+
+[实验报告](experiments/s17/README.md) · [预测结果](experiments/s17/summary.csv) · [单线程计时](experiments/s17/timing-summary.csv) · [续写重复率](experiments/s17/repeat-summary.csv)
+
+在混合步数 CTM 上，按预测收益分配计算没有稳定超过固定两步或随机分配。实测额外的提前读出与决策开销降低了单线程吞吐。
+
 ## S16 中文语料与多步训练
 
 [实验报告](experiments/s16/README.md) · [结果汇总](experiments/s16/summary.csv) · [同窗口计数对照](experiments/s16/matched-summary.csv) · [续写](experiments/s16/samples.json)
