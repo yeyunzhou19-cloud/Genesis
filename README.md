@@ -2,6 +2,12 @@
 
 研究固定参数规模下，增加内部计算步数能否改善推理表现。实验覆盖前缀奇偶性、延迟复制、关联检索和连续学习。
 
+## S25 按预测不确定性分配额外计算
+
+[实验报告](experiments/s25/README.md) · [配对结果](experiments/s25/paired.csv) · [计时](experiments/s25/timing.csv)
+
+每段 64 个字符共享 32 次额外更新。按预测熵或首选概率在线分配，未稳定超过随机或规则交替。按熵分配相对随机分配使 CTM 和 GRU 的耗时分别增加 28% 和 40%。
+
 ## S24 逐字符随机分配计算步数
 
 [实验报告](experiments/s24/README.md) · [结果](experiments/s24/pooled.csv) · [配对区间](experiments/s24/paired.csv)
