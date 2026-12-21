@@ -2,6 +2,12 @@
 
 研究固定参数规模下，增加内部计算步数能否改善推理表现。实验覆盖前缀奇偶性、延迟复制、关联检索和连续学习。
 
+## S14 陌生键检索与可逆记忆更新
+
+[实验报告](experiments/s14/README.md) · [复测汇总](experiments/s14/holdout-summary.csv) · [配对比较](experiments/s14/holdout-paired.csv)
+
+混合查询中，限制写入地址将即时错址改写率从 11.39% 降到 0.36%，即时覆盖率降到 70.58%。等待独立核验后重新寻址有利于稳定记录，事实快变时表现下降。
+
 ## S13 自适应记忆和架构审计
 
 [实验报告](experiments/s13/README.md) · [新样本汇总](experiments/s13/fresh-summary.csv) · [S1–S13 架构审计](experiments/s13/ARCHITECTURE.md)
