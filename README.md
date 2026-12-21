@@ -2,6 +2,12 @@
 
 研究固定参数规模下，增加内部计算步数能否改善推理表现。实验覆盖前缀奇偶性、延迟复制、关联检索和连续学习。
 
+## S23 混合步数训练
+
+[实验报告](experiments/s23/README.md) · [合并结果](experiments/s23/pooled.csv) · [推理计时](experiments/s23/timing.csv)
+
+按批次混合一步与两步训练后，同一份权重在两种固定步数下的汉字命中率接近。逐字交替相对固定一步，CTM 低 3.33～3.44 个百分点，GRU 低 0.36～0.51 个百分点。
+
 ## S22 两步训练与两步推理
 
 [实验报告](experiments/s22/README.md) · [两种预算的配对结果](experiments/s22/paired.csv) · [计时](experiments/s22/timing.csv)
