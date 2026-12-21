@@ -1,0 +1,44 @@
+[
+  {
+    "model": "ctm",
+    "seed": 42,
+    "prompt": "实验结果",
+    "cache": false,
+    "completion": "](contines/tree/2bdb6a4d9720aa501cdb9a4d"
+  },
+  {
+    "model": "ctm",
+    "seed": 42,
+    "prompt": "实验结果",
+    "cache": true,
+    "completion": "](contines/tree/2bdb6a4d9720aa501cdb6a4d"
+  },
+  {
+    "model": "cmm",
+    "seed": 42,
+    "prompt": "实验结果",
+    "cache": false,
+    "completion": "](summary.csv) · [追加训练](rrunes/summary.c"
+  },
+  {
+    "model": "cmm",
+    "seed": 42,
+    "prompt": "实验结果",
+    "cache": true,
+    "completion": "](summary.csv) · [追加训练](summary.csv) · ["
+  },
+  {
+    "model": "transformer",
+    "seed": 42,
+    "prompt": "实验结果",
+    "cache": false,
+    "completion": "。\n\n\n\n\n\n\n\n\n\n\n####### S\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+  },
+  {
+    "model": "transformer",
+    "seed": 42,
+    "prompt": "实验结果",
+    "cache": true,
+    "completion": "。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+  }
+]
