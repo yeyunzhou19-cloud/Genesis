@@ -2,6 +2,12 @@
 
 研究固定参数规模下，增加内部计算步数能否改善推理表现。实验覆盖前缀奇偶性、延迟复制、关联检索和连续学习。
 
+## S26 有限外部记忆与延迟纠错
+
+[实验报告](experiments/s26/README.md) · [按阶段结果](experiments/s26/summary.csv) · [配对区间](experiments/s26/paired.csv)
+
+在冻结的 S24 模型上按书保留字符历史，较关闭记忆时 CTM 和 GRU 的已知汉字命中率分别提高 1.09 和 0.85 个百分点，主要来自《平妖传》。分区保护了旧记录，依赖已知来源。全部核验后恢复了无误写入的预测结果。
+
 ## S25 按预测不确定性分配额外计算
 
 [实验报告](experiments/s25/README.md) · [配对结果](experiments/s25/paired.csv) · [计时](experiments/s25/timing.csv)
