@@ -2,6 +2,12 @@
 
 研究固定参数规模下，增加内部计算步数能否改善推理表现。实验覆盖前缀奇偶性、延迟复制、关联检索和连续学习。
 
+## S24 逐字符随机分配计算步数
+
+[实验报告](experiments/s24/README.md) · [结果](experiments/s24/pooled.csv) · [配对区间](experiments/s24/paired.csv)
+
+与 S23 对齐语料和有效更新次数后，逐字符混合训练让 CTM 和 GRU 在随机切换时的汉字命中率分别提高 2.16 和 0.52 个百分点。固定一步时 CTM 下降 0.95 个百分点。步数由程序预先分配。
+
 ## S23 混合步数训练
 
 [实验报告](experiments/s23/README.md) · [合并结果](experiments/s23/pooled.csv) · [推理计时](experiments/s23/timing.csv)
