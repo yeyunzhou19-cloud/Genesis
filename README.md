@@ -2,6 +2,12 @@
 
 研究固定参数规模下，增加内部计算步数能否改善推理表现。实验覆盖前缀奇偶性、延迟复制、关联检索和连续学习。
 
+## S19 完整语料覆盖与递归计算
+
+[实验报告](experiments/s19/README.md) · [主结果](experiments/s19/summary.csv) · [训练曲线](experiments/s19/learning.png) · [前缀混合](experiments/s19/blend.csv)
+
+四组模型各训练 25,156 步，逐书覆盖全部 6,439,616 个目标。原两本书上，CTM 的已知汉字命中率从第 5,000 步的 7.06% 升至 8.60%。双步续训未超过单步续训。GRU 与额外前缀统计表各占一半时达到 11.58%，新书上仅比单独计数多命中一个汉字。
+
 ## S18 基础训练量与上下文对照
 
 [实验报告](experiments/s18/README.md) · [结果汇总](experiments/s18/summary.csv) · [训练曲线](experiments/s18/learning.png) · [生成样本](experiments/s18/samples.csv)
