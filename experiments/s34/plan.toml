@@ -1,0 +1,9 @@
+# S34 评估与数据准备计划。S34 不训练参数，训练步数上限为零。
+[lab]
+config = "lab/search.toml"
+corpus = "runs/lab-fixtures/train"
+training_step_cap = 0
+
+[evaluation]
+jobs = ["evaluate", "corpus", "summarize"]
+seconds_cap = 3600

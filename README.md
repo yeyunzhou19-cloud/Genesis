@@ -6,7 +6,7 @@
 
 [公共模块](src/genesis/) · [自动测试](tests/) · [双模型重放与轻量决策器](benchmarks/README.md) · [S26 外部记忆](experiments/s26/README.md) · [S25 在线决策](experiments/s25/README.md)
 
-新代码使用独立安装的 genesis 包。GRU 和 CTM 共用变步长前向接口、轻量决策器、分区记忆和训练恢复。CTM 需要单独准备上游依赖。S1–S33 保留原脚本、依赖说明和校验值。另有一条从 S18 分出的[独立 S19 研究路线](https://github.com/yeyunzhou19-cloud/Genesis/tree/research/genesis-s19-coverage)，两套 S19 不能混用。
+新代码使用独立安装的 genesis 包。GRU 和 CTM 共用变步长前向接口、轻量决策器、分区记忆和训练恢复。CTM 需要单独准备上游依赖。S1–S34 保留原脚本、依赖说明和校验值。另有一条从 S18 分出的[独立 S19 研究路线](https://github.com/yeyunzhou19-cloud/Genesis/tree/research/genesis-s19-coverage)，两套 S19 不能混用。
 
 ### 快速验证
 
@@ -36,6 +36,12 @@ export PYTHONPATH="$PWD/runs/upstream"
 python -m unittest discover -s tests -v
 genesis-train README.md --config configs/ctm.toml --out runs/ctm-demo
 ```
+
+## S34 新测试书基线与公开中文语料
+
+[实验报告](experiments/s34/README.md) · [分书结果](experiments/s34/summary.csv) · [配对区间](experiments/s34/paired.csv) · [语料汇总](experiments/s34/corpus_summary.json)
+
+换成三本此前没有用过的测试书后，冻结的 S28 千万参数 GRU 已知汉字首选命中率为 11.27%，低于旧测试书上的 15.02%；BPC 从 6.348 升到 7.278。五字前缀计数模型在新书上为 10.52%。同时整理了 Project Gutenberg 的 435 本中文文本，去重并排除测试书后保留 334 本、45,142,168 字符。本轮不训练参数，评估经实验室登记。
 
 ## S33 过去建议一致率与来源突变检测
 

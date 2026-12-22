@@ -1,0 +1,31 @@
+{
+  "charged_seconds": 169.679,
+  "events": [
+    {
+      "error": "CalledProcessError",
+      "job": "evaluate",
+      "key": "ef4202e8c987b36ea0e84b9050da72095e53a7a0e5f192d99a0bd8c4ada254fc",
+      "seconds": 1.327,
+      "status": "interrupted"
+    },
+    {
+      "job": "evaluate",
+      "key": "1ed2be76bedb61189abb95f6e2267aa3ca09ec7a95a9c85fd722f0b69bcb0007",
+      "seconds": 23.877,
+      "status": "done"
+    },
+    {
+      "job": "corpus",
+      "key": "80366e91c9b2de116583c55fd62c34619cfba6003274f65c347b7653523f81fd",
+      "seconds": 142.904,
+      "status": "done"
+    },
+    {
+      "job": "summarize",
+      "key": "c57689ca95f16f03755d4589aa251bc2aa1d54f6e426d6b1c8d1a247483db35f",
+      "seconds": 1.571,
+      "status": "done"
+    }
+  ],
+  "unit": "wall_seconds"
+}
