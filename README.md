@@ -6,7 +6,7 @@
 
 [公共模块](src/genesis/) · [自动测试](tests/) · [双模型重放与轻量决策器](benchmarks/README.md) · [S26 外部记忆](experiments/s26/README.md) · [S25 在线决策](experiments/s25/README.md)
 
-新代码使用独立安装的 genesis 包。GRU 和 CTM 共用变步长前向接口、轻量决策器、分区记忆和训练恢复。CTM 需要单独准备上游依赖。S1–S28 保留原脚本、依赖说明和校验值。另有一条从 S18 分出的[独立 S19 研究路线](https://github.com/yeyunzhou19-cloud/Genesis/tree/research/genesis-s19-coverage)，两套 S19 不能混用。
+新代码使用独立安装的 genesis 包。GRU 和 CTM 共用变步长前向接口、轻量决策器、分区记忆和训练恢复。CTM 需要单独准备上游依赖。S1–S29 保留原脚本、依赖说明和校验值。另有一条从 S18 分出的[独立 S19 研究路线](https://github.com/yeyunzhou19-cloud/Genesis/tree/research/genesis-s19-coverage)，两套 S19 不能混用。
 
 ### 快速验证
 
@@ -36,6 +36,12 @@ export PYTHONPATH="$PWD/runs/upstream"
 python -m unittest discover -s tests -v
 genesis-train README.md --config configs/ctm.toml --out runs/ctm-demo
 ```
+
+## S29 千万参数逐字混合步数训练
+
+[报告](experiments/s29/README.md) · [对照结果](experiments/s29/summary.csv) · [权重](experiments/s29/weights/)
+
+混合训练改善了步数切换时的稳定性。在 S19 片段上，一二交替命中 14.49% 的已知汉字，仍低于 S28 专门训练一步的 15.02%。同预算下收益预测未超过规则交替。
 
 ## S28 千万参数 GRU 完整训练
 
