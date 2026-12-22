@@ -6,7 +6,7 @@
 
 [公共模块](src/genesis/) · [自动测试](tests/) · [双模型重放与轻量决策器](benchmarks/README.md) · [S26 外部记忆](experiments/s26/README.md) · [S25 在线决策](experiments/s25/README.md)
 
-新代码使用独立安装的 genesis 包。GRU 和 CTM 共用变步长前向接口、轻量决策器、分区记忆和训练恢复。CTM 需要单独准备上游依赖。S1–S26 保留原脚本、依赖说明和校验值。另有一条从 S18 分出的[独立 S19 研究路线](https://github.com/yeyunzhou19-cloud/Genesis/tree/research/genesis-s19-coverage)，两套 S19 不能混用。
+新代码使用独立安装的 genesis 包。GRU 和 CTM 共用变步长前向接口、轻量决策器、分区记忆和训练恢复。CTM 需要单独准备上游依赖。S1–S27 保留原脚本、依赖说明和校验值。另有一条从 S18 分出的[独立 S19 研究路线](https://github.com/yeyunzhou19-cloud/Genesis/tree/research/genesis-s19-coverage)，两套 S19 不能混用。
 
 ### 快速验证
 
@@ -36,6 +36,12 @@ export PYTHONPATH="$PWD/runs/upstream"
 python -m unittest discover -s tests -v
 genesis-train README.md --config configs/ctm.toml --out runs/ctm-demo
 ```
+
+## S27 百万与千万参数 GRU 对照
+
+[实验报告](experiments/s27/README.md) · [结果](experiments/s27/summary.csv) · [权重](experiments/s27/weights/)
+
+训练相同的约 128 万个目标，已知汉字命中率从 8.44% 升至 12.23%，单线程推理耗时约为原来的 14.1 倍。10M 模型尚未完整遍历训练集。
 
 ## S26 有限外部记忆与延迟纠错
 
