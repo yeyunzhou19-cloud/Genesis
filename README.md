@@ -6,7 +6,7 @@
 
 [公共模块](src/genesis/) · [自动测试](tests/) · [双模型重放与轻量决策器](benchmarks/README.md) · [S26 外部记忆](experiments/s26/README.md) · [S25 在线决策](experiments/s25/README.md)
 
-新代码使用独立安装的 genesis 包。GRU 和 CTM 共用变步长前向接口、轻量决策器、分区记忆和训练恢复。CTM 需要单独准备上游依赖。S1–S30 保留原脚本、依赖说明和校验值。另有一条从 S18 分出的[独立 S19 研究路线](https://github.com/yeyunzhou19-cloud/Genesis/tree/research/genesis-s19-coverage)，两套 S19 不能混用。
+新代码使用独立安装的 genesis 包。GRU 和 CTM 共用变步长前向接口、轻量决策器、分区记忆和训练恢复。CTM 需要单独准备上游依赖。S1–S31 保留原脚本、依赖说明和校验值。另有一条从 S18 分出的[独立 S19 研究路线](https://github.com/yeyunzhou19-cloud/Genesis/tree/research/genesis-s19-coverage)，两套 S19 不能混用。
 
 ### 快速验证
 
@@ -36,6 +36,12 @@ export PYTHONPATH="$PWD/runs/upstream"
 python -m unittest discover -s tests -v
 genesis-train README.md --config configs/ctm.toml --out runs/ctm-demo
 ```
+
+## S31 多轮修正与来源核验
+
+[报告](experiments/s31/README.md) · [逐轮结果](experiments/s31/summary.csv) · [配对区间](experiments/s31/paired.csv)
+
+补充历史记录后，原两书比第一轮多命中 60～65 个已知字符。一次性汇总相同证据得到完全相同的最终预测。不同编号重复提交同一错误建议仍会误导修正。
 
 ## S30 原则约束与 AI 反馈修正
 
