@@ -4,9 +4,9 @@
 
 ## v0.1 研究工具包
 
-[公共模块](src/genesis/) · [自动测试](tests/) · [GRU 重放与轻量决策器](benchmarks/README.md) · [S26 外部记忆](experiments/s26/README.md) · [S25 在线决策](experiments/s25/README.md)
+[公共模块](src/genesis/) · [自动测试](tests/) · [双模型重放与轻量决策器](benchmarks/README.md) · [S26 外部记忆](experiments/s26/README.md) · [S25 在线决策](experiments/s25/README.md)
 
-新代码使用独立安装的 genesis 包。已迁移 GRU 变步长前向、有限外部记忆、指标写出和训练恢复。CTM 仍使用历史实验环境。S1–S26 保留原脚本、依赖说明和校验值。另有一条从 S18 分出的[独立 S19 研究路线](https://github.com/yeyunzhou19-cloud/Genesis/tree/research/genesis-s19-coverage)，两套 S19 不能混用。
+新代码使用独立安装的 genesis 包。GRU 和 CTM 共用变步长前向接口、轻量决策器、分区记忆和训练恢复。CTM 需要单独准备上游依赖。S1–S26 保留原脚本、依赖说明和校验值。另有一条从 S18 分出的[独立 S19 研究路线](https://github.com/yeyunzhou19-cloud/Genesis/tree/research/genesis-s19-coverage)，两套 S19 不能混用。
 
 ### 快速验证
 
@@ -25,6 +25,17 @@ genesis-train README.md --config configs/smoke.toml --out runs/demo --resume
 替换为自己的 UTF-8 语料，复制 [TOML 配置](configs/smoke.toml) 修改超参。可用 --seeds 42 43 覆盖种子。训练用前 90% 字符建词表并随机抽窗，逐字符随机分配一或两步，验证用尾部首批不重叠目标和固定一步。未知字符映射到编号零并计分。示例验证指标只用于检查流程，不与历史实验直接比较。
 
 每个种子独立保存 metrics.csv、最佳模型 best.pt 和恢复文件 last.pt。每 interval 步验证并保存，patience 按连续未改善的验证次数计算，零表示关闭。使用 AdamW、余弦调度和梯度裁剪。恢复要求相同语料、种子与配置，已完成的种子不重复训练。请使用独立输出目录。CUDA 和 MPS 需另装适配硬件的 PyTorch，再用 --device cuda 或 --device mps。当前仅实测 CPU。
+
+### 可选 CTM 模型
+
+以下脚本下载 S3 固定提交的四个上游模块，核对原始实验清单后放入 runs/upstream。上游源码不随包分发。使用 PYTHONPATH 时请从仓库根目录运行。默认 GRU 环境会跳过 CTM 专项测试。
+
+```bash
+python tools/prepare_ctm.py
+export PYTHONPATH="$PWD/runs/upstream"
+python -m unittest discover -s tests -v
+genesis-train README.md --config configs/ctm.toml --out runs/ctm-demo
+```
 
 ## S26 有限外部记忆与延迟纠错
 

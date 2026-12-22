@@ -1,6 +1,7 @@
 """Bounded observation store with exact suffix lookup and versioned correction."""
 
 import json
+import torch
 from collections import Counter, OrderedDict, defaultdict
 
 
@@ -86,3 +87,23 @@ class Memory:
             mem._adjust(prefix, value, 1)
         mem.version = version
         return mem
+
+
+@torch.no_grad()
+def blend(logits, inputs, memory, weight=0.35):
+    """Return S26 probabilities. Read only the observed prefix of each row."""
+    if not 0 <= weight <= 1 or logits.shape[:-1] != inputs.shape or inputs.ndim != 2:
+        raise ValueError("Invalid mixture weight or shape")
+    probs = logits.softmax(-1)
+    for row, tokens in enumerate(inputs.tolist()):
+        for i in range(1, len(tokens) + 1):
+            counts = memory.read(tokens[max(0, i - 5) : i])
+            if counts:
+                if min(counts) < 1 or max(counts) >= logits.size(-1):
+                    raise ValueError("Memory token outside model vocabulary")
+                p = probs[row, i - 1]
+                p.mul_(1 - weight)
+                p[list(counts)] += weight * (
+                    p.new_tensor(list(counts.values())) / sum(counts.values())
+                )
+    return probs

@@ -1,5 +1,6 @@
-"""Standalone S24 GRU replay and hidden-state gate pilot."""
+"""Standalone S24 GRU and CTM replay and hidden-state gate pilot."""
 
+import argparse
 import csv
 import hashlib
 import io
@@ -11,7 +12,7 @@ from pathlib import Path
 import torch
 
 from genesis.evaluation import save
-from genesis.models import GRU
+from genesis.models import CTM, GRU
 from genesis.policies import GainGate, examples, route
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -35,9 +36,9 @@ def books(folder):
         )
 
 
-def model():
+def model(kind="gru"):
     folder = EXP / "s24"
-    name = "gru-6439616.pt"
+    name = f"{kind}-6439616.pt"
     raw = b"".join(
         p.read_bytes() for p in sorted((folder / "weights").glob(name + ".*"))
     )
@@ -47,16 +48,66 @@ def model():
         not in (folder / "weights.sha256").read_text(encoding="utf-8").splitlines()
     ):
         raise ValueError(name)
-    m = GRU()
+    m = CTM() if kind == "ctm" else GRU()
     m.load_state_dict(torch.load(io.BytesIO(raw), weights_only=True))
     return m.eval()
+
+
+def retention(kind, m, gate, threshold, encode, han, out):
+    from genesis.memory import Memory, keys, blend
+
+    with (EXP / "s26/pooled.csv").open(encoding="utf-8") as f:
+        ref = {r["mode"]: r for r in csv.DictReader(f) if r["kind"] == kind}
+    totals = Counter()
+    for _, doc in books(EXP / "s19"):
+        tokens = encode(doc).tolist()
+        mem = Memory(4096)
+        for i in range(2, 16384):
+            prefix = tokens[max(0, i - 5) : i]
+            if tokens[i] and any(keys(prefix)):
+                mem.write(prefix, tokens[i])
+            if mem.version == 8192:
+                break
+        assert mem.version == 8192
+        mem = Memory.restore(mem.dump())
+        for b in (
+            torch.tensor(tokens[16384 : 16384 + 128 * 65]).reshape(128, 65).split(16)
+        ):
+            x, y = b[:, :-1], b[:, 1:]
+            for policy, p in (
+                ("alt12", m(x, torch.tensor([1, 2]).repeat(len(x), 32))),
+                ("gate", route(m, x, gate, 32, threshold)[0]),
+            ):
+                for mode, q in (("off", p.softmax(-1)), ("split", blend(p, x, mem))):
+                    totals[policy, mode] += int(((q.argmax(-1) == y) & han[y]).sum())
+            totals["han"] += int(han[y].sum())
+    rows = []
+    for policy in ("alt12", "gate"):
+        for mode in ("off", "split"):
+            hits = totals[policy, mode]
+            if policy == "alt12":
+                assert hits == int(ref[mode]["hits"])
+            rows.append(
+                dict(
+                    policy=policy,
+                    mode=mode,
+                    hits=hits,
+                    han=totals["han"],
+                    pct=100 * hits / totals["han"],
+                )
+            )
+    save(out / "memory.csv", rows)
 
 
 @torch.no_grad()
 def main():
     torch.set_num_threads(1)
     torch.manual_seed(42)
-    m = model()
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--model", choices=["gru", "ctm"], default="gru")
+    kind = parser.parse_args().model
+    out = ROOT / "runs" / kind
+    m = model(kind)
     train = [doc for k, doc in books(EXP / "s18") if k not in (23950, 25327, 24032)]
     vocab = ["<unk>"] + [c for c, n in Counter("".join(train)).most_common(1999)]
     ids = {c: i for i, c in enumerate(vocab)}
@@ -73,7 +124,7 @@ def main():
         ]
     )
     batches = test.split(16)
-    gate = GainGate(196)
+    gate = GainGate(m.emb.embedding_dim)
     # Ridge regression on a fixed sample of training windows only.
     samples = torch.stack(
         [
@@ -118,7 +169,7 @@ def main():
         ref = {
             r["mode"]: r
             for r in csv.DictReader(f)
-            if r["source"] == "s24" and r["targets"] == "6439616" and r["kind"] == "gru"
+            if r["source"] == "s24" and r["targets"] == "6439616" and r["kind"] == kind
         }
     results = []
     for mode in modes:
@@ -154,8 +205,9 @@ def main():
                 bpc=round(bits / known, 6),
             )
         )
-    save(ROOT / "runs/replay.csv", results)
+    save(out / "replay.csv", results)
     print(results, flush=True)
+    retention(kind, m, gate, threshold, encode, han, out)
     times = {mode: [] for mode in modes}
     for j in range(3):
         for mode in modes[j:] + modes[:j]:
@@ -164,7 +216,7 @@ def main():
                 predict(mode, i)
             times[mode].append(time.perf_counter() - start)
     save(
-        ROOT / "runs/timing.csv",
+        out / "timing.csv",
         [
             dict(mode=k, median=statistics.median(v), r1=v[0], r2=v[1], r3=v[2])
             for k, v in times.items()

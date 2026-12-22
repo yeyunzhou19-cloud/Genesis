@@ -21,5 +21,29 @@
 python experiments/s18/prepare.py
 python experiments/s19/prepare.py
 python benchmarks/replay.py
-diff benchmarks/replay.csv runs/replay.csv
+diff benchmarks/replay.csv runs/gru/replay.csv
 ```
+
+
+## CTM 与外部记忆复核
+
+先准备上面的语料，再从仓库根目录执行以下命令。模型分片直接从 Git 工作树读取并校验。
+
+```bash
+python tools/prepare_ctm.py
+PYTHONPATH=runs/upstream python benchmarks/replay.py --model ctm
+diff benchmarks/ctm.csv runs/ctm/replay.csv
+diff benchmarks/ctm-memory.csv runs/ctm/memory.csv
+diff benchmarks/gru-memory.csv runs/gru/memory.csv
+```
+
+[CTM 重放](ctm.csv)使用 216 维隐藏状态和 217 参数的决策器。固定一步、两步和两个交替方向复现 S24 的命中数及 BPC。两种模型都在每个片段追加 32 步，决策只使用当前和过去的隐藏状态。CTM 需要保留完整循环状态才能计算额外更新。
+
+再按 S26 的划分，用每书前 8,192 条有效观察建立容量为 4,096 的独立记忆，序列化并恢复。命中时以 35% 权重混合记忆概率。固定交替的两列均复现原归档命中数。以下分母为 13,171，和上面的 S24 测试位置不同。
+
+| 模型 | 交替 | 交替加记忆 | 决策器 | 决策器加记忆 |
+|---|---:|---:|---:|---:|
+| [CTM](ctm-memory.csv) | 1506 | 1649 | 1469 | 1604 |
+| [GRU](gru-memory.csv) | 1643 | 1755 | 1619 | 1735 |
+
+记忆在输出时参与概率混合，决策器没有读取记忆。本轮仅验证两个模块同时启用时的表现，未联合优化。单套权重下，使用记忆后规则交替仍分别多命中 45 和 20 个汉字。

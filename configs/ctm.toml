@@ -1,0 +1,10 @@
+model = "ctm"
+seeds = [42, 43]
+width = 32
+batch = 8
+length = 16
+lr = 0.003
+steps = 30
+interval = 5
+patience = 0
+device = "cpu"

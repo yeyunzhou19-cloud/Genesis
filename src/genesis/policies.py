@@ -16,11 +16,15 @@ class GainGate(nn.Module):
 @torch.no_grad()
 def examples(model, x, y):
     """Offline targets only. The initial trajectory uses a single step."""
-    h = model.core(model.emb(x))[0]
-    flat = h.flatten(0, 1)
-    extra = model.core(torch.zeros_like(flat[:, None]), flat[None].contiguous())[0][
-        :, 0
-    ]
+    state = model.initial(len(x))
+    first, second = [], []
+    for token in model.emb(x).unbind(1):
+        h, state = model.step(token, state)
+        extra, _ = model.step(torch.zeros_like(token), state)
+        first.append(h)
+        second.append(extra)
+    flat = torch.stack(first, 1).flatten(0, 1)
+    extra = torch.stack(second, 1).flatten(0, 1)
 
     def likelihood(z):
         return model.head(z).log_softmax(-1).gather(1, y.reshape(-1, 1)).flatten()
@@ -33,19 +37,20 @@ def route(model, x, gate, budget, threshold=0.0):
     if not 0 <= budget <= x.size(1):
         raise ValueError("Invalid budget")
     left = x.new_full((len(x),), budget)
-    state = None
-    outputs = []
-    actions = []
-    for i, token in enumerate(model.emb(x).split(1, dim=1)):
-        _, state = model.core(token, state)
-        take = ((gate(state[0]) >= threshold) & (left > 0)) | (left == x.size(1) - i)
+    state = model.initial(len(x))
+    outputs, actions = [], []
+    for i, token in enumerate(model.emb(x).unbind(1)):
+        h, state = model.step(token, state)
+        take = ((gate(h) >= threshold) & (left > 0)) | (left == x.size(1) - i)
         idx = take.nonzero().flatten()
         if idx.numel():
-            _, extra = model.core(
-                torch.zeros_like(token[idx]), state.index_select(1, idx)
+            subset = tuple(v.index_select(0, idx) for v in state)
+            extra, updated = model.step(torch.zeros_like(token[idx]), subset)
+            h = h.index_copy(0, idx, extra)
+            state = tuple(
+                v.index_copy(0, idx, u) for v, u in zip(state, updated, strict=True)
             )
-            state = state.index_copy(1, idx, extra)
         left = left - take.long()
-        outputs.append(state[0])
+        outputs.append(h)
         actions.append(take.long() + 1)
     return model.head(torch.stack(outputs, 1)), torch.stack(actions, 1)

@@ -10,11 +10,12 @@ import torch
 from torch.nn import functional as F
 
 from .evaluation import accuracy, save
-from .models import GRU
+from .models import CTM, GRU
 
 
 @dataclass(frozen=True)
 class Config:
+    model: str = "gru"
     width: int = 196
     batch: int = 80
     length: int = 64
@@ -29,6 +30,7 @@ class Config:
             min(self.width, self.batch, self.length, self.lr, self.steps, self.interval)
             <= 0
             or self.patience < 0
+            or self.model not in ("ctm", "gru")
         ):
             raise ValueError("Invalid training configuration")
 
@@ -57,7 +59,7 @@ def train(text, cfg, seed, out, resume=False, stop_at=None):
     signature = (asdict(cfg), seed, hashlib.sha256(text.encode()).hexdigest())
     torch.manual_seed(seed)
     random.seed(seed)
-    model = GRU(len(vocab) + 1, cfg.width).to(device)
+    model = {"gru": GRU, "ctm": CTM}[cfg.model](len(vocab) + 1, cfg.width).to(device)
     opt = torch.optim.AdamW(model.parameters(), lr=cfg.lr)
     scheduler = torch.optim.lr_scheduler.CosineAnnealingLR(opt, cfg.steps)
     accelerator = {"cuda": torch.cuda, "mps": torch.mps}.get(device.type)
@@ -66,6 +68,7 @@ def train(text, cfg, seed, out, resume=False, stop_at=None):
     stale = start = 0
     if resume:
         state = torch.load(path, map_location="cpu", weights_only=True)
+        state["signature"][0].setdefault("model", "gru")
         if state["signature"] != signature:
             raise ValueError("Checkpoint input or configuration differs")
         model.load_state_dict(state["model"])
