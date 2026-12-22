@@ -6,7 +6,7 @@
 
 [公共模块](src/genesis/) · [自动测试](tests/) · [双模型重放与轻量决策器](benchmarks/README.md) · [S26 外部记忆](experiments/s26/README.md) · [S25 在线决策](experiments/s25/README.md)
 
-新代码使用独立安装的 genesis 包。GRU 和 CTM 共用变步长前向接口、轻量决策器、分区记忆和训练恢复。CTM 需要单独准备上游依赖。S1–S39 保留原脚本、依赖说明和校验值。另有一条从 S18 分出的[独立 S19 研究路线](https://github.com/yeyunzhou19-cloud/Genesis/tree/research/genesis-s19-coverage)，两套 S19 不能混用。
+新代码使用独立安装的 genesis 包。GRU 和 CTM 共用变步长前向接口、轻量决策器、分区记忆和训练恢复。CTM 需要单独准备上游依赖。S1–S40 保留原脚本、依赖说明和校验值。另有一条从 S18 分出的[独立 S19 研究路线](https://github.com/yeyunzhou19-cloud/Genesis/tree/research/genesis-s19-coverage)，两套 S19 不能混用。
 
 ### 快速验证
 
@@ -36,6 +36,12 @@ export PYTHONPATH="$PWD/runs/upstream"
 python -m unittest discover -s tests -v
 genesis-train README.md --config configs/ctm.toml --out runs/ctm-demo
 ```
+
+## S40 千万参数 CTM 完整遍历
+
+[实验报告](experiments/s40/README.md) · [逐书结果](experiments/s40/summary-1258.csv) · [权重](experiments/s40/weights/)
+
+同序训练 6,439,616 个目标后，CTM 与 GRU 的汉字命中率分别为 14.34% 和 15.02%。
 
 ## S39 百万至千万参数短程训练
 
