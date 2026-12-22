@@ -1,0 +1,160 @@
+{
+  "completed": 3,
+  "groups": [
+    {
+      "estimated_cost": 0.0,
+      "estimated_cost_sd": 0.0,
+      "id1": 0.8756510416666666,
+      "id1_sd": 0.005221033506622864,
+      "id2": 0.880859375,
+      "id2_sd": 0.0,
+      "id_delta": 0.005208333333333333,
+      "id_delta_sd": 0.005221033506622864,
+      "model": "gru",
+      "ood1": 0.016764322916666668,
+      "ood1_sd": 0.0005638186222554939,
+      "ood2": 0.017578125,
+      "ood2_sd": 0.0,
+      "ood_delta": 0.0008138020833333334,
+      "ood_delta_sd": 0.0005638186222554939,
+      "params": 6985,
+      "seconds": 1.2603030546667167,
+      "seconds_sd": 1.7655165382735414,
+      "seeds": 3,
+      "validation": 1.0867692232131958,
+      "validation_sd": 0.024492738145207346,
+      "width": 32
+    }
+  ],
+  "planned": 3,
+  "runs": [
+    {
+      "best_step": 12,
+      "checkpoint_sha256": "82e6987de32071cfc376bc13df9bfd362f8d0f53f365857aeb0dbb0e96c0e8bc",
+      "estimated_cost": 0.0,
+      "id1": 0.87841796875,
+      "id1_metrics": {
+        "accuracy": 0.87841796875,
+        "coverage": 1.0,
+        "n": 2048,
+        "nll": 0.7268250398337841
+      },
+      "id2": 0.880859375,
+      "id2_metrics": {
+        "accuracy": 0.880859375,
+        "coverage": 1.0,
+        "n": 2048,
+        "nll": 0.7140928693115711
+      },
+      "id_delta": 0.00244140625,
+      "model": "gru",
+      "ood1": 0.01708984375,
+      "ood1_metrics": {
+        "accuracy": 0.01708984375,
+        "coverage": 1.0,
+        "n": 2048,
+        "nll": 3.4415841847658157
+      },
+      "ood2": 0.017578125,
+      "ood2_metrics": {
+        "accuracy": 0.017578125,
+        "coverage": 1.0,
+        "n": 2048,
+        "nll": 3.535298764705658
+      },
+      "ood_delta": 0.00048828125,
+      "params": 6985,
+      "seconds": 3.2989065669999036,
+      "seed": 42,
+      "step": 12,
+      "validation": 1.0803487300872803,
+      "width": 32
+    },
+    {
+      "best_step": 12,
+      "checkpoint_sha256": "1e8b315cbad95460793c0db0c0c8ea12447be50b44d903806c4022bed57fb5cf",
+      "estimated_cost": 0.0,
+      "id1": 0.87890625,
+      "id1_metrics": {
+        "accuracy": 0.87890625,
+        "coverage": 1.0,
+        "n": 2048,
+        "nll": 0.7177469357848167
+      },
+      "id2": 0.880859375,
+      "id2_metrics": {
+        "accuracy": 0.880859375,
+        "coverage": 1.0,
+        "n": 2048,
+        "nll": 0.6857344843447208
+      },
+      "id_delta": 0.001953125,
+      "model": "gru",
+      "ood1": 0.01611328125,
+      "ood1_metrics": {
+        "accuracy": 0.01611328125,
+        "coverage": 1.0,
+        "n": 2048,
+        "nll": 3.7983375191688538
+      },
+      "ood2": 0.017578125,
+      "ood2_metrics": {
+        "accuracy": 0.017578125,
+        "coverage": 1.0,
+        "n": 2048,
+        "nll": 3.85499869287014
+      },
+      "ood_delta": 0.00146484375,
+      "params": 6985,
+      "seconds": 0.23002694000024348,
+      "seed": 43,
+      "step": 12,
+      "validation": 1.0661262273788452,
+      "width": 32
+    },
+    {
+      "best_step": 12,
+      "checkpoint_sha256": "4fea2db8a223c092c0bb8078f8447e0852f9ab85f2e79b7dfdf87d9cac262512",
+      "estimated_cost": 0.0,
+      "id1": 0.86962890625,
+      "id1_metrics": {
+        "accuracy": 0.86962890625,
+        "coverage": 1.0,
+        "n": 2048,
+        "nll": 0.732455886900425
+      },
+      "id2": 0.880859375,
+      "id2_metrics": {
+        "accuracy": 0.880859375,
+        "coverage": 1.0,
+        "n": 2048,
+        "nll": 0.7070563118904829
+      },
+      "id_delta": 0.01123046875,
+      "model": "gru",
+      "ood1": 0.01708984375,
+      "ood1_metrics": {
+        "accuracy": 0.01708984375,
+        "coverage": 1.0,
+        "n": 2048,
+        "nll": 3.475205674767494
+      },
+      "ood2": 0.017578125,
+      "ood2_metrics": {
+        "accuracy": 0.017578125,
+        "coverage": 1.0,
+        "n": 2048,
+        "nll": 3.415282517671585
+      },
+      "ood_delta": 0.00048828125,
+      "params": 6985,
+      "seconds": 0.2519756570000027,
+      "seed": 44,
+      "step": 12,
+      "validation": 1.113832712173462,
+      "width": 32
+    }
+  ],
+  "total_estimated_cost": 0.0,
+  "total_seconds": 3.7809091640001498
+}
