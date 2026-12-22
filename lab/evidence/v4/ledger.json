@@ -1,0 +1,17 @@
+{
+  "charged": 24,
+  "events": [
+    {
+      "action": "new",
+      "key": "2c699380d838ba0330ccd6e889f0a572e0ae402d1a8fbb9eb88b3d8b81723ade",
+      "status": "done",
+      "steps": 12
+    },
+    {
+      "action": "new",
+      "key": "fac68a6ef0e88eec210bac66d381d188ecc02aa3b464efa1a89c86567c1f1505",
+      "status": "done",
+      "steps": 12
+    }
+  ]
+}

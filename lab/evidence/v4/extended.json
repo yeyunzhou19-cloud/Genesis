@@ -1,0 +1,86 @@
+{
+  "actions": [
+    {
+      "action": "reuse",
+      "key": "dfd1024f3a5ad91d070c6847878a8c9372cca27d0f5a1ad0c72423c341c390ab",
+      "loss": 1.0803487300872803,
+      "lr": 0.01,
+      "model": "gru",
+      "seed": 42,
+      "width": 32
+    },
+    {
+      "action": "reuse",
+      "key": "e42fbac697569695928794306580d27ab8c46c8beba514cdc8a9cb2604f7a7d9",
+      "loss": 1.0661262273788452,
+      "lr": 0.01,
+      "model": "gru",
+      "seed": 43,
+      "width": 32
+    },
+    {
+      "action": "reuse",
+      "key": "2c699380d838ba0330ccd6e889f0a572e0ae402d1a8fbb9eb88b3d8b81723ade",
+      "loss": 1.220801830291748,
+      "lr": 0.01,
+      "model": "gru",
+      "seed": 81,
+      "width": 32
+    },
+    {
+      "action": "reuse",
+      "key": "385d18b2762885a58cdf8cdef79c14b602d968058106e2864e5ad3ede59ebdf6",
+      "loss": 1.7912410497665405,
+      "lr": 0.01,
+      "model": "ctm",
+      "seed": 42,
+      "width": 32
+    },
+    {
+      "action": "reuse",
+      "key": "88c5ce63d9cdf166157f44ebe7f2972a68258a2f4aec1ded3ad6f075959f27ce",
+      "loss": 1.7475415468215942,
+      "lr": 0.01,
+      "model": "ctm",
+      "seed": 43,
+      "width": 32
+    },
+    {
+      "action": "new",
+      "key": "fac68a6ef0e88eec210bac66d381d188ecc02aa3b464efa1a89c86567c1f1505",
+      "loss": 1.8191242218017578,
+      "lr": 0.01,
+      "model": "ctm",
+      "seed": 81,
+      "width": 32
+    }
+  ],
+  "before": 12,
+  "cap": 24,
+  "charged": 24,
+  "counts": {
+    "new": 1,
+    "reuse": 5
+  },
+  "projected": 24,
+  "ranking": [
+    {
+      "lr": 0.01,
+      "model": "gru",
+      "score": 1.2079181833921318,
+      "width": 32
+    },
+    {
+      "lr": 0.01,
+      "model": "ctm",
+      "score": 1.822050322469165,
+      "width": 32
+    }
+  ],
+  "winner": {
+    "lr": 0.01,
+    "model": "gru",
+    "score": 1.2079181833921318,
+    "width": 32
+  }
+}

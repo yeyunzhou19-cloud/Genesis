@@ -1,0 +1,32 @@
+test_failure_and_retry (test_diagnose.RaceTests.test_failure_and_retry) ... runs/genesis-race/a70c6616d6cd725edfba
+runs/genesis-race/a70c6616d6cd725edfba
+runs/genesis-race/a70c6616d6cd725edfba
+ok
+test_faults (test_diagnose.RaceTests.test_faults) ... ok
+test_groups_ties_incomplete (test_diagnose.RaceTests.test_groups_ties_incomplete) ... ok
+test_late_winner (test_diagnose.RaceTests.test_late_winner) ... ok
+test_leak (test_lab.LabTest.test_leak) ... ok
+test_plan (test_lab.LabTest.test_plan) ... runs/genesis-lab/cd7d77f2422a48bd74b0
+ok
+test_resume (test_lab.LabTest.test_resume) ... 1 jobs
+runs/genesis-lab/cd7d77f2422a48bd74b0
+runs/genesis-lab/cd7d77f2422a48bd74b0
+gru-8 1 0.0
+runs/genesis-lab/cd7d77f2422a48bd74b0
+gru-8 1 0.0
+runs/genesis-lab/cd7d77f2422a48bd74b0
+runs/genesis-lab/cd7d77f2422a48bd74b0
+ok
+test_caps_and_duplicates (test_memory.MemoryTest.test_caps_and_duplicates) ... ok
+test_corruption (test_memory.MemoryTest.test_corruption) ... ok
+test_history (test_memory.MemoryTest.test_history) ... ok
+test_resume_conservative_debit (test_memory.MemoryTest.test_resume_conservative_debit) ... ok
+test_complete_seeds_only (test_search.SearchTest.test_complete_seeds_only) ... ok
+test_html (test_search.SearchTest.test_html) ... ok
+test_limits (test_search.SearchTest.test_limits) ... ok
+test_variance_penalty (test_search.SearchTest.test_variance_penalty) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 2.329s
+
+OK
