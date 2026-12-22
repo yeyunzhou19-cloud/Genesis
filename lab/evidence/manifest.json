@@ -1,0 +1,44 @@
+{
+  "code": {
+    "cells/base.py": "79183069a8183a0ac6c001b249c7569fc741d48c1ec57ba597f4f7d22d5fc699",
+    "cells/cmm.py": "fc92b4a6cdb829195d7d161bb5f3f52127ab4056e8566d858c5a1766b0ca5eda",
+    "cells/ctm.py": "ee67b2f53586d1a52657bb5297182168e4a5541fb97a1c3868f2722aebc7c0ec",
+    "cells/utils.py": "233b50d15d0a22750c4ba7e496753fcaed52d8dbd9973a2963fe72be211505d1",
+    "genesis/__init__.py": "bf38bb0eb6acf1028ded083eb76d566a285526f82c611996209a28192e686045",
+    "genesis/evaluation.py": "72beb83c6bc8426b3fff5b231d65d61d9b661a49cea2a77cbb8926bfb74bc16f",
+    "genesis/models.py": "49a5115969afd2ea1a74b104ccdcc8de64d3fd0a724849ffeea9d52e0dcd2b70",
+    "genesis/training.py": "888064373762269000429472709c87eafa1bd97a7d4708711b2edca91f072fcb",
+    "lab/run.py": "77ceb1fd5a234d2faf1110111ce622421cc7beb2efa2da8992387e9f25e5b24a"
+  },
+  "data_sha256": [
+    "f9b8f737c01560980f424d3936146dac74c00355bfaf7d06e0fce30ee28b67d5",
+    "d33d06e65952004846856834fe1ad2286366e327b35a76ecf3836a54e664cfd6",
+    "2feb9dc1399117dee7a5cea87f03cb552c28c8f3071f8471b127ece96f925dfe"
+  ],
+  "plan": {
+    "hourly": 0.0,
+    "models": [
+      "gru",
+      "ctm"
+    ],
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "train": {
+      "batch": 4,
+      "device": "cpu",
+      "interval": 4,
+      "length": 8,
+      "lr": 0.003,
+      "patience": 0,
+      "steps": 12
+    },
+    "widths": [
+      16,
+      32
+    ]
+  },
+  "torch": "2.7.1+cpu"
+}

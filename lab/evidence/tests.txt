@@ -1,0 +1,17 @@
+test_leak (test_lab.LabTest.test_leak) ... ok
+test_plan (test_lab.LabTest.test_plan) ... runs/genesis-lab/cd7d77f2422a48bd74b0
+ok
+test_resume (test_lab.LabTest.test_resume) ... 1 jobs
+runs/genesis-lab/cd7d77f2422a48bd74b0
+runs/genesis-lab/cd7d77f2422a48bd74b0
+gru-8 1 0.0
+runs/genesis-lab/cd7d77f2422a48bd74b0
+gru-8 1 0.0
+runs/genesis-lab/cd7d77f2422a48bd74b0
+runs/genesis-lab/cd7d77f2422a48bd74b0
+ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 2.339s
+
+OK
