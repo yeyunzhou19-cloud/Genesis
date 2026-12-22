@@ -1,0 +1,18 @@
+{
+  "charged_seconds": 36.459,
+  "events": [
+    {
+      "job": "study",
+      "key": "d6f39be9b5719bef83ccc880631e713f0dd4718b2bb60064c0f54a7589d6ac09",
+      "seconds": 34.774,
+      "status": "done"
+    },
+    {
+      "job": "summarize",
+      "key": "b404c38bb0a9c773cad00b974b2c7a99a9bfb73eca78833e38651f4d8f3f6cbb",
+      "seconds": 1.685,
+      "status": "done"
+    }
+  ],
+  "unit": "cpu_seconds"
+}

@@ -1,0 +1,9 @@
+# S33 评估计划。S33 不训练参数，训练步数上限为零。
+[lab]
+config = "lab/search.toml"
+corpus = "runs/lab-fixtures/train"
+training_step_cap = 0
+
+[evaluation]
+jobs = ["study", "summarize"]
+seconds_cap = 1800
