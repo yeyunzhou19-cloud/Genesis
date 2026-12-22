@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "genesis-research"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = ["torch>=2.7,<3", "numpy>=2,<3"]
+
+[project.scripts]
+genesis-train = "genesis.training:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
