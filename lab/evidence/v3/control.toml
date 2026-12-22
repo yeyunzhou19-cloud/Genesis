@@ -1,0 +1,13 @@
+models = ["gru", "ctm"]
+widths = [16, 32]
+rates = [0.001, 0.003, 0.01]
+seeds = [71, 72, 73]
+max_jobs = 36
+
+[train]
+batch = 4
+length = 8
+steps = 12
+interval = 4
+patience = 0
+device = "cpu"

@@ -1,0 +1,13 @@
+models = ["gru", "ctm"]
+widths = [16, 32]
+seeds = [42, 43, 44]
+hourly = 0.0
+
+[train]
+batch = 4
+length = 8
+lr = 0.003
+steps = 12
+interval = 4
+patience = 0
+device = "cpu"

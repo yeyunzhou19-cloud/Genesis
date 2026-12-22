@@ -1,0 +1,11 @@
+models = ["gru"]
+widths = [32]
+seeds = [42, 43, 44]
+[train]
+batch = 4
+length = 8
+steps = 12
+interval = 4
+patience = 0
+device = "cpu"
+lr = 0.01

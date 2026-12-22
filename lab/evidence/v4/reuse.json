@@ -1,0 +1,415 @@
+{
+  "cap": 0,
+  "before": 0,
+  "charged": 0,
+  "projected": 0,
+  "counts": {
+    "reuse": 36
+  },
+  "actions": [
+    {
+      "key": "6945f3af9150a12f9b56cad47974f53ad8b3800bbe96c6c179c378c6a49cb496",
+      "action": "reuse",
+      "seed": 42,
+      "model": "gru",
+      "width": 16,
+      "lr": 0.001,
+      "loss": 2.5033082962036133
+    },
+    {
+      "key": "1b37cf88a13565e2e1f8103f5135dcdb6c6c45033fd7266aaa90a54016cca48a",
+      "action": "reuse",
+      "seed": 43,
+      "model": "gru",
+      "width": 16,
+      "lr": 0.001,
+      "loss": 2.3618249893188477
+    },
+    {
+      "key": "15d3893da6fe0051f17d07715cbeec0a1567e18371305f4ab7366d1e8a039107",
+      "action": "reuse",
+      "seed": 44,
+      "model": "gru",
+      "width": 16,
+      "lr": 0.001,
+      "loss": 1.9708588123321533
+    },
+    {
+      "key": "bb5cf7eb4aa20baa4617598ea6a244ed1c69953d41dbe9df0b9017c5f913d59b",
+      "action": "reuse",
+      "seed": 42,
+      "model": "gru",
+      "width": 16,
+      "lr": 0.003,
+      "loss": 2.2520360946655273
+    },
+    {
+      "key": "3c83f1a0ab8037665ec441910a8985b17523b2dfa028bb3e2fabbfd1c6c241b2",
+      "action": "reuse",
+      "seed": 43,
+      "model": "gru",
+      "width": 16,
+      "lr": 0.003,
+      "loss": 2.0649375915527344
+    },
+    {
+      "key": "f0f6c5de73657b236ed1dd11cdbf2c8f9e784cdb6745ac06d20af731328c77a7",
+      "action": "reuse",
+      "seed": 44,
+      "model": "gru",
+      "width": 16,
+      "lr": 0.003,
+      "loss": 1.6990941762924194
+    },
+    {
+      "key": "46f321995aa20694dd3627357210e05c5ec3eef40defc1dc10f4b0591a86fcd5",
+      "action": "reuse",
+      "seed": 42,
+      "model": "gru",
+      "width": 16,
+      "lr": 0.01,
+      "loss": 1.7715383768081665
+    },
+    {
+      "key": "aef59d97e58eb4456544a5e6be66c8ad51c0e01dc7d1087d5a95dc4d8da26c0e",
+      "action": "reuse",
+      "seed": 43,
+      "model": "gru",
+      "width": 16,
+      "lr": 0.01,
+      "loss": 1.4604320526123047
+    },
+    {
+      "key": "bbee07f8a5770db142f6858e6bc14bc9c97a27a14abad5b7e149ff185edb46c5",
+      "action": "reuse",
+      "seed": 44,
+      "model": "gru",
+      "width": 16,
+      "lr": 0.01,
+      "loss": 1.2344744205474854
+    },
+    {
+      "key": "fe2780222cdccd206f52898d3736f5b450806354789e5f671958954c7748caf2",
+      "action": "reuse",
+      "seed": 42,
+      "model": "gru",
+      "width": 32,
+      "lr": 0.001,
+      "loss": 1.8826731443405151
+    },
+    {
+      "key": "1c31b5eaee7db4103a5173378cdec70f5818024848b83edf6d55d960ea2a3a36",
+      "action": "reuse",
+      "seed": 43,
+      "model": "gru",
+      "width": 32,
+      "lr": 0.001,
+      "loss": 1.7532501220703125
+    },
+    {
+      "key": "1b077ba6cf3e6cce4c8a7b1e7457665351759746f8d32648cfcdc088649c91fa",
+      "action": "reuse",
+      "seed": 44,
+      "model": "gru",
+      "width": 32,
+      "lr": 0.001,
+      "loss": 2.018558979034424
+    },
+    {
+      "key": "b432657527897f746b824b59810deed818ae010ac67066687ac05805fdbbaa3b",
+      "action": "reuse",
+      "seed": 42,
+      "model": "gru",
+      "width": 32,
+      "lr": 0.003,
+      "loss": 1.4315539598464966
+    },
+    {
+      "key": "7d924bdb1df811e12c37956bf98b93bb0a1cc347fef8ef589d201a902dbe35de",
+      "action": "reuse",
+      "seed": 43,
+      "model": "gru",
+      "width": 32,
+      "lr": 0.003,
+      "loss": 1.2926799058914185
+    },
+    {
+      "key": "feff69906d6d5fd33f52766d7e5c6ef8f1b5610871ba74d25fa70bd1c0aeb1c8",
+      "action": "reuse",
+      "seed": 44,
+      "model": "gru",
+      "width": 32,
+      "lr": 0.003,
+      "loss": 1.5178792476654053
+    },
+    {
+      "key": "dfd1024f3a5ad91d070c6847878a8c9372cca27d0f5a1ad0c72423c341c390ab",
+      "action": "reuse",
+      "seed": 42,
+      "model": "gru",
+      "width": 32,
+      "lr": 0.01,
+      "loss": 1.0803487300872803
+    },
+    {
+      "key": "e42fbac697569695928794306580d27ab8c46c8beba514cdc8a9cb2604f7a7d9",
+      "action": "reuse",
+      "seed": 43,
+      "model": "gru",
+      "width": 32,
+      "lr": 0.01,
+      "loss": 1.0661262273788452
+    },
+    {
+      "key": "a6a39c7e2df031f8ed529e2f738fe7f904b5db18767dd7cd9d530fa41c2cde57",
+      "action": "reuse",
+      "seed": 44,
+      "model": "gru",
+      "width": 32,
+      "lr": 0.01,
+      "loss": 1.113832712173462
+    },
+    {
+      "key": "02a5dc78a414e5858566bd8056c45a22c2796ba06e1726a09a0e3402311dd6a3",
+      "action": "reuse",
+      "seed": 42,
+      "model": "ctm",
+      "width": 16,
+      "lr": 0.001,
+      "loss": 2.2644312381744385
+    },
+    {
+      "key": "5dafa416298255c7aab347974e1869018de889f941f0c102a83b625ede97c313",
+      "action": "reuse",
+      "seed": 43,
+      "model": "ctm",
+      "width": 16,
+      "lr": 0.001,
+      "loss": 2.4204304218292236
+    },
+    {
+      "key": "2e1a285774ce6a3806b5f779e59542d9806ca31353d439d5ecd581900faa4741",
+      "action": "reuse",
+      "seed": 44,
+      "model": "ctm",
+      "width": 16,
+      "lr": 0.001,
+      "loss": 2.2758147716522217
+    },
+    {
+      "key": "bcbfc0bfbc011e71dce02aa0c0d76af94dd374b5c97338f59131cb7710392786",
+      "action": "reuse",
+      "seed": 42,
+      "model": "ctm",
+      "width": 16,
+      "lr": 0.003,
+      "loss": 2.1158273220062256
+    },
+    {
+      "key": "381a5e7775976046398ec706ee6f2dfea3c16b6db032f8e4701d0de0a0dc8f81",
+      "action": "reuse",
+      "seed": 43,
+      "model": "ctm",
+      "width": 16,
+      "lr": 0.003,
+      "loss": 2.1801345348358154
+    },
+    {
+      "key": "b029b88c16476a1e6ae66a44f8f03053aaddc81ae3ca485d9eb661ee843019d0",
+      "action": "reuse",
+      "seed": 44,
+      "model": "ctm",
+      "width": 16,
+      "lr": 0.003,
+      "loss": 2.212031364440918
+    },
+    {
+      "key": "5e805f39c13ada91b4dfdf1cb50de3c269f7e8be49d0272413f6302d8e8d5ef7",
+      "action": "reuse",
+      "seed": 42,
+      "model": "ctm",
+      "width": 16,
+      "lr": 0.01,
+      "loss": 1.8950538635253906
+    },
+    {
+      "key": "7a9e3202d1bb757b5da94bdc2940b57637b9eb0f571b0bc22b9ba828e775aa9d",
+      "action": "reuse",
+      "seed": 43,
+      "model": "ctm",
+      "width": 16,
+      "lr": 0.01,
+      "loss": 1.9001827239990234
+    },
+    {
+      "key": "37816e8fcde4afd1e87a4b86717a145286d65e0aef56a8d4f0e34aa1d190bbf9",
+      "action": "reuse",
+      "seed": 44,
+      "model": "ctm",
+      "width": 16,
+      "lr": 0.01,
+      "loss": 2.084958076477051
+    },
+    {
+      "key": "2c9613c5279ad9c0a94a42a15f0ec0904665436ec18b9abb180e88b9f14399d8",
+      "action": "reuse",
+      "seed": 42,
+      "model": "ctm",
+      "width": 32,
+      "lr": 0.001,
+      "loss": 2.2257280349731445
+    },
+    {
+      "key": "b3e2b14ce487672f60faf08e8e9dbfed9bb65d62c3f2486f093f48c50b420c37",
+      "action": "reuse",
+      "seed": 43,
+      "model": "ctm",
+      "width": 32,
+      "lr": 0.001,
+      "loss": 1.9496766328811646
+    },
+    {
+      "key": "f055dd3b07b3a625449a66b8b4c61dc6eef03c9ffcf14ca45e8d5335ab7a7682",
+      "action": "reuse",
+      "seed": 44,
+      "model": "ctm",
+      "width": 32,
+      "lr": 0.001,
+      "loss": 2.171814441680908
+    },
+    {
+      "key": "3b718536aa7793c4f8d3350dc76ef9e93b6a756105c48b1d18c7e01fcf876459",
+      "action": "reuse",
+      "seed": 42,
+      "model": "ctm",
+      "width": 32,
+      "lr": 0.003,
+      "loss": 2.031644821166992
+    },
+    {
+      "key": "52eb89938d1c50f78bc9bfda2994febf38dfea6410db4f18864c5c8130e6bb9b",
+      "action": "reuse",
+      "seed": 43,
+      "model": "ctm",
+      "width": 32,
+      "lr": 0.003,
+      "loss": 1.809106469154358
+    },
+    {
+      "key": "8dc61d0d36584ebc484295d2092d08ad489b953a0bcebb50b8c82083042496d2",
+      "action": "reuse",
+      "seed": 44,
+      "model": "ctm",
+      "width": 32,
+      "lr": 0.003,
+      "loss": 1.9374558925628662
+    },
+    {
+      "key": "385d18b2762885a58cdf8cdef79c14b602d968058106e2864e5ad3ede59ebdf6",
+      "action": "reuse",
+      "seed": 42,
+      "model": "ctm",
+      "width": 32,
+      "lr": 0.01,
+      "loss": 1.7912410497665405
+    },
+    {
+      "key": "88c5ce63d9cdf166157f44ebe7f2972a68258a2f4aec1ded3ad6f075959f27ce",
+      "action": "reuse",
+      "seed": 43,
+      "model": "ctm",
+      "width": 32,
+      "lr": 0.01,
+      "loss": 1.7475415468215942
+    },
+    {
+      "key": "72e61dbf7f071945e1d47eac32d2874503ed35c55fd8a1d979a5637e09595c37",
+      "action": "reuse",
+      "seed": 44,
+      "model": "ctm",
+      "width": 32,
+      "lr": 0.01,
+      "loss": 1.8060961961746216
+    }
+  ],
+  "winner": {
+    "model": "gru",
+    "width": 32,
+    "lr": 0.01,
+    "score": 1.1112619613584032
+  },
+  "ranking": [
+    {
+      "model": "gru",
+      "width": 32,
+      "lr": 0.01,
+      "score": 1.1112619613584032
+    },
+    {
+      "model": "gru",
+      "width": 32,
+      "lr": 0.003,
+      "score": 1.527654605876537
+    },
+    {
+      "model": "gru",
+      "width": 16,
+      "lr": 0.01,
+      "score": 1.758469571544799
+    },
+    {
+      "model": "ctm",
+      "width": 32,
+      "lr": 0.01,
+      "score": 1.8120646416017634
+    },
+    {
+      "model": "gru",
+      "width": 32,
+      "lr": 0.001,
+      "score": 2.0174949622650207
+    },
+    {
+      "model": "ctm",
+      "width": 32,
+      "lr": 0.003,
+      "score": 2.037774362892714
+    },
+    {
+      "model": "ctm",
+      "width": 16,
+      "lr": 0.01,
+      "score": 2.068255958326653
+    },
+    {
+      "model": "ctm",
+      "width": 16,
+      "lr": 0.003,
+      "score": 2.218334548368309
+    },
+    {
+      "model": "ctm",
+      "width": 32,
+      "lr": 0.001,
+      "score": 2.262059135834598
+    },
+    {
+      "model": "gru",
+      "width": 16,
+      "lr": 0.003,
+      "score": 2.2866008117381806
+    },
+    {
+      "model": "ctm",
+      "width": 16,
+      "lr": 0.001,
+      "score": 2.40719196157852
+    },
+    {
+      "model": "gru",
+      "width": 16,
+      "lr": 0.001,
+      "score": 2.554458198180623
+    }
+  ]
+}

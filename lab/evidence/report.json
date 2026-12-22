@@ -1,0 +1,610 @@
+{
+  "completed": 12,
+  "groups": [
+    {
+      "estimated_cost": 0.0,
+      "estimated_cost_sd": 0.0,
+      "id1": 0.14127604166666666,
+      "id1_sd": 0.04639785365259592,
+      "id2": 0.2623697916666667,
+      "id2_sd": 0.13353339127456645,
+      "id_delta": 0.12109375,
+      "id_delta_sd": 0.0886684333032513,
+      "model": "ctm",
+      "ood1": 0.10416666666666667,
+      "ood1_sd": 0.033279629997739736,
+      "ood2": 0.09309895833333333,
+      "ood2_sd": 0.07893460711576915,
+      "ood_delta": -0.011067708333333334,
+      "ood_delta_sd": 0.07565261042550157,
+      "params": 1401,
+      "seconds": 0.4393219666668908,
+      "seconds_sd": 0.04588854453899938,
+      "seeds": 3,
+      "validation": 2.1693310737609863,
+      "validation_sd": 0.049003474607322836,
+      "width": 16
+    },
+    {
+      "estimated_cost": 0.0,
+      "estimated_cost_sd": 0.0,
+      "id1": 0.314453125,
+      "id1_sd": 0.12613921790990254,
+      "id2": 0.44921875,
+      "id2_sd": 0.11764234645605935,
+      "id_delta": 0.134765625,
+      "id_delta_sd": 0.0417530436063124,
+      "model": "ctm",
+      "ood1": 0.103515625,
+      "ood1_sd": 0.05437269885576193,
+      "ood2": 0.042317708333333336,
+      "ood2_sd": 0.018767624095572363,
+      "ood_delta": -0.061197916666666664,
+      "ood_delta_sd": 0.07314011985334354,
+      "params": 4329,
+      "seconds": 0.41002439833346216,
+      "seconds_sd": 0.05704728381382545,
+      "seeds": 3,
+      "validation": 1.9260690609614055,
+      "validation_sd": 0.11170530193130852,
+      "width": 32
+    },
+    {
+      "estimated_cost": 0.0,
+      "estimated_cost_sd": 0.0,
+      "id1": 0.4010416666666667,
+      "id1_sd": 0.23650023863486683,
+      "id2": 0.4251302083333333,
+      "id2_sd": 0.23047150863461996,
+      "id_delta": 0.024088541666666668,
+      "id_delta_sd": 0.009830513587592122,
+      "model": "gru",
+      "ood1": 0.06640625,
+      "ood1_sd": 0.08626977666155382,
+      "ood2": 0.09114583333333333,
+      "ood2_sd": 0.06229621725992545,
+      "ood_delta": 0.024739583333333332,
+      "ood_delta_sd": 0.07208945305338679,
+      "params": 1961,
+      "seconds": 1.098444166666468,
+      "seconds_sd": 1.68038869069776,
+      "seeds": 3,
+      "validation": 2.005355954170227,
+      "validation_sd": 0.2812448575679538,
+      "width": 16
+    },
+    {
+      "estimated_cost": 0.0,
+      "estimated_cost_sd": 0.0,
+      "id1": 0.8489583333333334,
+      "id1_sd": 0.021513947450336336,
+      "id2": 0.8723958333333334,
+      "id2_sd": 0.004510548978043951,
+      "id_delta": 0.0234375,
+      "id_delta_sd": 0.017026948998205758,
+      "model": "gru",
+      "ood1": 0.021484375,
+      "ood1_sd": 0.005167483029423029,
+      "ood2": 0.018229166666666668,
+      "ood2_sd": 0.0022552744890219755,
+      "ood_delta": -0.0032552083333333335,
+      "ood_delta_sd": 0.004915256793796061,
+      "params": 6985,
+      "seconds": 0.14648964733320705,
+      "seconds_sd": 0.011340954861419391,
+      "seeds": 3,
+      "validation": 1.4140377044677734,
+      "validation_sd": 0.11361690140876364,
+      "width": 32
+    }
+  ],
+  "planned": 12,
+  "runs": [
+    {
+      "best_step": 12,
+      "checkpoint_sha256": "62ea4dfc6d76f593c9be85de34c8dc79330c4c4cc6a619de72207676998d9a65",
+      "estimated_cost": 0.0,
+      "id1": 0.169921875,
+      "id1_metrics": {
+        "accuracy": 0.169921875,
+        "coverage": 1.0,
+        "n": 512,
+        "nll": 2.1823821663856506
+      },
+      "id2": 0.1953125,
+      "id2_metrics": {
+        "accuracy": 0.1953125,
+        "coverage": 1.0,
+        "n": 512,
+        "nll": 2.1440733671188354
+      },
+      "id_delta": 0.025390625,
+      "model": "gru",
+      "ood1": 0.166015625,
+      "ood1_metrics": {
+        "accuracy": 0.166015625,
+        "coverage": 1.0,
+        "n": 512,
+        "nll": 2.2385910153388977
+      },
+      "ood2": 0.1328125,
+      "ood2_metrics": {
+        "accuracy": 0.1328125,
+        "coverage": 1.0,
+        "n": 512,
+        "nll": 2.2065741419792175
+      },
+      "ood_delta": -0.033203125,
+      "params": 1961,
+      "seconds": 3.0387893299998723,
+      "seed": 42,
+      "step": 12,
+      "validation": 2.2520360946655273,
+      "width": 16
+    },
+    {
+      "best_step": 12,
+      "checkpoint_sha256": "a0ee07eb8d92c208ac9f49282b93773823b0c6345037f49c31e9d28cc213eef0",
+      "estimated_cost": 0.0,
+      "id1": 0.390625,
+      "id1_metrics": {
+        "accuracy": 0.390625,
+        "coverage": 1.0,
+        "n": 512,
+        "nll": 1.9069100320339203
+      },
+      "id2": 0.423828125,
+      "id2_metrics": {
+        "accuracy": 0.423828125,
+        "coverage": 1.0,
+        "n": 512,
+        "nll": 1.860464334487915
+      },
+      "id_delta": 0.033203125,
+      "model": "gru",
+      "ood1": 0.017578125,
+      "ood1_metrics": {
+        "accuracy": 0.017578125,
+        "coverage": 1.0,
+        "n": 512,
+        "nll": 2.5134047865867615
+      },
+      "ood2": 0.01953125,
+      "ood2_metrics": {
+        "accuracy": 0.01953125,
+        "coverage": 1.0,
+        "n": 512,
+        "nll": 2.486736536026001
+      },
+      "ood_delta": 0.001953125,
+      "params": 1961,
+      "seconds": 0.12699206499974025,
+      "seed": 43,
+      "step": 12,
+      "validation": 2.0649375915527344,
+      "width": 16
+    },
+    {
+      "best_step": 12,
+      "checkpoint_sha256": "e956ebf5cc809ee5578a8536c66494947b5ae6bb983e3eeedebc5d1aa2df01b6",
+      "estimated_cost": 0.0,
+      "id1": 0.642578125,
+      "id1_metrics": {
+        "accuracy": 0.642578125,
+        "coverage": 1.0,
+        "n": 512,
+        "nll": 1.668958306312561
+      },
+      "id2": 0.65625,
+      "id2_metrics": {
+        "accuracy": 0.65625,
+        "coverage": 1.0,
+        "n": 512,
+        "nll": 1.7050472497940063
+      },
+      "id_delta": 0.013671875,
+      "model": "gru",
+      "ood1": 0.015625,
+      "ood1_metrics": {
+        "accuracy": 0.015625,
+        "coverage": 1.0,
+        "n": 512,
+        "nll": 2.708451807498932
+      },
+      "ood2": 0.12109375,
+      "ood2_metrics": {
+        "accuracy": 0.12109375,
+        "coverage": 1.0,
+        "n": 512,
+        "nll": 2.692067503929138
+      },
+      "ood_delta": 0.10546875,
+      "params": 1961,
+      "seconds": 0.12955110499979128,
+      "seed": 44,
+      "step": 12,
+      "validation": 1.6990941762924194,
+      "width": 16
+    },
+    {
+      "best_step": 12,
+      "checkpoint_sha256": "90b0002ac95a00aaa46f1d541af4f6857e20ec9fb857a0d79a50793978169f86",
+      "estimated_cost": 0.0,
+      "id1": 0.859375,
+      "id1_metrics": {
+        "accuracy": 0.859375,
+        "coverage": 1.0,
+        "n": 512,
+        "nll": 1.3288701176643372
+      },
+      "id2": 0.875,
+      "id2_metrics": {
+        "accuracy": 0.875,
+        "coverage": 1.0,
+        "n": 512,
+        "nll": 1.3810059428215027
+      },
+      "id_delta": 0.015625,
+      "model": "gru",
+      "ood1": 0.02734375,
+      "ood1_metrics": {
+        "accuracy": 0.02734375,
+        "coverage": 1.0,
+        "n": 512,
+        "nll": 2.5537862181663513
+      },
+      "ood2": 0.01953125,
+      "ood2_metrics": {
+        "accuracy": 0.01953125,
+        "coverage": 1.0,
+        "n": 512,
+        "nll": 2.5182827711105347
+      },
+      "ood_delta": -0.0078125,
+      "params": 6985,
+      "seconds": 0.15636540700006663,
+      "seed": 42,
+      "step": 12,
+      "validation": 1.4315539598464966,
+      "width": 32
+    },
+    {
+      "best_step": 12,
+      "checkpoint_sha256": "6ffac5dc22d6fcf0c72dc68a83edbf7b110c3d2a0cf1fe29758fb6d5d17a7c44",
+      "estimated_cost": 0.0,
+      "id1": 0.86328125,
+      "id1_metrics": {
+        "accuracy": 0.86328125,
+        "coverage": 1.0,
+        "n": 512,
+        "nll": 1.1484128832817078
+      },
+      "id2": 0.875,
+      "id2_metrics": {
+        "accuracy": 0.875,
+        "coverage": 1.0,
+        "n": 512,
+        "nll": 1.0890465080738068
+      },
+      "id_delta": 0.01171875,
+      "model": "gru",
+      "ood1": 0.017578125,
+      "ood1_metrics": {
+        "accuracy": 0.017578125,
+        "coverage": 1.0,
+        "n": 512,
+        "nll": 2.7871187925338745
+      },
+      "ood2": 0.01953125,
+      "ood2_metrics": {
+        "accuracy": 0.01953125,
+        "coverage": 1.0,
+        "n": 512,
+        "nll": 2.7895090579986572
+      },
+      "ood_delta": 0.001953125,
+      "params": 6985,
+      "seconds": 0.14899953799977084,
+      "seed": 43,
+      "step": 12,
+      "validation": 1.2926799058914185,
+      "width": 32
+    },
+    {
+      "best_step": 12,
+      "checkpoint_sha256": "6fa8fcf418a3c3f295ef23b1cf63dea54dc2e9a58f990962d50aff0322a5c55a",
+      "estimated_cost": 0.0,
+      "id1": 0.82421875,
+      "id1_metrics": {
+        "accuracy": 0.82421875,
+        "coverage": 1.0,
+        "n": 512,
+        "nll": 1.3635333478450775
+      },
+      "id2": 0.8671875,
+      "id2_metrics": {
+        "accuracy": 0.8671875,
+        "coverage": 1.0,
+        "n": 512,
+        "nll": 1.309346467256546
+      },
+      "id_delta": 0.04296875,
+      "model": "gru",
+      "ood1": 0.01953125,
+      "ood1_metrics": {
+        "accuracy": 0.01953125,
+        "coverage": 1.0,
+        "n": 512,
+        "nll": 2.508010685443878
+      },
+      "ood2": 0.015625,
+      "ood2_metrics": {
+        "accuracy": 0.015625,
+        "coverage": 1.0,
+        "n": 512,
+        "nll": 2.4248369336128235
+      },
+      "ood_delta": -0.00390625,
+      "params": 6985,
+      "seconds": 0.1341039969997837,
+      "seed": 44,
+      "step": 12,
+      "validation": 1.5178792476654053,
+      "width": 32
+    },
+    {
+      "best_step": 12,
+      "checkpoint_sha256": "0251525a594387aaa729e2b6baa6dfe874e8e1bd420bd2fc76b368730e9834c7",
+      "estimated_cost": 0.0,
+      "id1": 0.171875,
+      "id1_metrics": {
+        "accuracy": 0.171875,
+        "coverage": 1.0,
+        "n": 512,
+        "nll": 2.027375727891922
+      },
+      "id2": 0.322265625,
+      "id2_metrics": {
+        "accuracy": 0.322265625,
+        "coverage": 1.0,
+        "n": 512,
+        "nll": 1.9579388499259949
+      },
+      "id_delta": 0.150390625,
+      "model": "ctm",
+      "ood1": 0.072265625,
+      "ood1_metrics": {
+        "accuracy": 0.072265625,
+        "coverage": 1.0,
+        "n": 512,
+        "nll": 2.3293920159339905
+      },
+      "ood2": 0.021484375,
+      "ood2_metrics": {
+        "accuracy": 0.021484375,
+        "coverage": 1.0,
+        "n": 512,
+        "nll": 2.477007031440735
+      },
+      "ood_delta": -0.05078125,
+      "params": 1401,
+      "seconds": 0.45668739800021285,
+      "seed": 42,
+      "step": 12,
+      "validation": 2.1158273220062256,
+      "width": 16
+    },
+    {
+      "best_step": 12,
+      "checkpoint_sha256": "0f74d26d6592142d8cd1fcab17938a115e0c4d9a7b985c53af527f6520549101",
+      "estimated_cost": 0.0,
+      "id1": 0.1640625,
+      "id1_metrics": {
+        "accuracy": 0.1640625,
+        "coverage": 1.0,
+        "n": 512,
+        "nll": 2.053118944168091
+      },
+      "id2": 0.35546875,
+      "id2_metrics": {
+        "accuracy": 0.35546875,
+        "coverage": 1.0,
+        "n": 512,
+        "nll": 2.037413239479065
+      },
+      "id_delta": 0.19140625,
+      "model": "ctm",
+      "ood1": 0.138671875,
+      "ood1_metrics": {
+        "accuracy": 0.138671875,
+        "coverage": 1.0,
+        "n": 512,
+        "nll": 2.228170871734619
+      },
+      "ood2": 0.080078125,
+      "ood2_metrics": {
+        "accuracy": 0.080078125,
+        "coverage": 1.0,
+        "n": 512,
+        "nll": 2.301093101501465
+      },
+      "ood_delta": -0.05859375,
+      "params": 1401,
+      "seconds": 0.47399348800036023,
+      "seed": 43,
+      "step": 12,
+      "validation": 2.1801345348358154,
+      "width": 16
+    },
+    {
+      "best_step": 12,
+      "checkpoint_sha256": "9ce195ce86249306c9c36955cc40f53f04f6a7824e977898efc6c317519afe27",
+      "estimated_cost": 0.0,
+      "id1": 0.087890625,
+      "id1_metrics": {
+        "accuracy": 0.087890625,
+        "coverage": 1.0,
+        "n": 512,
+        "nll": 2.2191709876060486
+      },
+      "id2": 0.109375,
+      "id2_metrics": {
+        "accuracy": 0.109375,
+        "coverage": 1.0,
+        "n": 512,
+        "nll": 2.111882448196411
+      },
+      "id_delta": 0.021484375,
+      "model": "ctm",
+      "ood1": 0.1015625,
+      "ood1_metrics": {
+        "accuracy": 0.1015625,
+        "coverage": 1.0,
+        "n": 512,
+        "nll": 2.44094979763031
+      },
+      "ood2": 0.177734375,
+      "ood2_metrics": {
+        "accuracy": 0.177734375,
+        "coverage": 1.0,
+        "n": 512,
+        "nll": 2.3855408430099487
+      },
+      "ood_delta": 0.076171875,
+      "params": 1401,
+      "seconds": 0.3872850140000992,
+      "seed": 44,
+      "step": 12,
+      "validation": 2.212031364440918,
+      "width": 16
+    },
+    {
+      "best_step": 12,
+      "checkpoint_sha256": "dd024c6e13c9f560138aa9cc5811c4b6762fa19c01c88079acd2f565cdd49d96",
+      "estimated_cost": 0.0,
+      "id1": 0.1796875,
+      "id1_metrics": {
+        "accuracy": 0.1796875,
+        "coverage": 1.0,
+        "n": 512,
+        "nll": 2.019548714160919
+      },
+      "id2": 0.34765625,
+      "id2_metrics": {
+        "accuracy": 0.34765625,
+        "coverage": 1.0,
+        "n": 512,
+        "nll": 1.9394778907299042
+      },
+      "id_delta": 0.16796875,
+      "model": "ctm",
+      "ood1": 0.11328125,
+      "ood1_metrics": {
+        "accuracy": 0.11328125,
+        "coverage": 1.0,
+        "n": 512,
+        "nll": 2.2853695154190063
+      },
+      "ood2": 0.0390625,
+      "ood2_metrics": {
+        "accuracy": 0.0390625,
+        "coverage": 1.0,
+        "n": 512,
+        "nll": 2.3553521633148193
+      },
+      "ood_delta": -0.07421875,
+      "params": 4329,
+      "seconds": 0.47563172600030157,
+      "seed": 42,
+      "step": 12,
+      "validation": 2.031644821166992,
+      "width": 32
+    },
+    {
+      "best_step": 12,
+      "checkpoint_sha256": "67961747b12e28a15fb714778136cc2614779c408f67eae32e82d7db7bf712ae",
+      "estimated_cost": 0.0,
+      "id1": 0.4296875,
+      "id1_metrics": {
+        "accuracy": 0.4296875,
+        "coverage": 1.0,
+        "n": 512,
+        "nll": 1.9116054773330688
+      },
+      "id2": 0.578125,
+      "id2_metrics": {
+        "accuracy": 0.578125,
+        "coverage": 1.0,
+        "n": 512,
+        "nll": 1.7087165713310242
+      },
+      "id_delta": 0.1484375,
+      "model": "ctm",
+      "ood1": 0.15234375,
+      "ood1_metrics": {
+        "accuracy": 0.15234375,
+        "coverage": 1.0,
+        "n": 512,
+        "nll": 2.3588454723358154
+      },
+      "ood2": 0.025390625,
+      "ood2_metrics": {
+        "accuracy": 0.025390625,
+        "coverage": 1.0,
+        "n": 512,
+        "nll": 2.5047654509544373
+      },
+      "ood_delta": -0.126953125,
+      "params": 4329,
+      "seconds": 0.38233458900003825,
+      "seed": 43,
+      "step": 12,
+      "validation": 1.809106469154358,
+      "width": 32
+    },
+    {
+      "best_step": 12,
+      "checkpoint_sha256": "41568a1d95d8a53410df29efa728abd38d5baa524be3d13070dd1a046b57492d",
+      "estimated_cost": 0.0,
+      "id1": 0.333984375,
+      "id1_metrics": {
+        "accuracy": 0.333984375,
+        "coverage": 1.0,
+        "n": 512,
+        "nll": 1.9439617693424225
+      },
+      "id2": 0.421875,
+      "id2_metrics": {
+        "accuracy": 0.421875,
+        "coverage": 1.0,
+        "n": 512,
+        "nll": 1.8336184918880463
+      },
+      "id_delta": 0.087890625,
+      "model": "ctm",
+      "ood1": 0.044921875,
+      "ood1_metrics": {
+        "accuracy": 0.044921875,
+        "coverage": 1.0,
+        "n": 512,
+        "nll": 2.5317336916923523
+      },
+      "ood2": 0.0625,
+      "ood2_metrics": {
+        "accuracy": 0.0625,
+        "coverage": 1.0,
+        "n": 512,
+        "nll": 2.3657107949256897
+      },
+      "ood_delta": 0.017578125,
+      "params": 4329,
+      "seconds": 0.37210688000004666,
+      "seed": 44,
+      "step": 12,
+      "validation": 1.9374558925628662,
+      "width": 32
+    }
+  ],
+  "total_estimated_cost": 0.0,
+  "total_seconds": 6.282840537000084
+}
