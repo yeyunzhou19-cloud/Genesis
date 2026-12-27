@@ -23,3 +23,21 @@
 |尚未验证|长程推理、生成问答、跨语言与商用数据授权。experiments/s18/prepare.py 与 s19/prepare.py 取 Gutenberg 文本；sources.sha256 验证字节，授权须逐书按使用地区核实。无子词分词器。s28/scale.py 使用训练书前 1999 高频字符及 0 未知，排除 23950、25327、24032；末段 −100 是训练填充。不能把汉字首选率当作通用能力。|
 
 依赖与边界另见根目录 THIRD_PARTY_NOTICES.md。源码和结果均不包含新语料副本。阶段提交由分支 git log 与 experiments/h0/branches.tsv 回查，避免自引用提交哈希。
+
+## 独立环境复核
+
+H0 首次审计提交 07423a6 的直接父提交与远端 research/genesis-v0.1 均为 b60f8a4。无 AGENTS.md，开始时工作树干净，H1 尚不存在。以下在 Linux CPU、Python 3.12.14 的新环境运行。完整日志见 experiments/h0/ 下 tests.log、tests-ctm.log、smoke.log、smoke-{42,43}.csv、environment.txt。未引入独立 S19 分支。
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install --extra-index-url https://download.pytorch.org/whl/cpu -r requirements.lock
+python -m pip install --no-deps -e .
+python -m unittest discover -s tests -v
+genesis-train README.md --config configs/smoke.toml --out runs/h0-smoke
+genesis-train README.md --config configs/smoke.toml --out runs/h0-smoke --resume
+python tools/prepare_ctm.py
+PYTHONPATH=runs/upstream python -m unittest discover -s tests -v
+```
+
+默认环境 37 通过、3 错误、4 跳过。test_s40、test_s41、test_scaling 的三个用例直接依赖未加入路径的 models.cells，Core 已对可选后端设置跳过。按 CI 添加上游路径后 44 通过、0 失败、0 跳过。README 流程验证末次损失为 5.3841 和 5.5013。已完成运行的恢复未改变任何 best/last 文件摘要，不能代替中途续训测试。修改前另存原版 Config(width=12,length=6,batch=4,steps=5,interval=1)，文本“天地玄黄宇宙洪荒”重复 50 次、种子 42、单线程，分别在 4 和 5 步保存（legacy.sha256）。H1 用前者实续一步对照后者。未提交权重。
