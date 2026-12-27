@@ -1,0 +1,42 @@
+stage,report,topic,files,entry_points,evidence
+1,experiments/s1/README.md,Genesis S1 · 前缀奇偶性试验,35,depth.py run.py status.py summarize.py verify.py,depth.csv metrics.csv
+2,experiments/s2/README.md,Genesis S2 · 延长训练深度能否改善推理？,55,audit.py evaluate.py run.py,scores.csv summary.csv
+3,experiments/s3/README.md,Genesis S3 · 记忆读写和顺序推理,48,confirm.py diagnose.py measure.py prepare.py train.py,confirmation.csv positions.csv scores.csv summary.csv
+4,experiments/s4/README.md,Genesis S4 · 记忆、遗忘与长度泛化,106,controls.py lengths.py memory.py parity.py recall.py summarize.py,controls.csv length-summary.csv lengths.csv memory-summary.csv memory.csv
+5,experiments/s5/README.md,Genesis S5 · 记忆能否既保留旧任务，又按键更新？,79,audit.py distribution.py drift.py evaluate.py fit.py overwrite.py restart.py slots.py verify.py,distribution.csv drift.csv overwrite-all.csv overwrite.csv restart.csv scores.csv slots.csv summary.csv
+6,experiments/s6/README.md,Genesis S6 · CMM 与外部记忆槽的联合训练,105,audit.py confirm.py continual.py evaluate.py experiment.py interference.py report.py robustness.py,confirmation.csv interference.csv robustness.csv scores.csv summary.csv
+7,experiments/s7/README.md,Genesis S7 · 裁剪、陌生键与持续学习,83,ablate.py audit.py combined.py prune.py replay.py transfer.py,ablate-summary.csv ablate.csv combined-summary.csv combined.csv prune-summary.csv prune.csv replay-summary.csv replay.csv transfer-summary.csv transfer.csv
+8,experiments/s8/README.md,Genesis S8 · 来源变化后，反馈能否纠正旧判断？,38,aggregate_s8.py audit.py checks.py model.py pair_task.py random_change.py speed.py streams.py,alarms.csv correction.csv detection.csv pair-summary.csv pair.csv random-summary.csv random.csv repair-summary.csv repairs.csv streams.csv summary.csv timing.csv windows.csv
+9,experiments/s9/README.md,S9 选择性复查和记忆写回,30,evaluate_s9.py gate.py study.py summary_s9.py verify_s9.py,calibration-summary.csv calibration.csv controls-summary.csv controls.csv selection-summary.csv selection.csv writeback-summary.csv writeback.csv
+10,experiments/s10/README.md,S10 持续校验与可逆写回,7,review_s10.py verify.py,holdout-rounds.csv holdout-summary.csv rounds.csv summary.csv
+11,experiments/s11/README.md,S11 历史反馈能否改善下一轮记忆更新？,18,meta.py transfer_s11.py verify.py,endpoints.csv paired.csv summary.csv
+12,experiments/s12/README.md,S12 延迟抽查、失效检测与回滚,9,trial.py verify.py,alarms.csv holdout-alarms.csv holdout-summary.csv summary.csv
+13,experiments/s13/README.md,S13 什么时候该忘记旧值？,16,adaptive.py verify.py,fresh-summary.csv holdout-summary.csv loss.csv summary.csv
+14,experiments/s14/README.md,S14 陌生键检索与可逆记忆更新,10,paired.py pipeline.py verify.py,holdout-paired.csv holdout-summary.csv paired.csv summary.csv
+15,experiments/s15/README.md,S15 百万参数字符语言模型,44,chinese.py generate.py language.py pack.py score.py verify.py,chinese-summary.csv chinese.csv scores.csv summary.csv
+16,experiments/s16/README.md,S16 中文字符模型与空白计算步,120,depth.py evaluate16.py generate16.py matched.py memory16.py pack.py prepare.py verify16.py,matched-summary.csv matched.csv scores.csv summary.csv
+17,experiments/s17/README.md,S17 自适应计算步数,28,benchmark.py diagnose.py dynamic.py policy.py repeat.py verify17.py,blocks.csv continuations.csv diagnostic.csv repeat-summary.csv summary.csv timing-summary.csv timing.csv
+18,experiments/s18/README.md,S18 训练量、上下文与中文下一字符预测,122,control12.py count18.py coverage.py diagnostics18.py errors18.py evaluate18.py plot18.py prepare.py replica_eval.py replicate.py results18.py study18.py verify18.py,counts.csv coverage.csv errors.csv fragments.csv paired.csv samples.csv summary.csv test.csv validation.csv vocab.csv
+19,experiments/s19/README.md,S19 同等训练量下，完整覆盖能否改善下一字符预测？,7,prepare.py report.py study.py test_study.py,fragments.csv summary.csv
+20,experiments/s20/README.md,S20 完整覆盖能否让神经模型猜中更多汉字？,73,archive.py evaluate.py test_s20.py train20.py,fragments.csv summary.csv
+21,experiments/s21/README.md,S21 单步训练后，临时增加内部步数会怎样？,81,predictions.py replica.py study21.py test_s21.py verify.py,depth-42.csv depth-43.csv depth-fragments-42.csv depth-fragments-43.csv fragments.csv predictions-42.csv predictions-43.csv summary.csv timing.csv
+22,experiments/s22/README.md,S22 两步训练能否提高下一字符命中率？,58,evaluate22.py test_s22.py train22.py,fragments.csv paired.csv pooled.csv timing.csv
+23,experiments/s23/README.md,S23 混合步数训练能否支持逐字切换？,43,evaluate23.py test_s23.py train23.py verify.py,ctm.csv fragments.csv gru.csv paired.csv pooled.csv timing.csv
+24,experiments/s24/README.md,S24 逐字符混合训练能否减少切换步数时的损失？,43,evaluate24.py test_s24.py train24.py verify.py,ctm.csv fragments.csv gru.csv paired.csv pooled.csv timing.csv
+25,experiments/s25/README.md,S25 把额外计算分给最不确定的位置有用吗？,7,policy.py study25.py test_s25.py,fragments.csv paired.csv pooled.csv timing.csv
+26,experiments/s26/README.md,S26 有限记忆中的来源、保留和纠错,8,memory.py study26.py test_memory.py verify.py,fragments.csv paired.csv pooled.csv summary.csv
+27,experiments/s27/README.md,S27 把 GRU 从 1M 扩到 10M,94,evaluate.py scale.py verify.py,cost.csv fragments.csv summary.csv train-1000.csv train-196.csv
+28,experiments/s28/README.md,S28 千万参数 GRU 完整遍历与记忆对照,85,assess.py scale.py verify.py,fragments.csv paired.csv summary.csv train-1000.csv
+29,experiments/s29/README.md,S29 千万参数 GRU 逐字符混合步数训练,162,evaluate.py train.py verify.py,fragments.csv paired.csv summary.csv train.csv
+30,experiments/s30/README.md,S30 原则约束、评价与一次修正,8,audit.py study.py,fragments.csv paired.csv pressure.csv split.csv summary.csv
+31,experiments/s31/README.md,S31 多轮修正能否保护已经正确的答案？,4,study.py,fragments.csv paired.csv summary.csv
+32,experiments/s32/README.md,S32 来源独立性与历史可信度,5,study.py summarize.py,audit.csv fragments.csv summary.csv
+33,experiments/s33/README.md,S33 无标签的动态异常检测,6,study.py summarize.py,fragments.csv sensitivity.csv signals.csv summary.csv
+34,experiments/s34/README.md,S34 按历史一致率校准报警,6,generate.py study.py,by_book.csv fragments.csv signals.csv summary.csv
+35,experiments/s35/README.md,S35 可学习的可信度评估器,4,study.py,by_book.csv summary.csv
+36,experiments/s36/README.md,S36 把建议频率与内容分开,6,generate.py study.py,by_book.csv fragments.csv signals.csv summary.csv
+37,experiments/s37/README.md,S37 上下文能否帮助决定是否接受修正,6,generate.py study.py,by_book.csv summary.csv
+38,experiments/s38/README.md,S38 配平排名与概率后，内部状态是否仍有帮助？,6,generate.py study.py,balance.csv pairs.csv summary.csv
+39,experiments/s39/README.md,S39 百万与千万参数的短程训练对照,15,paired.py summarize.py train.py verify.py,CTM-1276-39.csv CTM-1276-40.csv CTM-216-39.csv CTM-216-40.csv GRU-1000-39.csv GRU-1000-40.csv GRU-196-39.csv GRU-196-40.csv paired.csv summary.csv
+40,experiments/s40/README.md,S40 千万参数 CTM 完整遍历,12,evaluate.py train.py verify.py,fragments-1258.csv fragments-250.csv paired-1258.csv paired-250.csv summary-1258.csv summary-250.csv train.csv
+41,experiments/s41/README.md,S41 冻结单步 CTM 后，额外计算有用吗？,8,optional.py study.py summarize.py,fragments.csv optional.csv paired.csv summary.csv
