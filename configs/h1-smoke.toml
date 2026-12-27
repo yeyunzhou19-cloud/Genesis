@@ -1,0 +1,14 @@
+model = "transformer"
+seeds = [41,42,43]
+tick_policy = "one"
+width = 64
+layers = 2
+heads = 4
+ffn = 160
+length = 64
+batch = 8
+lr = 0.003
+steps = 100
+interval = 10
+device = "cpu"
+shared_windows = true

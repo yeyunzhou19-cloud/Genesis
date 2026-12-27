@@ -1,0 +1,13 @@
+model = "transformer"
+seeds = [42]
+tick_policy = "one"
+width = 480
+layers = 10
+heads = 8
+ffn = 1280
+length = 64
+batch = 1
+lr = 0.003
+steps = 1
+interval = 1
+device = "cpu"

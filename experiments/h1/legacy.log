@@ -1,0 +1,13 @@
+before 4 ({'model': 'gru', 'width': 12, 'batch': 4, 'length': 6, 'lr': 0.001, 'steps': 5, 'interval': 1, 'patience': 0, 'device': 'cpu'}, 42, '92abf824e0f02ceabb4581c458d6b654493bfc297232511b0c2be8612db021e2')
+after 5 ({'model': 'gru', 'width': 12, 'batch': 4, 'length': 6, 'lr': 0.001, 'steps': 5, 'interval': 1, 'patience': 0, 'device': 'cpu', 'shared_windows': False, 'layers': 2, 'heads': 4, 'kv_heads': None, 'ffn': 160, 'dropout': 0.0, 'tick_policy': 'auto'}, 42, '92abf824e0f02ceabb4581c458d6b654493bfc297232511b0c2be8612db021e2')
+model identical
+vocab identical
+optimizer identical
+scheduler identical
+step identical
+history identical
+best identical
+stale identical
+python identical
+cpu identical
+accelerator identical
