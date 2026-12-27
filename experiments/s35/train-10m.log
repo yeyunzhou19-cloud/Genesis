@@ -1,0 +1,105 @@
+{"tag": "ctm1275-big-42", "model": "ctm", "width": 1275, "seed": 42, "shuffle_seed": 42042, "data": "big", "books": 334, "chars": 45142168, "targets": 45141834, "blocks": 705499, "steps": 8819, "digest": "91c2aacc4d6fa434c19ebb7fe6296a7e08182452aa2ea9303e8afd6db28e50ba", "params": 10005650, "threads": 8, "invocations": 1, "vocab_sha256": "43b7345add7d4f75805259007e8c0780377ef17cdf747c61a050266eeca67e0e"}
+ctm1275-big-42 {'step': 1, 'targets': 5100, 'loss': 7.7583136558532715, 'seconds': 2.915, 'peak_kib': 1626924}
+ctm1275-big-42 {'step': 100, 'targets': 5120, 'loss': 5.162179470062256, 'seconds': 102.62, 'peak_kib': 2029144}
+ctm1275-big-42 {'step': 200, 'targets': 5120, 'loss': 4.842668533325195, 'seconds': 234.457, 'peak_kib': 2029144}
+ctm1275-big-42 {'step': 300, 'targets': 5120, 'loss': 4.672308921813965, 'seconds': 339.252, 'peak_kib': 2029144}
+ctm1275-big-42 {'step': 400, 'targets': 5120, 'loss': 4.777749538421631, 'seconds': 493.515, 'peak_kib': 2029144}
+ctm1275-big-42 {'step': 500, 'targets': 5120, 'loss': 4.678163051605225, 'seconds': 597.771, 'peak_kib': 2029144}
+ctm1275-big-42 {'step': 600, 'targets': 5120, 'loss': 4.528929233551025, 'seconds': 703.216, 'peak_kib': 2029144}
+ctm1275-big-42 {'step': 700, 'targets': 5120, 'loss': 4.701653003692627, 'seconds': 812.337, 'peak_kib': 2029144}
+ctm1275-big-42 {'step': 800, 'targets': 5120, 'loss': 4.593865394592285, 'seconds': 918.252, 'peak_kib': 2029144}
+ctm1275-big-42 {'step': 900, 'targets': 5120, 'loss': 4.5539774894714355, 'seconds': 1033.198, 'peak_kib': 2029144}
+ctm1275-big-42 {'step': 1000, 'targets': 5120, 'loss': 4.436057090759277, 'seconds': 1133.941, 'peak_kib': 2029144}
+ctm1275-big-42 {'step': 1100, 'targets': 5120, 'loss': 4.639287948608398, 'seconds': 1237.659, 'peak_kib': 2029144}
+ctm1275-big-42 {'step': 1200, 'targets': 5120, 'loss': 4.491147994995117, 'seconds': 1341.291, 'peak_kib': 2029144}
+ctm1275-big-42 {'step': 1300, 'targets': 5120, 'loss': 4.435580253601074, 'seconds': 1444.584, 'peak_kib': 2029144}
+ctm1275-big-42 {'step': 1400, 'targets': 5120, 'loss': 4.427942752838135, 'seconds': 1546.419, 'peak_kib': 2029144}
+ctm1275-big-42 {'step': 1500, 'targets': 5120, 'loss': 4.494302749633789, 'seconds': 1648.862, 'peak_kib': 2029144}
+ctm1275-big-42 {'step': 1600, 'targets': 5120, 'loss': 4.3925909996032715, 'seconds': 1750.455, 'peak_kib': 2029144}
+ctm1275-big-42 {'step': 1700, 'targets': 5120, 'loss': 4.394749641418457, 'seconds': 1857.031, 'peak_kib': 2029144}
+ctm1275-big-42 {'step': 1800, 'targets': 5120, 'loss': 4.454285621643066, 'seconds': 1968.922, 'peak_kib': 2029144}
+ctm1275-big-42 {'step': 1900, 'targets': 5120, 'loss': 4.387344837188721, 'seconds': 2084.91, 'peak_kib': 2029144}
+ctm1275-big-42 {'step': 2000, 'targets': 5120, 'loss': 4.4862589836120605, 'seconds': 2190.122, 'peak_kib': 2029144}
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/genesis/experiments/s35/train.py", line 163, in <module>
+    main()
+    ~~~~^^
+  File "/workspace/genesis/experiments/s35/train.py", line 76, in main
+    m = CTM(width=args.width)
+  File "/workspace/genesis/src/genesis/models.py", line 50, in __init__
+    from models.cells.ctm import ContinuousThoughtMachine
+ModuleNotFoundError: No module named 'models'
+resumed at step 2000
+{"tag": "ctm1275-big-42", "model": "ctm", "width": 1275, "seed": 42, "shuffle_seed": 42042, "data": "big", "books": 334, "chars": 45142168, "targets": 45141834, "blocks": 705499, "steps": 8819, "digest": "91c2aacc4d6fa434c19ebb7fe6296a7e08182452aa2ea9303e8afd6db28e50ba", "params": 10005650, "threads": 8, "invocations": 2, "vocab_sha256": "43b7345add7d4f75805259007e8c0780377ef17cdf747c61a050266eeca67e0e"}
+ctm1275-big-42 {'step': 2100, 'targets': 5120, 'loss': 4.491429805755615, 'seconds': 2306.419, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 2200, 'targets': 5120, 'loss': 4.400996208190918, 'seconds': 2425.008, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 2300, 'targets': 5120, 'loss': 4.378893852233887, 'seconds': 2533.544, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 2400, 'targets': 5120, 'loss': 4.3110785484313965, 'seconds': 2642.261, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 2500, 'targets': 5120, 'loss': 4.361513137817383, 'seconds': 2778.323, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 2600, 'targets': 5120, 'loss': 4.348740100860596, 'seconds': 2887.738, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 2700, 'targets': 5120, 'loss': 4.246603488922119, 'seconds': 3001.617, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 2800, 'targets': 5120, 'loss': 4.364223003387451, 'seconds': 3112.304, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 2900, 'targets': 5120, 'loss': 4.298623561859131, 'seconds': 3221.337, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 3000, 'targets': 5120, 'loss': 4.357185363769531, 'seconds': 3335.743, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 3100, 'targets': 5120, 'loss': 4.243709087371826, 'seconds': 3446.88, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 3200, 'targets': 5120, 'loss': 4.281968116760254, 'seconds': 3557.22, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 3300, 'targets': 5120, 'loss': 4.3582892417907715, 'seconds': 3677.956, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 3400, 'targets': 5120, 'loss': 4.3665313720703125, 'seconds': 3787.294, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 3500, 'targets': 5120, 'loss': 4.375879287719727, 'seconds': 3896.469, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 3600, 'targets': 5120, 'loss': 4.417191505432129, 'seconds': 4008.799, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 3700, 'targets': 5120, 'loss': 4.279751777648926, 'seconds': 4133.708, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 3800, 'targets': 5120, 'loss': 4.399178504943848, 'seconds': 4264.225, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 3900, 'targets': 5120, 'loss': 4.331876277923584, 'seconds': 4404.168, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 4000, 'targets': 5120, 'loss': 4.299074649810791, 'seconds': 4537.97, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 4100, 'targets': 5120, 'loss': 4.184619903564453, 'seconds': 4680.057, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 4200, 'targets': 5120, 'loss': 4.321603775024414, 'seconds': 4814.46, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 4300, 'targets': 5120, 'loss': 4.273283958435059, 'seconds': 4951.325, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 4400, 'targets': 5120, 'loss': 4.240305423736572, 'seconds': 5078.046, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 4500, 'targets': 5120, 'loss': 4.369654655456543, 'seconds': 5210.084, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 4600, 'targets': 5120, 'loss': 4.2421979904174805, 'seconds': 5338.192, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 4700, 'targets': 5120, 'loss': 4.315576076507568, 'seconds': 5458.384, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 4800, 'targets': 5120, 'loss': 4.3546342849731445, 'seconds': 5580.947, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 4900, 'targets': 5120, 'loss': 4.285582065582275, 'seconds': 5874.005, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 5000, 'targets': 5120, 'loss': 4.230251789093018, 'seconds': 6000.148, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 5100, 'targets': 5120, 'loss': 4.239468097686768, 'seconds': 6129.71, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 5200, 'targets': 5120, 'loss': 4.189908027648926, 'seconds': 6374.894, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 5300, 'targets': 5120, 'loss': 4.264370918273926, 'seconds': 6506.518, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 5400, 'targets': 5120, 'loss': 4.344299793243408, 'seconds': 6688.4, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 5500, 'targets': 5120, 'loss': 4.218825817108154, 'seconds': 6809.011, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 5600, 'targets': 5120, 'loss': 4.208465576171875, 'seconds': 6926.72, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 5700, 'targets': 5120, 'loss': 4.161179542541504, 'seconds': 7047.01, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 5800, 'targets': 5120, 'loss': 4.1634745597839355, 'seconds': 7187.784, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 5900, 'targets': 5120, 'loss': 4.3005475997924805, 'seconds': 7323.926, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 6000, 'targets': 5120, 'loss': 4.276263236999512, 'seconds': 7445.834, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 6100, 'targets': 5120, 'loss': 4.244717121124268, 'seconds': 7571.368, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 6200, 'targets': 5120, 'loss': 4.1886210441589355, 'seconds': 7693.38, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 6300, 'targets': 5120, 'loss': 4.144239902496338, 'seconds': 7819.112, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 6400, 'targets': 5120, 'loss': 4.313656330108643, 'seconds': 7941.515, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 6500, 'targets': 5120, 'loss': 4.354942321777344, 'seconds': 8063.013, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 6600, 'targets': 5120, 'loss': 4.1979475021362305, 'seconds': 8206.404, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 6700, 'targets': 5120, 'loss': 4.195910930633545, 'seconds': 8335.947, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 6800, 'targets': 5120, 'loss': 4.186562538146973, 'seconds': 8458.656, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 6900, 'targets': 5120, 'loss': 4.165133476257324, 'seconds': 8580.32, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 7000, 'targets': 5120, 'loss': 4.218049049377441, 'seconds': 8706.903, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 7100, 'targets': 5112, 'loss': 4.162272930145264, 'seconds': 8829.787, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 7200, 'targets': 5120, 'loss': 4.144750118255615, 'seconds': 8950.415, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 7300, 'targets': 5120, 'loss': 4.114917755126953, 'seconds': 9083.814, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 7400, 'targets': 5120, 'loss': 4.257650852203369, 'seconds': 9207.271, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 7500, 'targets': 5120, 'loss': 4.114562034606934, 'seconds': 9332.846, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 7600, 'targets': 5120, 'loss': 4.073099613189697, 'seconds': 9454.029, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 7700, 'targets': 5120, 'loss': 4.307251930236816, 'seconds': 9574.993, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 7800, 'targets': 5120, 'loss': 4.225160598754883, 'seconds': 9694.265, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 7900, 'targets': 5100, 'loss': 4.179361820220947, 'seconds': 9813.882, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 8000, 'targets': 5109, 'loss': 4.1900634765625, 'seconds': 9933.192, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 8100, 'targets': 5120, 'loss': 4.153172492980957, 'seconds': 10065.285, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 8200, 'targets': 5120, 'loss': 4.1525750160217285, 'seconds': 10187.497, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 8300, 'targets': 5120, 'loss': 4.1288557052612305, 'seconds': 10304.551, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 8400, 'targets': 5120, 'loss': 4.158617973327637, 'seconds': 10424.415, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 8500, 'targets': 5120, 'loss': 4.190573215484619, 'seconds': 10546.001, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 8600, 'targets': 5120, 'loss': 4.089064121246338, 'seconds': 10666.744, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 8700, 'targets': 5061, 'loss': 4.121974468231201, 'seconds': 10785.751, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 8800, 'targets': 5120, 'loss': 4.3542914390563965, 'seconds': 10906.33, 'peak_kib': 2054088}
+ctm1275-big-42 {'step': 8819, 'targets': 3776, 'loss': 4.250785827636719, 'seconds': 10928.227, 'peak_kib': 2054088}
+done {"tag": "ctm1275-big-42", "model": "ctm", "width": 1275, "seed": 42, "shuffle_seed": 42042, "data": "big", "books": 334, "chars": 45142168, "targets": 45141834, "blocks": 705499, "steps": 8819, "digest": "91c2aacc4d6fa434c19ebb7fe6296a7e08182452aa2ea9303e8afd6db28e50ba", "params": 10005650, "threads": 8, "invocations": 2, "vocab_sha256": "43b7345add7d4f75805259007e8c0780377ef17cdf747c61a050266eeca67e0e", "steps_done": 8819, "targets_seen": 45141834, "train_seconds": 13118.349, "final_loss": 4.250785827636719, "weights_sha256": "c1f107ffd92c1153b6550eefc9edc1c36ada2f0d850aa78a2d5e0b32c441e9ab", "peak_kib": 2054088}

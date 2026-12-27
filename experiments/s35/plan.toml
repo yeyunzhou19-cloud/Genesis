@@ -1,0 +1,13 @@
+# S35 计划：CTM。评估任务不训练参数。训练任务在本轮训练一个 CTM，步数记入 S35 训练账本。
+[lab]
+config = "lab/search.toml"
+corpus = "runs/lab-fixtures/train"
+training_step_cap = 0
+
+[evaluation]
+jobs = ["existing", "evaluate", "summarize"]
+seconds_cap = 3600
+
+[training]
+jobs = ["train_ctm10m_big"]
+steps_cap = 8819

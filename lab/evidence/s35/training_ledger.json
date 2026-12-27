@@ -1,0 +1,17 @@
+{
+  "charged_seconds": 13118.349,
+  "charged_steps": 8819,
+  "events": [
+    {
+      "invocations": 2,
+      "job": "train_ctm10m_big",
+      "seconds": 13118.349,
+      "status": "adopted",
+      "steps": 8819,
+      "steps_after": 8819,
+      "steps_before": 0,
+      "tag": "ctm1275-big-42"
+    }
+  ],
+  "unit": "steps"
+}

@@ -6,7 +6,7 @@
 
 [公共模块](src/genesis/) · [自动测试](tests/) · [双模型重放与轻量决策器](benchmarks/README.md) · [S26 外部记忆](experiments/s26/README.md) · [S25 在线决策](experiments/s25/README.md)
 
-新代码使用独立安装的 genesis 包。GRU 和 CTM 共用变步长前向接口、轻量决策器、分区记忆和训练恢复。CTM 需要单独准备上游依赖。S1–S34 保留原脚本、依赖说明和校验值。另有一条从 S18 分出的[独立 S19 研究路线](https://github.com/yeyunzhou19-cloud/Genesis/tree/research/genesis-s19-coverage)，两套 S19 不能混用。
+新代码使用独立安装的 genesis 包。GRU 和 CTM 共用变步长前向接口、轻量决策器、分区记忆和训练恢复。CTM 需要单独准备上游依赖。S1–S35 保留原脚本、依赖说明和校验值。另有一条从 S18 分出的[独立 S19 研究路线](https://github.com/yeyunzhou19-cloud/Genesis/tree/research/genesis-s19-coverage)，两套 S19 不能混用。
 
 ### 快速验证
 
@@ -36,6 +36,12 @@ export PYTHONPATH="$PWD/runs/upstream"
 python -m unittest discover -s tests -v
 genesis-train README.md --config configs/ctm.toml --out runs/ctm-demo
 ```
+
+## S35 千万参数 CTM 在更大语料上的训练
+
+[实验报告](experiments/s35/README.md) · [分书结果](experiments/s35/summary.csv) · [配对区间](experiments/s35/paired.csv) · [权重](experiments/s35/weights/)
+
+按用户要求改做 CTM。用 S34 的 334 本语料训练一个千万参数 CTM（10,005,650 参数，种子 42，8,819 步）。在三本新测试书上，它的已知汉字首选命中率为 12.45%，高于此前最好的已有 CTM（8.43%）、S28 千万参数 GRU（11.27%）和五字前缀计数模型（10.52%）。新 CTM 同时改变了参数规模和训练数据量，差距不能单独归因于其中一项。训练和评估经实验室登记。
 
 ## S34 新测试书基线与公开中文语料
 

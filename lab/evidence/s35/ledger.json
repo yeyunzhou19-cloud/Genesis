@@ -1,0 +1,37 @@
+{
+  "charged_seconds": 40.768,
+  "events": [
+    {
+      "job": "existing",
+      "key": "f38b7d21ce7a719a7a22b8a5b69f2f11f6b48ce9bee390b9da94de20aea04d83",
+      "seconds": 9.268,
+      "status": "done"
+    },
+    {
+      "error": "CalledProcessError",
+      "job": "evaluate",
+      "key": "d4d817ffc471f8a823f431906f107e6ad48084a576809658299684ae64ee58f7",
+      "seconds": 5.767,
+      "status": "interrupted"
+    },
+    {
+      "job": "existing",
+      "key": "726e4208450991aac68b705d035652297d523fd16ff46ce4a39c2c2ae0bd81a8",
+      "seconds": 9.325,
+      "status": "done"
+    },
+    {
+      "job": "evaluate",
+      "key": "415b5f06ccd2230908f8c548b3d10cd3e528c7c0c2fab6da0cb52311f4adedd3",
+      "seconds": 5.94,
+      "status": "done"
+    },
+    {
+      "job": "summarize",
+      "key": "2d8dd5bc17e03ae8578ec49c56e34d3488bd8471aa1474725f7a6062545c8329",
+      "seconds": 10.468,
+      "status": "done"
+    }
+  ],
+  "unit": "seconds"
+}
