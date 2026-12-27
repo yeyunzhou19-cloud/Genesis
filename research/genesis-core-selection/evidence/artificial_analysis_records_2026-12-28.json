@@ -1,0 +1,4654 @@
+{
+ "JT-35B-Flash": {
+  "slug": "jt-35b-flash",
+  "open": "false",
+  "ii": "null",
+  "params": "35",
+  "creator": "China Mobile",
+  "ctx": "256000",
+  "scores": {
+   "gpqa-diamond": "0.829292929292929",
+   "ifbench": "0.420408163265306",
+   "hle-diamond": "0.276",
+   "terminalbench-hard": "0.287878787878788"
+  }
+ },
+ "Muse Ember 1.1 (High)": {
+  "slug": "muse-ember-1-1",
+  "open": "false",
+  "ii": "33.7883294287895",
+  "params": "null",
+  "creator": "Meta",
+  "ctx": "1048576",
+  "scores": {
+   "hle-diamond": "0.276"
+  }
+ },
+ "MiniMax-M4 (Max)": {
+  "slug": "minimax-m4",
+  "open": "false",
+  "ii": "43.3937687997794",
+  "params": "2740",
+  "creator": "MiniMax",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.826262626262626",
+   "ifbench": "0.51156462585034",
+   "hle-diamond": "0.437",
+   "terminalbench-hard": "0.212121212121212"
+  }
+ },
+ "Qwen3.5 Omni Plus": {
+  "slug": "qwen3-5-omni-plus",
+  "open": "false",
+  "ii": "null",
+  "params": "null",
+  "creator": "Alibaba",
+  "ctx": "256000",
+  "scores": {
+   "gpqa-diamond": "0.826262626262626",
+   "aime-2025": "0.896666666666667",
+   "livecodebench": "0.66031746031746",
+   "ifbench": "0.51156462585034",
+   "terminalbench-hard": "0.212121212121212"
+  }
+ },
+ "Nova 2.0 Omni (Medium)": {
+  "slug": "nova-2-0-omni",
+  "open": "false",
+  "ii": "null",
+  "params": "null",
+  "creator": "Amazon",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.759595959595959",
+   "aime-2025": "0.896666666666667",
+   "livecodebench": "0.66031746031746",
+   "ifbench": "0.661904761904762",
+   "terminalbench-hard": "0.0454545454545455"
+  }
+ },
+ "Qwen3.5 122B A10B (Non-reasoning)": {
+  "slug": "qwen3-5-122b-a10b",
+  "open": "true",
+  "ii": "null",
+  "params": "125",
+  "creator": "Alibaba",
+  "ctx": "262144",
+  "scores": {
+   "gpqa-diamond": "0.827272727272727",
+   "aime-2025": "0.0233333333333333",
+   "livecodebench": "0.00317460317460317",
+   "ifbench": "0.508163265306122",
+   "terminalbench-hard": "0.295454545454545"
+  }
+ },
+ "Gemma 4 12B (Non-reasoning)": {
+  "slug": "gemma-4-12b",
+  "open": "true",
+  "ii": "null",
+  "params": "12",
+  "creator": "Google",
+  "ctx": "262144",
+  "scores": {
+   "gpqa-diamond": "0.660606060606061",
+   "aime-2025": "0.0233333333333333",
+   "livecodebench": "0.00317460317460317",
+   "ifbench": "0.451700680272109",
+   "hle-diamond": "0.116",
+   "terminalbench-hard": "0.113636363636364",
+   "scicode": "0.454861111111111"
+  }
+ },
+ "Gemma 3 270M": {
+  "slug": "gemma-3-270m",
+  "open": "true",
+  "ii": "null",
+  "params": "0.268",
+  "creator": "Google",
+  "ctx": "32000",
+  "scores": {
+   "gpqa-diamond": "0.224242424242424",
+   "aime-2025": "0.0233333333333333",
+   "livecodebench": "0.00317460317460317",
+   "ifbench": "0.12108843537415",
+   "hle-diamond": "0.116",
+   "terminalbench-hard": "0",
+   "scicode": "0.454861111111111"
+  }
+ },
+ "Apodex 1.1": {
+  "slug": "apodex-1-1",
+  "open": "false",
+  "ii": "null",
+  "params": "null",
+  "creator": "Apodex",
+  "ctx": "256000",
+  "scores": {
+   "gpqa-diamond": "0.863636363636364",
+   "hle-diamond": "0.116",
+   "scicode": "0.454861111111111"
+  }
+ },
+ "Gemini 3.5 Flash-Lite": {
+  "slug": "gemini-3-5-flash-lite",
+  "open": "false",
+  "ii": "null",
+  "params": "null",
+  "creator": "Google",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.838383838383838",
+   "ifbench": "0.578231292517007",
+   "hle-diamond": "0.099",
+   "terminalbench-hard": "0.0378787878787879",
+   "scicode": "0.413194444444444"
+  }
+ },
+ "Nemotron 3.5 Bolt E4B (Q4_K_M) (64K Context)": {
+  "slug": "nemotron-3-5-bolt-e4b-q4km",
+  "open": "true",
+  "ii": "null",
+  "params": "8",
+  "creator": "NVIDIA",
+  "ctx": "131072",
+  "scores": {
+   "gpqa-diamond": "0.557575757575758",
+   "ifbench": "0.578231292517007",
+   "hle-diamond": "0.542",
+   "terminalbench-hard": "0.0378787878787879"
+  }
+ },
+ "Qwen3.5 2B (Non-reasoning)": {
+  "slug": "qwen3-5-2b",
+  "open": "true",
+  "ii": "null",
+  "params": "2.27",
+  "creator": "Alibaba",
+  "ctx": "262144",
+  "scores": {
+   "gpqa-diamond": "0.438383838383838",
+   "livecodebench": "0.422222222222",
+   "ifbench": "0.291156462585034",
+   "hle-diamond": "0.542",
+   "terminalbench-hard": "0.0378787878787879"
+  }
+ },
+ "Gemini 4 Neon (Low)": {
+  "slug": "gemini-4-neon",
+  "open": "false",
+  "ii": "38.7964784032115",
+  "params": "null",
+  "creator": "Google",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.62020202020202",
+   "aime-2025": "0.523333333333333",
+   "livecodebench": "0.422222222222222",
+   "ifbench": "0.31156462585034",
+   "hle-diamond": "0.542",
+   "terminalbench-hard": "0.0151515151515152"
+  }
+ },
+ "Qwen3 Omni 30B A3B Instruct": {
+  "slug": "qwen3-omni-30b-a3b-instruct",
+  "open": "true",
+  "ii": "null",
+  "params": "35.3",
+  "creator": "Alibaba",
+  "ctx": "65536",
+  "scores": {
+   "gpqa-diamond": "0.62020202020202",
+   "aime-2025": "0.523333333333333",
+   "livecodebench": "0.422222222222222",
+   "ifbench": "0.31156462585034",
+   "hle-diamond": "0.029",
+   "terminalbench-hard": "0.0151515151515152",
+   "scicode": "0.253472222222222"
+  }
+ },
+ "Granite 4.2 3B": {
+  "slug": "granite-4-2-3b",
+  "open": "true",
+  "ii": "null",
+  "params": "3",
+  "creator": "IBM",
+  "ctx": "131072",
+  "scores": {
+   "gpqa-diamond": "0.558585858585859",
+   "hle-diamond": "0.029",
+   "scicode": "0.253472222222222"
+  }
+ },
+ "Claude Fable 5.2 (Medium, Default Fallback)": {
+  "slug": "claude-fable-5-2",
+  "open": "false",
+  "ii": "53.638650087941",
+  "params": "null",
+  "creator": "Anthropic",
+  "ctx": "1000000",
+  "scores": {
+   "hle-diamond": "0.663",
+   "scicode": "0.597222222222222"
+  }
+ },
+ "ERNIE 5.5 Flash Preview": {
+  "slug": "ernie-5-5-flash",
+  "open": "true",
+  "ii": "28.9112183936716",
+  "params": "280",
+  "creator": "Baidu",
+  "ctx": "1024000",
+  "scores": {
+   "hle-diamond": "0.225"
+  }
+ },
+ "GPT-6.3 Astra (Low)": {
+  "slug": "gpt-6-3-astra",
+  "open": "false",
+  "ii": "38.6282534911332",
+  "params": "null",
+  "creator": "OpenAI",
+  "ctx": "1000000",
+  "scores": {
+   "hle-diamond": "0.459",
+   "scicode": "0.478009259259259"
+  }
+ },
+ "GPT-6.1 Terra (Non-reasoning)": {
+  "slug": "gpt-6-1-terra",
+  "open": "false",
+  "ii": "28.2594403273815",
+  "params": "null",
+  "creator": "OpenAI",
+  "ctx": "1000000",
+  "scores": {
+   "hle-diamond": "0.145",
+   "scicode": "0.478009259259259"
+  }
+ },
+ "Gemini 4 Carbon (Medium)": {
+  "slug": "gemini-4-carbon",
+  "open": "false",
+  "ii": "53.4660820958358",
+  "params": "null",
+  "creator": "Google",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.784848484848485",
+   "aime-2025": "0.89",
+   "livecodebench": "0.73015873015873",
+   "ifbench": "0.790476190476191",
+   "hle-diamond": "0.674",
+   "terminalbench-hard": "0.242424242424242"
+  }
+ },
+ "Nova 2.0 Pro Preview (Medium)": {
+  "slug": "nova-2-0-pro-preview",
+  "open": "false",
+  "ii": "null",
+  "params": "null",
+  "creator": "Amazon",
+  "ctx": "256000",
+  "scores": {
+   "gpqa-diamond": "0.784848484848485",
+   "aime-2025": "0.89",
+   "livecodebench": "0.73015873015873",
+   "ifbench": "0.790476190476191",
+   "hle-diamond": "0.106",
+   "terminalbench-hard": "0.242424242424242",
+   "scicode": "0.469907407407407"
+  }
+ },
+ "Inkling (Xhigh)": {
+  "slug": "inkling",
+  "open": "true",
+  "ii": "null",
+  "params": "975",
+  "creator": "Thinking Machines",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.871717171717172",
+   "ifbench": "0.787755102040816",
+   "hle-diamond": "0.106",
+   "terminalbench-hard": "0.409090909090909",
+   "scicode": "0.469907407407407"
+  }
+ },
+ "Qwen3.5 397B A17B (Reasoning)": {
+  "slug": "qwen3-5-397b-a17b",
+  "open": "true",
+  "ii": "null",
+  "params": "397",
+  "creator": "Alibaba",
+  "ctx": "262144",
+  "scores": {
+   "gpqa-diamond": "0.892929292929293",
+   "ifbench": "0.787755102040816",
+   "hle-diamond": "0.124",
+   "terminalbench-hard": "0.409090909090909",
+   "scicode": "0.447916666666667"
+  }
+ },
+ "Granite 4.2 30B": {
+  "slug": "granite-4-2-30b",
+  "open": "true",
+  "ii": "null",
+  "params": "30",
+  "creator": "IBM",
+  "ctx": "131072",
+  "scores": {
+   "gpqa-diamond": "0.644444444444444",
+   "hle-diamond": "0.043",
+   "scicode": "0.378472222222222"
+  }
+ },
+ "K2 Horizon 7B": {
+  "slug": "k2-horizon-7b",
+  "open": "true",
+  "ii": "null",
+  "params": "7",
+  "creator": "Institute of Foundation Models",
+  "ctx": "524288",
+  "scores": {
+   "gpqa-diamond": "0.752525252525252",
+   "hle-diamond": "0.056",
+   "scicode": "0.275462962962963"
+  }
+ },
+ "MiMo-V2.6-Flash": {
+  "slug": "mimo-v2-6-flash",
+  "open": "true",
+  "ii": "null",
+  "params": "309",
+  "creator": "Xiaomi",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.570707070707071",
+   "ifbench": "0.327891156462585",
+   "hle-diamond": "0.137",
+   "terminalbench-hard": "0.106060606060606",
+   "scicode": "0.512731481481482"
+  }
+ },
+ "Mistral Small 4 (Non-reasoning)": {
+  "slug": "mistral-small-4",
+  "open": "true",
+  "ii": "null",
+  "params": "119",
+  "creator": "Mistral",
+  "ctx": "256000",
+  "scores": {
+   "gpqa-diamond": "0.570707070707071",
+   "aime-2025": "0",
+   "livecodebench": "0.651851851851852",
+   "ifbench": "0.327891156462585",
+   "hle-diamond": "0.047",
+   "terminalbench-hard": "0.106060606060606",
+   "scicode": "0.480324074074074"
+  }
+ },
+ "Solar Pro 4": {
+  "slug": "solar-pro-4",
+  "open": "false",
+  "ii": "null",
+  "params": "null",
+  "creator": "Upstage",
+  "ctx": "512000",
+  "scores": {
+   "gpqa-diamond": "0.890909090909091",
+   "aime-2025": "0.623333333333333",
+   "livecodebench": "0.651851851851852",
+   "ifbench": "0.578231292517007",
+   "hle-diamond": "0.047",
+   "terminalbench-hard": "0.0454545454545455",
+   "scicode": "0.480324074074074"
+  }
+ },
+ "gpt-oss-20b (Low)": {
+  "slug": "gpt-oss-20b",
+  "open": "true",
+  "ii": "null",
+  "params": "21",
+  "creator": "OpenAI",
+  "ctx": "131072",
+  "scores": {
+   "gpqa-diamond": "0.611111111111111",
+   "aime-2025": "0.623333333333333",
+   "livecodebench": "0.651851851851852",
+   "ifbench": "0.578231292517007",
+   "hle-diamond": "0.51",
+   "terminalbench-hard": "0.0454545454545455"
+  }
+ },
+ "Claude Sonnet 5.6 (Low, Default Fallback)": {
+  "slug": "claude-sonnet-5-6",
+  "open": "false",
+  "ii": "45.9235210984581",
+  "params": "null",
+  "creator": "Anthropic",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.827272727272727",
+   "aime-2025": "0.883333333333333",
+   "livecodebench": "0.808465608465608",
+   "ifbench": "0.714285714285714",
+   "hle-diamond": "0.51",
+   "terminalbench-hard": "0.371212121212121"
+  }
+ },
+ "o3": {
+  "slug": "o3",
+  "open": "false",
+  "ii": "null",
+  "params": "null",
+  "creator": "OpenAI",
+  "ctx": "200000",
+  "scores": {
+   "gpqa-diamond": "0.827272727272727",
+   "aime-2025": "0.883333333333333",
+   "livecodebench": "0.808465608465608",
+   "ifbench": "0.714285714285714",
+   "hle-diamond": "0.435",
+   "terminalbench-hard": "0.371212121212121"
+  }
+ },
+ "Step 5": {
+  "slug": "step-5",
+  "open": "false",
+  "ii": "36.5511156943619",
+  "params": "600",
+  "creator": "StepFun",
+  "ctx": "1000000",
+  "scores": {
+   "hle-diamond": "0.435"
+  }
+ },
+ "Quasar 1.2 358B (Max, Based on GLM-5.3)": {
+  "slug": "quasar-1-2-358b",
+  "open": "false",
+  "ii": "null",
+  "params": "358",
+  "creator": "Multiverse Computing",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.829292929292929",
+   "hle-diamond": "0.131",
+   "scicode": "0.420138888888889"
+  }
+ },
+ "MAI Code 2": {
+  "slug": "mai-code-2",
+  "open": "false",
+  "ii": "null",
+  "params": "null",
+  "creator": "Microsoft",
+  "ctx": "922000",
+  "scores": {
+   "gpqa-diamond": "0.829292929292929",
+   "hle-diamond": "0.057",
+   "scicode": "0.420138888888889"
+  }
+ },
+ "K-EXAONE 2.0": {
+  "slug": "k-exaone-2-0",
+  "open": "true",
+  "ii": "null",
+  "params": "750",
+  "creator": "LG AI Research",
+  "ctx": "262144",
+  "scores": {
+   "gpqa-diamond": "0.829292929292929",
+   "hle-diamond": "0.057",
+   "scicode": "0.420138888888889"
+  }
+ },
+ "GLM-5.3-Flash (Max)": {
+  "slug": "glm-5-3-flash",
+  "open": "true",
+  "ii": "25.8963797387377",
+  "params": "320",
+  "creator": "Z.ai",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.912121212121212",
+   "hle-diamond": "0.182",
+   "scicode": "0.516203703703704"
+  }
+ },
+ "GPT-6 Luna (Xhigh)": {
+  "slug": "gpt-6-luna",
+  "open": "false",
+  "ii": "20.5705904258077",
+  "params": "null",
+  "creator": "OpenAI",
+  "ctx": "1000000",
+  "scores": {
+   "hle-diamond": "0.189",
+   "scicode": "0.517361111111111"
+  }
+ },
+ "Qwen4 35B A3B (High)": {
+  "slug": "qwen4-35b-a3b",
+  "open": "true",
+  "ii": "null",
+  "params": "35",
+  "creator": "Alibaba",
+  "ctx": "983616",
+  "scores": {
+   "hle-diamond": "0.099"
+  }
+ },
+ "GPT-6.3 Astra (Max)": {
+  "slug": "gpt-6-3-astra",
+  "open": "false",
+  "ii": "61.4582919833131",
+  "params": "null",
+  "creator": "OpenAI",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.756565656565657",
+   "ifbench": "0.575510204081633",
+   "hle-diamond": "0.739",
+   "terminalbench-hard": "0.310606060606061",
+   "scicode": "0.387731481481481"
+  }
+ },
+ "North Mini Code": {
+  "slug": "north-mini-code",
+  "open": "true",
+  "ii": "3.27174433134254",
+  "params": "30",
+  "creator": "Cohere",
+  "ctx": "256000",
+  "scores": {
+   "gpqa-diamond": "0.756565656565657",
+   "ifbench": "0.575510204081633",
+   "hle-diamond": "0.042",
+   "terminalbench-hard": "0.310606060606061",
+   "scicode": "0.387731481481481"
+  }
+ },
+ "Claude Opus 5.6 (Medium, Default Fallback)": {
+  "slug": "claude-opus-5-6",
+  "open": "false",
+  "ii": "58.9123694324357",
+  "params": "null",
+  "creator": "Anthropic",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.554545454545454",
+   "aime-2025": "0.37",
+   "livecodebench": "0.304761904761905",
+   "ifbench": "0.410884353741497",
+   "hle-diamond": "0.709",
+   "terminalbench-hard": "0.0681818181818182"
+  }
+ },
+ "Nova 2.0 Omni (Non-reasoning)": {
+  "slug": "nova-2-0-omni",
+  "open": "false",
+  "ii": "null",
+  "params": "null",
+  "creator": "Amazon",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.554545454545454",
+   "aime-2025": "0.37",
+   "livecodebench": "0.304761904761905",
+   "ifbench": "0.410884353741497",
+   "hle-diamond": "0.237",
+   "terminalbench-hard": "0.0681818181818182",
+   "scicode": "0.487268518518519"
+  }
+ },
+ "Granite 4.0 Micro": {
+  "slug": "granite-4-0-micro",
+  "open": "true",
+  "ii": "null",
+  "params": "3",
+  "creator": "IBM",
+  "ctx": "128000",
+  "scores": {
+   "gpqa-diamond": "0.336363636363636",
+   "aime-2025": "0.06",
+   "livecodebench": "0.17989417989418",
+   "ifbench": "0.247619047619048",
+   "hle-diamond": "0.237",
+   "terminalbench-hard": "0.0151515151515152",
+   "scicode": "0.487268518518519"
+  }
+ },
+ "Claude Haiku 5.5 (High)": {
+  "slug": "claude-haiku-5-5",
+  "open": "false",
+  "ii": "26.2634377735964",
+  "params": "null",
+  "creator": "Anthropic",
+  "ctx": "1000000",
+  "scores": {
+   "hle-diamond": "0.237",
+   "scicode": "0.487268518518519"
+  }
+ },
+ "Grok 4.7 (Low)": {
+  "slug": "grok-4-7",
+  "open": "false",
+  "ii": "27.884776826714",
+  "params": "null",
+  "creator": "SpaceXAI",
+  "ctx": "500000",
+  "scores": {
+   "gpqa-diamond": "0.785858585858586",
+   "ifbench": "0.378231292517007",
+   "hle-diamond": "0.185",
+   "terminalbench-hard": "0.181818181818182",
+   "scicode": "0.548611111111111"
+  }
+ },
+ "Qwen3.5 9B (Non-reasoning)": {
+  "slug": "qwen3-5-9b",
+  "open": "true",
+  "ii": "null",
+  "params": "9.65",
+  "creator": "Alibaba",
+  "ctx": "262144",
+  "scores": {
+   "gpqa-diamond": "0.785858585858586",
+   "ifbench": "0.378231292517007",
+   "hle-diamond": "0.073",
+   "terminalbench-hard": "0.181818181818182",
+   "scicode": "0.396990740740741"
+  }
+ },
+ "Qwen3.5 122B A10B (Reasoning)": {
+  "slug": "qwen3-5-122b-a10b",
+  "open": "true",
+  "ii": "null",
+  "params": "125",
+  "creator": "Alibaba",
+  "ctx": "262144",
+  "scores": {
+   "gpqa-diamond": "0.856565656565657",
+   "aime-2025": "0.113333333333333",
+   "livecodebench": "0.268783068783069",
+   "ifbench": "0.757142857142857",
+   "hle-diamond": "0.073",
+   "terminalbench-hard": "0.310606060606061",
+   "scicode": "0.396990740740741"
+  }
+ },
+ "Hermes 4 - Llama-3.1 70B (Non-reasoning)": {
+  "slug": "hermes-4-llama-3-1-70b",
+  "open": "true",
+  "ii": "null",
+  "params": "70.6",
+  "creator": "Nous Research",
+  "ctx": "128000",
+  "scores": {
+   "gpqa-diamond": "0.490909090909091",
+   "aime-2025": "0.113333333333333",
+   "livecodebench": "0.268783068783069",
+   "ifbench": "0.289795918367347",
+   "hle-diamond": "0.152",
+   "terminalbench-hard": "0"
+  }
+ },
+ "NVIDIA Nemotron 3 Nano 30B A3B (Non-reasoning)": {
+  "slug": "nvidia-nemotron-3-nano-30b-a3b",
+  "open": "true",
+  "ii": "null",
+  "params": "31.6",
+  "creator": "NVIDIA",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.398989898989899",
+   "aime-2025": "0.133333333333333",
+   "livecodebench": "0.35978835978836",
+   "ifbench": "0.374829931972789",
+   "hle-diamond": "0.152",
+   "terminalbench-hard": "0.121212121212121",
+   "scicode": "0.608796296296296"
+  }
+ },
+ "MiMo-V2.6-Pro": {
+  "slug": "mimo-v2-6-pro",
+  "open": "true",
+  "ii": "27.4768553366941",
+  "params": "1020",
+  "creator": "Xiaomi",
+  "ctx": "1000000",
+  "scores": {
+   "hle-diamond": "0.152",
+   "scicode": "0.608796296296296"
+  }
+ },
+ "GPT-6.3 Astra (Xhigh)": {
+  "slug": "gpt-6-3-astra",
+  "open": "false",
+  "ii": "58.9294033955331",
+  "params": "null",
+  "creator": "OpenAI",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.738383838383838",
+   "aime-2025": "0.663333333333333",
+   "livecodebench": "0.683597883597884",
+   "ifbench": "0.396598639455782",
+   "hle-diamond": "0.691",
+   "terminalbench-hard": "0.0757575757575758"
+  }
+ },
+ "Qwen3 Next 80B A3B Instruct": {
+  "slug": "qwen3-next-80b-a3b-instruct",
+  "open": "true",
+  "ii": "null",
+  "params": "80",
+  "creator": "Alibaba",
+  "ctx": "262144",
+  "scores": {
+   "gpqa-diamond": "0.738383838383838",
+   "aime-2025": "0.663333333333333",
+   "livecodebench": "0.683597883597884",
+   "ifbench": "0.396598639455782",
+   "hle-diamond": "0.236",
+   "terminalbench-hard": "0.0757575757575758",
+   "scicode": "0.577546296296296"
+  }
+ },
+ "Grok 4.7 (High)": {
+  "slug": "grok-4-7",
+  "open": "false",
+  "ii": "33.6937905364694",
+  "params": "null",
+  "creator": "SpaceXAI",
+  "ctx": "500000",
+  "scores": {
+   "hle-diamond": "0.236",
+   "scicode": "0.577546296296296"
+  }
+ },
+ "Mistral Large 4 (Medium)": {
+  "slug": "mistral-large-4",
+  "open": "true",
+  "ii": "null",
+  "params": "1050",
+  "creator": "Mistral",
+  "ctx": "1000000",
+  "scores": {
+   "hle-diamond": "0.139"
+  }
+ },
+ "GPT-6.2 Sol (Xhigh)": {
+  "slug": "gpt-6-2-sol",
+  "open": "false",
+  "ii": "51.7941421673906",
+  "params": "null",
+  "creator": "OpenAI",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.743434343434343",
+   "hle-diamond": "0.618",
+   "scicode": "0.320601851851852"
+  }
+ },
+ "Nemotron 3.5 Lightning": {
+  "slug": "nemotron-3-5-lightning",
+  "open": "true",
+  "ii": "null",
+  "params": "31.6",
+  "creator": "NVIDIA",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.743434343434343",
+   "hle-diamond": "0.045",
+   "scicode": "0.320601851851852"
+  }
+ },
+ "GLM-5.4 (Low)": {
+  "slug": "glm-5-4",
+  "open": "true",
+  "ii": "26.548212711893",
+  "params": "754",
+  "creator": "Z.ai",
+  "ctx": "1000000",
+  "scores": {
+   "hle-diamond": "0.143"
+  }
+ },
+ "LFM3-VL-2B": {
+  "slug": "lfm3-vl-2b",
+  "open": "true",
+  "ii": "null",
+  "params": "1.92",
+  "creator": "Liquid AI",
+  "ctx": "128000",
+  "scores": {
+   "hle-diamond": "0.046"
+  }
+ },
+ "Kimi K3.1 Pro (High)": {
+  "slug": "kimi-k3-1-pro",
+  "open": "true",
+  "ii": "null",
+  "params": "2800",
+  "creator": "Kimi",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.315151515151515",
+   "livecodebench": "0.131216931216931",
+   "hle-diamond": "0.636"
+  }
+ },
+ "Gemini 4 Neon (Medium)": {
+  "slug": "gemini-4-neon",
+  "open": "false",
+  "ii": "50.5078511325897",
+  "params": "null",
+  "creator": "Google",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.315151515151515",
+   "livecodebench": "0.131216931216931",
+   "hle-diamond": "0.636",
+   "terminalbench-hard": "0.242424242424242",
+   "scicode": "0.295138888888889"
+  }
+ },
+ "Phi-4 Multimodal Instruct": {
+  "slug": "phi-4-multimodal",
+  "open": "true",
+  "ii": "null",
+  "params": "5.6",
+  "creator": "Microsoft",
+  "ctx": "128000",
+  "scores": {
+   "gpqa-diamond": "0.315151515151515",
+   "livecodebench": "0.131216931216931",
+   "ifbench": "0.66734693877551",
+   "hle-diamond": "0.048",
+   "terminalbench-hard": "0.242424242424242",
+   "scicode": "0.295138888888889"
+  }
+ },
+ "Qwen3.5 9B (Reasoning)": {
+  "slug": "qwen3-5-9b",
+  "open": "true",
+  "ii": "null",
+  "params": "9.65",
+  "creator": "Alibaba",
+  "ctx": "262144",
+  "scores": {
+   "gpqa-diamond": "0.806060606060606",
+   "ifbench": "0.66734693877551",
+   "hle-diamond": "0.048",
+   "terminalbench-hard": "0.242424242424242",
+   "scicode": "0.295138888888889"
+  }
+ },
+ "Gemini Helium (High)": {
+  "slug": "gemini-helium",
+  "open": "false",
+  "ii": "50.0758202059422",
+  "params": "null",
+  "creator": "Google",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.556565656565657",
+   "aime-2025": "0.623333333333333",
+   "livecodebench": "0.700529100529101",
+   "ifbench": "0.271428571428571",
+   "hle-diamond": "0.571",
+   "terminalbench-hard": "0.00757575757575758"
+  }
+ },
+ "NVIDIA Nemotron Nano 9B V2 (Non-reasoning)": {
+  "slug": "nvidia-nemotron-nano-9b-v2",
+  "open": "true",
+  "ii": "null",
+  "params": "9",
+  "creator": "NVIDIA",
+  "ctx": "131072",
+  "scores": {
+   "gpqa-diamond": "0.556565656565657",
+   "aime-2025": "0.623333333333333",
+   "livecodebench": "0.700529100529101",
+   "ifbench": "0.271428571428571",
+   "hle-diamond": "0.051",
+   "terminalbench-hard": "0.00757575757575758",
+   "scicode": "0.385416666666667"
+  }
+ },
+ "Command A+": {
+  "slug": "command-a-plus",
+  "open": "true",
+  "ii": "5.90826133642644",
+  "params": "218",
+  "creator": "Cohere",
+  "ctx": "192000",
+  "scores": {
+   "gpqa-diamond": "0.760606060606061",
+   "ifbench": "0.739455782312925",
+   "hle-diamond": "0.051",
+   "terminalbench-hard": "0.25",
+   "scicode": "0.385416666666667"
+  }
+ },
+ "G9v3-3B": {
+  "slug": "g9v3-3b",
+  "open": "true",
+  "ii": "null",
+  "params": "3",
+  "creator": "AI9Stars",
+  "ctx": "131072",
+  "scores": {
+   "gpqa-diamond": "0.438383838383838",
+   "ifbench": "0.33265306122449",
+   "terminalbench-hard": "0.113636363636364"
+  }
+ },
+ "Qwen3.5 4B (Non-reasoning)": {
+  "slug": "qwen3-5-4b",
+  "open": "true",
+  "ii": "null",
+  "params": "4.66",
+  "creator": "Alibaba",
+  "ctx": "262144",
+  "scores": {
+   "gpqa-diamond": "0.712121212121212",
+   "ifbench": "0.33265306122449",
+   "terminalbench-hard": "0.113636363636364"
+  }
+ },
+ "Qwen3.5 397B A17B (Non-reasoning)": {
+  "slug": "qwen3-5-397b-a17b",
+  "open": "true",
+  "ii": "null",
+  "params": "397",
+  "creator": "Alibaba",
+  "ctx": "262144",
+  "scores": {
+   "gpqa-diamond": "0.860606060606061",
+   "ifbench": "0.516326530612245",
+   "hle-diamond": "0.051",
+   "terminalbench-hard": "0.356060606060606",
+   "scicode": "0.219907407407407"
+  }
+ },
+ "LingSante-3.1-flash": {
+  "slug": "lingsante-3-1-flash-1119",
+  "open": "true",
+  "ii": "null",
+  "params": "560",
+  "creator": "InclusionAI",
+  "ctx": "1048576",
+  "scores": {
+   "gpqa-diamond": "0.691919191919192",
+   "aime-2025": "0.706666666666667",
+   "livecodebench": "0.616931216931217",
+   "ifbench": "0.414965986394558",
+   "hle-diamond": "0.051",
+   "terminalbench-hard": "0.00757575757575758",
+   "scicode": "0.219907407407407"
+  }
+ },
+ "K2 Horizon 3.7B": {
+  "slug": "k2-horizon-3-7b",
+  "open": "true",
+  "ii": "null",
+  "params": "3.7",
+  "creator": "Institute of Foundation Models",
+  "ctx": "524288",
+  "scores": {
+   "gpqa-diamond": "0.691919191919192",
+   "aime-2025": "0.706666666666667",
+   "livecodebench": "0.616931216931217",
+   "ifbench": "0.414965986394558",
+   "hle-diamond": "0.051",
+   "terminalbench-hard": "0.00757575757575758",
+   "scicode": "0.219907407407407"
+  }
+ },
+ "Olmo 3 7B Think": {
+  "slug": "olmo-3-7b-think",
+  "open": "true",
+  "ii": "null",
+  "params": "7",
+  "creator": "Allen Institute for AI",
+  "ctx": "65536",
+  "scores": {
+   "gpqa-diamond": "0.516161616161616",
+   "aime-2025": "0.706666666666667",
+   "livecodebench": "0.616931216931217",
+   "ifbench": "0.414965986394558",
+   "hle-diamond": "0.657",
+   "terminalbench-hard": "0.00757575757575758"
+  }
+ },
+ "HyperCLOVA X SEED Think (32B)": {
+  "slug": "hyperclova-x-seed-think-32b",
+  "open": "true",
+  "ii": "null",
+  "params": "32",
+  "creator": "Naver",
+  "ctx": "128000",
+  "scores": {
+   "gpqa-diamond": "0.615151515151515",
+   "aime-2025": "0.59",
+   "livecodebench": "0.628571428571429",
+   "ifbench": "0.37891156462585",
+   "hle-diamond": "0.657",
+   "terminalbench-hard": "0.121212121212121"
+  }
+ },
+ "Claude Sonnet 5.6 (Max, Default Fallback)": {
+  "slug": "claude-sonnet-5-6",
+  "open": "false",
+  "ii": "59.3083817933741",
+  "params": "null",
+  "creator": "Anthropic",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.733333333333333",
+   "ifbench": "0.664625850340136",
+   "hle-diamond": "0.657",
+   "terminalbench-hard": "0.234848484848485"
+  }
+ },
+ "HyperNova 60B 2605 (High, Based on gpt-oss-120b)": {
+  "slug": "hypernova-60b",
+  "open": "true",
+  "ii": "null",
+  "params": "58.7",
+  "creator": "Multiverse Computing",
+  "ctx": "131072",
+  "scores": {
+   "gpqa-diamond": "0.733333333333333",
+   "aime-2025": "0.06",
+   "livecodebench": "0.13968253968254",
+   "ifbench": "0.664625850340136",
+   "terminalbench-hard": "0.234848484848485"
+  }
+ },
+ "Nova Micro": {
+  "slug": "nova-micro",
+  "open": "false",
+  "ii": "null",
+  "params": "null",
+  "creator": "Amazon",
+  "ctx": "130000",
+  "scores": {
+   "gpqa-diamond": "0.357575757575758",
+   "aime-2025": "0.06",
+   "livecodebench": "0.13968253968254",
+   "ifbench": "0.293877551020408",
+   "hle-diamond": "0.263",
+   "terminalbench-hard": "0.0151515151515152",
+   "scicode": "0.584490740740741"
+  }
+ },
+ "EXAONE 4.5 33B (Non-reasoning)": {
+  "slug": "exaone-4-5-33b",
+  "open": "true",
+  "ii": "null",
+  "params": "34.4",
+  "creator": "LG AI Research",
+  "ctx": "262144",
+  "scores": {
+   "gpqa-diamond": "0.88989898989899",
+   "hle-diamond": "0.263",
+   "scicode": "0.584490740740741"
+  }
+ },
+ "Muse Spark Open (Xhigh)": {
+  "slug": "muse-spark-open",
+  "open": "true",
+  "ii": "null",
+  "params": "816",
+  "creator": "Meta",
+  "ctx": "1048576",
+  "scores": {
+   "gpqa-diamond": "0.88989898989899",
+   "hle-diamond": "0.263",
+   "scicode": "0.584490740740741"
+  }
+ },
+ "GPT-6 Luna (Medium)": {
+  "slug": "gpt-6-luna",
+  "open": "false",
+  "ii": "16.2768997184439",
+  "params": "null",
+  "creator": "OpenAI",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.760606060606061",
+   "aime-2025": "0.88",
+   "livecodebench": "0.776719576719577",
+   "ifbench": "0.340136054421769",
+   "hle-diamond": "0.151",
+   "terminalbench-hard": "0.0909090909090909",
+   "scicode": "0.509259259259259"
+  }
+ },
+ "INTELLECT-3 (Based on GLM-4.5-Air)": {
+  "slug": "intellect-3",
+  "open": "true",
+  "ii": "null",
+  "params": "107",
+  "creator": "Prime Intellect",
+  "ctx": "131100",
+  "scores": {
+   "gpqa-diamond": "0.760606060606061",
+   "aime-2025": "0.88",
+   "livecodebench": "0.776719576719577",
+   "ifbench": "0.340136054421769",
+   "hle-diamond": "0.048",
+   "terminalbench-hard": "0.0909090909090909",
+   "scicode": "0.388888888888889"
+  }
+ },
+ "gpt-oss-20b (High)": {
+  "slug": "gpt-oss-20b",
+  "open": "true",
+  "ii": "null",
+  "params": "21",
+  "creator": "OpenAI",
+  "ctx": "131072",
+  "scores": {
+   "gpqa-diamond": "0.687878787878788",
+   "aime-2025": "0.893333333333333",
+   "livecodebench": "0.776719576719577",
+   "ifbench": "0.651020408163265",
+   "hle-diamond": "0.048",
+   "terminalbench-hard": "0.106060606060606",
+   "scicode": "0.388888888888889"
+  }
+ },
+ "Muse Wonder (High)": {
+  "slug": "muse-wonder",
+  "open": "false",
+  "ii": "36.7372685996199",
+  "params": "null",
+  "creator": "Meta",
+  "ctx": "1048576",
+  "scores": {
+   "gpqa-diamond": "0.590909090909091",
+   "aime-2025": "0.773333333333333",
+   "livecodebench": "0.695238095238095",
+   "ifbench": "0.659863945578231",
+   "hle-diamond": "0.345",
+   "terminalbench-hard": "0",
+   "scicode": "0.43287037037037"
+  }
+ },
+ "Olmo 3.1 32B Think": {
+  "slug": "olmo-3-1-32b-think",
+  "open": "true",
+  "ii": "null",
+  "params": "32.2",
+  "creator": "Allen Institute for AI",
+  "ctx": "65500",
+  "scores": {
+   "gpqa-diamond": "0.590909090909091",
+   "aime-2025": "0.773333333333333",
+   "livecodebench": "0.695238095238095",
+   "ifbench": "0.659863945578231",
+   "terminalbench-hard": "0",
+   "scicode": "0.43287037037037"
+  }
+ },
+ "Nex-N2-Pro (Based on Qwen3.5-397B-A17B)": {
+  "slug": "nex-n2-pro",
+  "open": "true",
+  "ii": "null",
+  "params": "397",
+  "creator": "Shanghai Innovation Institute",
+  "ctx": "262000",
+  "scores": {
+   "gpqa-diamond": "0.891919191919192",
+   "ifbench": "0.661904761904762",
+   "hle-diamond": "0.192",
+   "terminalbench-hard": "0",
+   "scicode": "0.43287037037037"
+  }
+ },
+ "LFM2.5-VL-1.6B": {
+  "slug": "lfm2-5-vl-1-6b",
+  "open": "true",
+  "ii": "null",
+  "params": "1.6",
+  "creator": "Liquid AI",
+  "ctx": "32000",
+  "scores": {
+   "gpqa-diamond": "0.288888888888889",
+   "ifbench": "0.331292517006803",
+   "hle-diamond": "0.192",
+   "terminalbench-hard": "0"
+  }
+ },
+ "Nex N3-Flash-Preview (max)": {
+  "slug": "nex-n3-flash-preview",
+  "open": "false",
+  "ii": "null",
+  "params": "266",
+  "creator": "Shanghai Innovation Institute",
+  "ctx": "1048576",
+  "scores": {
+   "gpqa-diamond": "0.675757575757576",
+   "ifbench": "0.366666666666667",
+   "hle-diamond": "0.192",
+   "terminalbench-hard": "0.181818181818182"
+  }
+ },
+ "JT-MINI": {
+  "slug": "jt-mini",
+  "open": "false",
+  "ii": "null",
+  "params": "null",
+  "creator": "China Mobile",
+  "ctx": "128000",
+  "scores": {
+   "gpqa-diamond": "0.675757575757576",
+   "ifbench": "0.366666666666667",
+   "hle-diamond": "0.312",
+   "terminalbench-hard": "0.181818181818182"
+  }
+ },
+ "Molmo2-8B": {
+  "slug": "molmo2-8b",
+  "open": "true",
+  "ii": "null",
+  "params": "8.66",
+  "creator": "Allen Institute for AI",
+  "ctx": "36864",
+  "scores": {
+   "gpqa-diamond": "0.425252525252525",
+   "ifbench": "0.269387755102041",
+   "hle-diamond": "0.312",
+   "terminalbench-hard": "0"
+  }
+ },
+ "MiniMax-M4 (Medium)": {
+  "slug": "minimax-m4",
+  "open": "false",
+  "ii": "null",
+  "params": "2740",
+  "creator": "MiniMax",
+  "ctx": "1000000",
+  "scores": {
+   "hle-diamond": "0.312"
+  }
+ },
+ "GPT-6.3 Astra (Persistent)": {
+  "slug": "gpt-6-3-astra",
+  "open": "false",
+  "ii": "60.7478498983591",
+  "params": "null",
+  "creator": "OpenAI",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.768686868686869",
+   "ifbench": "0.481632653061224",
+   "hle-diamond": "0.746",
+   "terminalbench-hard": "0.174242424242424",
+   "scicode": "0.387731481481481"
+  }
+ },
+ "Mistral Small 4 (Reasoning)": {
+  "slug": "mistral-small-4",
+  "open": "true",
+  "ii": "null",
+  "params": "119",
+  "creator": "Mistral",
+  "ctx": "256000",
+  "scores": {
+   "gpqa-diamond": "0.768686868686869",
+   "ifbench": "0.481632653061224",
+   "hle-diamond": "0.044",
+   "terminalbench-hard": "0.174242424242424",
+   "scicode": "0.387731481481481"
+  }
+ },
+ "Qwen3.5 0.8B (Non-reasoning)": {
+  "slug": "qwen3-5-0-8b",
+  "open": "true",
+  "ii": "null",
+  "params": "0.873",
+  "creator": "Alibaba",
+  "ctx": "262144",
+  "scores": {
+   "gpqa-diamond": "0.236363636363636",
+   "ifbench": "0.215646258503401",
+   "hle-diamond": "0.102",
+   "terminalbench-hard": "0",
+   "scicode": "0.517361111111111"
+  }
+ },
+ "Qwen4 35B A3B (Low)": {
+  "slug": "qwen4-35b-a3b",
+  "open": "true",
+  "ii": "null",
+  "params": "35",
+  "creator": "Alibaba",
+  "ctx": "983616",
+  "scores": {
+   "hle-diamond": "0.102",
+   "scicode": "0.517361111111111"
+  }
+ },
+ "Claude Haiku 5.5 (Xhigh)": {
+  "slug": "claude-haiku-5-5",
+  "open": "false",
+  "ii": "31.206458614232",
+  "params": "null",
+  "creator": "Anthropic",
+  "ctx": "1000000",
+  "scores": {
+   "hle-diamond": "0.288",
+   "scicode": "0.517361111111111"
+  }
+ },
+ "Claude Haiku 5.5 (Low)": {
+  "slug": "claude-haiku-5-5",
+  "open": "false",
+  "ii": "17.1695616775473",
+  "params": "null",
+  "creator": "Anthropic",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.861616161616162",
+   "hle-diamond": "0.141",
+   "scicode": "0.491898148148148"
+  }
+ },
+ "Ling-3.0-flash-VL": {
+  "slug": "ling-3-0-flash-vl",
+  "open": "true",
+  "ii": "null",
+  "params": "124",
+  "creator": "InclusionAI",
+  "ctx": "262144",
+  "scores": {
+   "gpqa-diamond": "0.861616161616162",
+   "ifbench": "0.26734693877551",
+   "hle-diamond": "0.076",
+   "terminalbench-hard": "0",
+   "scicode": "0.44212962962963"
+  }
+ },
+ "MiniCPM-V 4.6 1.3B": {
+  "slug": "minicpm-v-4-6-1-3b",
+  "open": "true",
+  "ii": "null",
+  "params": "1.3",
+  "creator": "OpenBMB",
+  "ctx": "262000",
+  "scores": {
+   "gpqa-diamond": "0.305050505050505",
+   "ifbench": "0.26734693877551",
+   "hle-diamond": "0.327",
+   "terminalbench-hard": "0"
+  }
+ },
+ "Mistral 5 Flash (Max)": {
+  "slug": "mistral-5-0-flash",
+  "open": "true",
+  "ii": "36.7367742815907",
+  "params": "422",
+  "creator": "Mistral",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.738383838383838",
+   "aime-2025": "0.03",
+   "livecodebench": "0.304761904761905",
+   "ifbench": "0.343537414965986",
+   "hle-diamond": "0.327",
+   "terminalbench-hard": "0.0151515151515152"
+  }
+ },
+ "Sarvam 105B (High)": {
+  "slug": "sarvam-105b",
+  "open": "true",
+  "ii": "null",
+  "params": "106",
+  "creator": "Sarvam",
+  "ctx": "128000",
+  "scores": {
+   "gpqa-diamond": "0.738383838383838",
+   "aime-2025": "0.03",
+   "livecodebench": "0.304761904761905",
+   "ifbench": "0.343537414965986",
+   "terminalbench-hard": "0.0151515151515152"
+  }
+ },
+ "Llama 3.1 Instruct 405B": {
+  "slug": "llama-3-1-instruct-405b",
+  "open": "true",
+  "ii": "null",
+  "params": "405",
+  "creator": "Meta",
+  "ctx": "128000",
+  "scores": {
+   "gpqa-diamond": "0.515151515151515",
+   "aime-2025": "0.03",
+   "livecodebench": "0.304761904761905",
+   "ifbench": "0.390476190476191",
+   "terminalbench-hard": "0.0681818181818182"
+  }
+ },
+ "Ring-flash-2.0": {
+  "slug": "ring-flash-2-0",
+  "open": "true",
+  "ii": "null",
+  "params": "103",
+  "creator": "InclusionAI",
+  "ctx": "128000",
+  "scores": {
+   "gpqa-diamond": "0.725252525252525",
+   "aime-2025": "0.836666666666667",
+   "livecodebench": "0.627513227513227",
+   "ifbench": "0.43265306122449",
+   "hle-diamond": "0.639",
+   "terminalbench-hard": "0.0757575757575758"
+  }
+ },
+ "LFM2.5-1.2B-Instruct": {
+  "slug": "lfm2-5-1-2b-instruct",
+  "open": "true",
+  "ii": "null",
+  "params": "1.17",
+  "creator": "Liquid AI",
+  "ctx": "32000",
+  "scores": {
+   "gpqa-diamond": "0.326262626262626",
+   "ifbench": "0.438095238095238",
+   "hle-diamond": "0.639",
+   "terminalbench-hard": "0"
+  }
+ },
+ "Claude Sonnet 5.6 (Xhigh, Default Fallback)": {
+  "slug": "claude-sonnet-5-6",
+  "open": "false",
+  "ii": "57.3980468690018",
+  "params": "null",
+  "creator": "Anthropic",
+  "ctx": "1000000",
+  "scores": {
+   "hle-diamond": "0.639",
+   "scicode": "0.58912037037037"
+  }
+ },
+ "Gemini 4 Argon (Medium)": {
+  "slug": "gemini-4-argon",
+  "open": "false",
+  "ii": "null",
+  "params": "null",
+  "creator": "Google",
+  "ctx": "1000000",
+  "scores": {
+   "hle-diamond": "0.425",
+   "scicode": "0.58912037037037"
+  }
+ },
+ "Gemini Helium (Low)": {
+  "slug": "gemini-helium",
+  "open": "false",
+  "ii": "25.1091515509855",
+  "params": "null",
+  "creator": "Google",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.271717171717172",
+   "ifbench": "0.258503401360544",
+   "hle-diamond": "0.337",
+   "terminalbench-hard": "0"
+  }
+ },
+ "Apertus 70B Instruct": {
+  "slug": "apertus-70b-instruct",
+  "open": "true",
+  "ii": "null",
+  "params": "70",
+  "creator": "Swiss AI Initiative",
+  "ctx": "65536",
+  "scores": {
+   "gpqa-diamond": "0.271717171717172",
+   "ifbench": "0.258503401360544",
+   "hle-diamond": "0.069",
+   "terminalbench-hard": "0"
+  }
+ },
+ "Nanbeige4.3-33B": {
+  "slug": "nanbeige4-3-33b",
+  "open": "true",
+  "ii": "null",
+  "params": "33",
+  "creator": "Nanbeige",
+  "ctx": "524288",
+  "scores": {
+   "hle-diamond": "0.069"
+  }
+ },
+ "Claude Sonnet 5.6 (High, Default Fallback)": {
+  "slug": "claude-sonnet-5-6",
+  "open": "false",
+  "ii": "54.2498241094267",
+  "params": "null",
+  "creator": "Anthropic",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.793939393939394",
+   "ifbench": "0.579591836734694",
+   "hle-diamond": "0.605",
+   "terminalbench-hard": "0.204545454545455"
+  }
+ },
+ "EXAONE 4.5 33B (Reasoning)": {
+  "slug": "exaone-4-5-33b",
+  "open": "true",
+  "ii": "null",
+  "params": "34.4",
+  "creator": "LG AI Research",
+  "ctx": "262144",
+  "scores": {
+   "gpqa-diamond": "0.793939393939394",
+   "ifbench": "0.579591836734694",
+   "hle-diamond": "0.246",
+   "terminalbench-hard": "0.204545454545455"
+  }
+ },
+ "Mistral 5 Nano (Max)": {
+  "slug": "mistral-5-0-nano",
+  "open": "true",
+  "ii": "33.5236430325685",
+  "params": "95",
+  "creator": "Mistral",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.549494949494949",
+   "ifbench": "0.405442176870748",
+   "hle-diamond": "0.246",
+   "terminalbench-hard": "0.0757575757575758",
+   "scicode": "0.400462962962963"
+  }
+ },
+ "Gemma 4 E4B (Non-reasoning)": {
+  "slug": "gemma-4-e4b",
+  "open": "true",
+  "ii": "null",
+  "params": "8",
+  "creator": "Google",
+  "ctx": "128000",
+  "scores": {
+   "gpqa-diamond": "0.549494949494949",
+   "ifbench": "0.405442176870748",
+   "hle-diamond": "0.085",
+   "terminalbench-hard": "0.0757575757575758",
+   "scicode": "0.400462962962963"
+  }
+ },
+ "K2 Horizon MoVA 36B A4B": {
+  "slug": "k2-horizon-mova-36b-a4b",
+  "open": "true",
+  "ii": "null",
+  "params": "36",
+  "creator": "Institute of Foundation Models",
+  "ctx": "524288",
+  "scores": {
+   "gpqa-diamond": "0.822222222222222",
+   "hle-diamond": "0.085",
+   "scicode": "0.400462962962963"
+  }
+ },
+ "Claude Opus 5.6 (Xhigh, Default Fallback)": {
+  "slug": "claude-opus-5-6",
+  "open": "false",
+  "ii": "62.0567375476528",
+  "params": "null",
+  "creator": "Anthropic",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.260606060606061",
+   "aime-2025": "0",
+   "livecodebench": "0.0243386243386243",
+   "ifbench": "0.159183673469388",
+   "hle-diamond": "0.748",
+   "terminalbench-hard": "0"
+  }
+ },
+ "Granite 4.0 350M": {
+  "slug": "granite-4-0-350m",
+  "open": "true",
+  "ii": "null",
+  "params": "0.35",
+  "creator": "IBM",
+  "ctx": "32768",
+  "scores": {
+   "gpqa-diamond": "0.260606060606061",
+   "aime-2025": "0",
+   "livecodebench": "0.0243386243386243",
+   "ifbench": "0.159183673469388",
+   "hle-diamond": "0.802",
+   "terminalbench-hard": "0",
+   "scicode": "0.677083333333333"
+  }
+ },
+ "Astra for Law 6.2 (Max)": {
+  "slug": "astra-for-law-6-2",
+  "open": "false",
+  "ii": "null",
+  "params": "null",
+  "creator": "OpenAI",
+  "ctx": "1000000",
+  "scores": {
+   "hle-diamond": "0.802",
+   "scicode": "0.677083333333333"
+  }
+ },
+ "Claude Fable 5.2 (Max, Default Fallback)": {
+  "slug": "claude-fable-5-2",
+  "open": "false",
+  "ii": "61.8857992847575",
+  "params": "null",
+  "creator": "Anthropic",
+  "ctx": "1000000",
+  "scores": {
+   "hle-diamond": "0.802",
+   "scicode": "0.677083333333333"
+  }
+ },
+ "Grok 4.7 (Xhigh)": {
+  "slug": "grok-4-7",
+  "open": "false",
+  "ii": "34.3925547933829",
+  "params": "null",
+  "creator": "SpaceXAI",
+  "ctx": "500000",
+  "scores": {
+   "gpqa-diamond": "0.412121212121212",
+   "aime-2025": "0.363333333333333",
+   "livecodebench": "0.377777777777778",
+   "ifbench": "0.280952380952381",
+   "hle-diamond": "0.232",
+   "terminalbench-hard": "0.113636363636364",
+   "scicode": "0.574074074074074"
+  }
+ },
+ "Kimi Linear 48B A3B Instruct": {
+  "slug": "kimi-linear-48b-a3b-instruct",
+  "open": "true",
+  "ii": "null",
+  "params": "49.1",
+  "creator": "Kimi",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.412121212121212",
+   "aime-2025": "0.363333333333333",
+   "livecodebench": "0.377777777777778",
+   "ifbench": "0.280952380952381",
+   "terminalbench-hard": "0.113636363636364"
+  }
+ },
+ "Solar Open 100B (Reasoning)": {
+  "slug": "solar-open-100b",
+  "open": "true",
+  "ii": "null",
+  "params": "102",
+  "creator": "Upstage",
+  "ctx": "128000",
+  "scores": {
+   "gpqa-diamond": "0.656565656565657",
+   "ifbench": "0.57687074829932",
+   "terminalbench-hard": "0.0227272727272727"
+  }
+ },
+ "GPT-5.3 Codex (Xhigh)": {
+  "slug": "gpt-5-3-codex",
+  "open": "false",
+  "ii": "null",
+  "params": "null",
+  "creator": "OpenAI",
+  "ctx": "400000",
+  "scores": {
+   "gpqa-diamond": "0.915151515151515",
+   "ifbench": "0.753741496598639",
+   "hle-diamond": "0.085",
+   "terminalbench-hard": "0.53030303030303",
+   "scicode": "0.402777777777778"
+  }
+ },
+ "LFM2.5-1.2B-Thinking": {
+  "slug": "lfm2-5-1-2b-thinking",
+  "open": "true",
+  "ii": "null",
+  "params": "1.17",
+  "creator": "Liquid AI",
+  "ctx": "32000",
+  "scores": {
+   "gpqa-diamond": "0.339393939393939",
+   "ifbench": "0.418367346938776",
+   "hle-diamond": "0.085",
+   "terminalbench-hard": "0",
+   "scicode": "0.402777777777778"
+  }
+ },
+ "Nemotron 3 Ultra 550B A55B (Reasoning)": {
+  "slug": "nemotron-3-ultra-550b-a55b",
+  "open": "true",
+  "ii": "null",
+  "params": "550",
+  "creator": "NVIDIA",
+  "ctx": "262144",
+  "scores": {
+   "gpqa-diamond": "0.866666666666667",
+   "ifbench": "0.813605442176871",
+   "hle-diamond": "0.085",
+   "terminalbench-hard": "0.363636363636364",
+   "scicode": "0.402777777777778"
+  }
+ },
+ "LongCat 2.0": {
+  "slug": "longcat-2-0",
+  "open": "true",
+  "ii": "null",
+  "params": "1600",
+  "creator": "LongCat",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.77979797979798",
+   "ifbench": "0.314965986394558",
+   "hle-diamond": "0.115",
+   "terminalbench-hard": "0.0378787878787879",
+   "scicode": "0.363425925925926"
+  }
+ },
+ "JoyAI-VL-Preview": {
+  "slug": "joyai-vl",
+  "open": "false",
+  "ii": "null",
+  "params": "284",
+  "creator": "Joy Future Academy",
+  "ctx": "1048576",
+  "scores": {
+   "gpqa-diamond": "0.455555555555556",
+   "ifbench": "0.314965986394558",
+   "hle-diamond": "0.267",
+   "terminalbench-hard": "0.0378787878787879"
+  }
+ },
+ "Qwen3.5 2B (Reasoning)": {
+  "slug": "qwen3-5-2b",
+  "open": "true",
+  "ii": "null",
+  "params": "2.27",
+  "creator": "Alibaba",
+  "ctx": "262144",
+  "scores": {
+   "gpqa-diamond": "0.455555555555556",
+   "aime-2025": "0.136666666666667",
+   "livecodebench": "0.250793650793651",
+   "ifbench": "0.314965986394558",
+   "terminalbench-hard": "0.0378787878787879"
+  }
+ },
+ "Tri-21B-Think": {
+  "slug": "tri-21b-think-v0-5",
+  "open": "true",
+  "ii": "null",
+  "params": "21",
+  "creator": "Trillion Labs",
+  "ctx": "32000",
+  "scores": {
+   "gpqa-diamond": "0.601010101010101",
+   "aime-2025": "0.136666666666667",
+   "livecodebench": "0.250793650793651",
+   "ifbench": "0.546258503401361",
+   "terminalbench-hard": "0.00757575757575758"
+  }
+ },
+ "Granite 4.0 H Small": {
+  "slug": "granite-4-0-h-small",
+  "open": "true",
+  "ii": "null",
+  "params": "32",
+  "creator": "IBM",
+  "ctx": "128000",
+  "scores": {
+   "gpqa-diamond": "0.416161616161616",
+   "aime-2025": "0.136666666666667",
+   "livecodebench": "0.250793650793651",
+   "ifbench": "0.314965986394558",
+   "terminalbench-hard": "0.0227272727272727"
+  }
+ },
+ "Llama 3.2 Instruct 11B (Vision)": {
+  "slug": "llama-3-2-instruct-11b-vision",
+  "open": "true",
+  "ii": "null",
+  "params": "11",
+  "creator": "Meta",
+  "ctx": "128000",
+  "scores": {
+   "gpqa-diamond": "0.221212121212121",
+   "aime-2025": "0.0166666666666667",
+   "livecodebench": "0.11005291005291",
+   "ifbench": "0.304081632653061",
+   "terminalbench-hard": "0.00757575757575758"
+  }
+ },
+ "LongCat Flash Lite": {
+  "slug": "longcat-flash-lite",
+  "open": "true",
+  "ii": "null",
+  "params": "68.5",
+  "creator": "LongCat",
+  "ctx": "256000",
+  "scores": {
+   "gpqa-diamond": "0.636363636363636",
+   "ifbench": "0.430612244897959",
+   "hle-diamond": "0.115",
+   "terminalbench-hard": "0.106060606060606"
+  }
+ },
+ "Nemotron 3.5 Bolt E4B 4GB (Reasoning)": {
+  "slug": "nemotron-3-5-bolt-e4b-4gb",
+  "open": "true",
+  "ii": "null",
+  "params": "8",
+  "creator": "NVIDIA",
+  "ctx": "131072",
+  "scores": {
+   "gpqa-diamond": "0.811111111111111",
+   "aime-2025": "0.943333333333333",
+   "livecodebench": "0.711111111111111",
+   "ifbench": "0.610884353741497",
+   "hle-diamond": "0.115",
+   "terminalbench-hard": "0.166666666666667"
+  }
+ },
+ "Nanbeige4.3-3B": {
+  "slug": "nanbeige4-3-3b",
+  "open": "true",
+  "ii": "null",
+  "params": "4.17",
+  "creator": "Nanbeige",
+  "ctx": "524288",
+  "scores": {
+   "gpqa-diamond": "0.811111111111111",
+   "aime-2025": "0.943333333333333",
+   "livecodebench": "0.711111111111111",
+   "ifbench": "0.707482993197279",
+   "hle-diamond": "0.115",
+   "terminalbench-hard": "0.166666666666667",
+   "scicode": "0.43055555555555"
+  }
+ },
+ "Nova 2.0 Lite (High)": {
+  "slug": "nova-2-0-lite",
+  "open": "false",
+  "ii": "null",
+  "params": "null",
+  "creator": "Amazon",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.811111111111111",
+   "aime-2025": "0.943333333333333",
+   "livecodebench": "0.711111111111111",
+   "ifbench": "0.707482993197279",
+   "hle-diamond": "0.063",
+   "terminalbench-hard": "0.166666666666667",
+   "scicode": "0.430555555555556"
+  }
+ },
+ "GPT-6 Luna (Non-reasoning)": {
+  "slug": "gpt-6-luna",
+  "open": "false",
+  "ii": "8.99641589286335",
+  "params": "null",
+  "creator": "OpenAI",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.702020202020202",
+   "hle-diamond": "0.063",
+   "terminalbench-hard": "0.181818181818182",
+   "scicode": "0.430555555555556"
+  }
+ },
+ "MiniCPM5-2B": {
+  "slug": "minicpm5-2b",
+  "open": "true",
+  "ii": "null",
+  "params": "2.6",
+  "creator": "OpenBMB",
+  "ctx": "131072",
+  "scores": {
+   "gpqa-diamond": "0.702020202020202",
+   "ifbench": "0.519727891156463",
+   "hle-diamond": "0.038",
+   "terminalbench-hard": "0.181818181818182",
+   "scicode": "0.262731481481481"
+  }
+ },
+ "Qwen3.5 4B (Reasoning)": {
+  "slug": "qwen3-5-4b",
+  "open": "true",
+  "ii": "null",
+  "params": "4.66",
+  "creator": "Alibaba",
+  "ctx": "262144",
+  "scores": {
+   "gpqa-diamond": "0.770707070707071",
+   "ifbench": "0.519727891156463",
+   "hle-diamond": "0.373",
+   "terminalbench-hard": "0.181818181818182",
+   "scicode": "0.607638888888889"
+  }
+ },
+ "Kimi K3.1 Pro (Max)": {
+  "slug": "kimi-k3-1-pro",
+  "open": "true",
+  "ii": "43.1575362954712",
+  "params": "2800",
+  "creator": "Kimi",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.694949494949495",
+   "aime-2025": "0.803333333333333",
+   "livecodebench": "0.650793650793651",
+   "ifbench": "0.570068027210884",
+   "hle-diamond": "0.373",
+   "terminalbench-hard": "0.0378787878787879",
+   "scicode": "0.607638888888889"
+  }
+ },
+ "Motif-2-12.7B-Reasoning": {
+  "slug": "motif-2-12-7b-reasoning",
+  "open": "false",
+  "ii": "null",
+  "params": "12.7",
+  "creator": "Motif Technologies",
+  "ctx": "128000",
+  "scores": {
+   "gpqa-diamond": "0.694949494949495",
+   "aime-2025": "0.803333333333333",
+   "livecodebench": "0.650793650793651",
+   "ifbench": "0.570068027210884",
+   "hle-diamond": "0.051",
+   "terminalbench-hard": "0.0378787878787879",
+   "scicode": "0.152777777777778"
+  }
+ },
+ "Ministral 3 3B": {
+  "slug": "ministral-3-3b",
+  "open": "true",
+  "ii": "null",
+  "params": "3",
+  "creator": "Mistral",
+  "ctx": "256000",
+  "scores": {
+   "gpqa-diamond": "0.357575757575758",
+   "aime-2025": "0.22",
+   "livecodebench": "0.246560846560847",
+   "ifbench": "0.268027210884354",
+   "hle-diamond": "0.051",
+   "terminalbench-hard": "0",
+   "scicode": "0.152777777777778"
+  }
+ },
+ "Beam 1.0": {
+  "slug": "reflection-beam",
+  "open": "true",
+  "ii": "15.3987763518086",
+  "params": "501",
+  "creator": "Reflection",
+  "ctx": "1048576",
+  "scores": {
+   "gpqa-diamond": "0.698989898989899",
+   "aime-2025": "0.686666666666667",
+   "livecodebench": "0.652910052910053",
+   "ifbench": "0.312925170068027",
+   "hle-diamond": "0.128",
+   "terminalbench-hard": "0.0454545454545455",
+   "scicode": "0.484953703703704"
+  }
+ },
+ "Hermes 4 - Llama-3.1 70B (Reasoning)": {
+  "slug": "hermes-4-llama-3-1-70b",
+  "open": "true",
+  "ii": "null",
+  "params": "70.6",
+  "creator": "Nous Research",
+  "ctx": "128000",
+  "scores": {
+   "gpqa-diamond": "0.698989898989899",
+   "aime-2025": "0.686666666666667",
+   "livecodebench": "0.652910052910053",
+   "ifbench": "0.312925170068027",
+   "hle-diamond": "0.325",
+   "terminalbench-hard": "0.0454545454545455",
+   "scicode": "0.423611111111111"
+  }
+ },
+ "MiniMax-M4 (Xhigh)": {
+  "slug": "minimax-m4",
+  "open": "false",
+  "ii": "null",
+  "params": "2740",
+  "creator": "MiniMax",
+  "ctx": "1000000",
+  "scores": {
+   "hle-diamond": "0.325",
+   "terminalbench-hard": "0.1364",
+   "scicode": "0.423611111111111"
+  }
+ },
+ "Ling-3.0-flash-Fin": {
+  "slug": "ling-3-0-flash-fin",
+  "open": "true",
+  "ii": "null",
+  "params": "124",
+  "creator": "InclusionAI",
+  "ctx": "262144",
+  "scores": {
+   "gpqa-diamond": "0.791919191919192",
+   "ifbench": "0.724489795918367",
+   "hle-diamond": "0.054",
+   "terminalbench-hard": "0.1364",
+   "scicode": "0.423611111111111"
+  }
+ },
+ "Gemma 4 26B A4B (Reasoning)": {
+  "slug": "gemma-4-26b-a4b",
+  "open": "true",
+  "ii": "null",
+  "params": "25.2",
+  "creator": "Google",
+  "ctx": "256000",
+  "scores": {
+   "gpqa-diamond": "0.791919191919192",
+   "aime-2025": "0.75",
+   "livecodebench": "0.694179894179894",
+   "ifbench": "0.724489795918367",
+   "hle-diamond": "0.062",
+   "terminalbench-hard": "0.1364",
+   "scicode": "0.400462962962963"
+  }
+ },
+ "NVIDIA Nemotron Nano 12B v2 VL (Reasoning)": {
+  "slug": "nvidia-nemotron-nano-12b-v2-vl",
+  "open": "true",
+  "ii": "null",
+  "params": "13.2",
+  "creator": "NVIDIA",
+  "ctx": "128000",
+  "scores": {
+   "gpqa-diamond": "0.571717171717172",
+   "aime-2025": "0.75",
+   "livecodebench": "0.694179894179894",
+   "ifbench": "0.319047619047619",
+   "hle-diamond": "0.222",
+   "terminalbench-hard": "0.0454545454545455"
+  }
+ },
+ "Qwen3.5 Omni Flash": {
+  "slug": "qwen3-5-omni-flash",
+  "open": "false",
+  "ii": "null",
+  "params": "null",
+  "creator": "Alibaba",
+  "ctx": "256000",
+  "scores": {
+   "gpqa-diamond": "0.742424242424242",
+   "ifbench": "0.379591836734694",
+   "hle-diamond": "0.222",
+   "terminalbench-hard": "0.0833333333333333",
+   "scicode": "0.546296296296296"
+  }
+ },
+ "GPT-6 Luna (Max)": {
+  "slug": "gpt-6-luna",
+  "open": "false",
+  "ii": "24.3862418614957",
+  "params": "null",
+  "creator": "OpenAI",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.697979797979798",
+   "aime-2025": "0.466666666666667",
+   "livecodebench": "0.468783068783069",
+   "ifbench": "0.612244897959184",
+   "hle-diamond": "0.222",
+   "terminalbench-hard": "0.0378787878787879",
+   "scicode": "0.546296296296296"
+  }
+ },
+ "Nova 2.0 Lite (Low)": {
+  "slug": "nova-2-0-lite",
+  "open": "false",
+  "ii": "null",
+  "params": "null",
+  "creator": "Amazon",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.697979797979798",
+   "aime-2025": "0.466666666666667",
+   "livecodebench": "0.468783068783069",
+   "ifbench": "0.612244897959184",
+   "terminalbench-hard": "0.0378787878787879"
+  }
+ },
+ "Magistral Small 1.2": {
+  "slug": "magistral-small-2509",
+  "open": "true",
+  "ii": "null",
+  "params": "24",
+  "creator": "Mistral",
+  "ctx": "128000",
+  "scores": {
+   "gpqa-diamond": "0.662626262626263",
+   "aime-2025": "0.803333333333333",
+   "livecodebench": "0.722751322751323",
+   "ifbench": "0.443537414965986",
+   "hle-diamond": "0.044",
+   "terminalbench-hard": "0.0454545454545455",
+   "scicode": "0.238425925925926"
+  }
+ },
+ "Gemma 4 26B A4B (Non-reasoning)": {
+  "slug": "gemma-4-26b-a4b",
+  "open": "true",
+  "ii": "null",
+  "params": "25.2",
+  "creator": "Google",
+  "ctx": "256000",
+  "scores": {
+   "gpqa-diamond": "0.714141414141414",
+   "aime-2025": "0.3",
+   "livecodebench": "0.351322751322751",
+   "ifbench": "0.454421768707483",
+   "hle-diamond": "0.044",
+   "terminalbench-hard": "0.25",
+   "scicode": "0.238425925925926"
+  }
+ },
+ "Ministral 3 14B": {
+  "slug": "ministral-3-14b",
+  "open": "true",
+  "ii": "null",
+  "params": "14",
+  "creator": "Mistral",
+  "ctx": "256000",
+  "scores": {
+   "gpqa-diamond": "0.571717171717172",
+   "aime-2025": "0.3",
+   "livecodebench": "0.351322751322751",
+   "ifbench": "0.320408163265306",
+   "hle-diamond": "0.044",
+   "terminalbench-hard": "0.0454545454545455",
+   "scicode": "0.238425925925926"
+  }
+ },
+ "SubQ Savant 1.5": {
+  "slug": "subq-savant-1-5",
+  "open": "false",
+  "ii": "37.5222702669219",
+  "params": "null",
+  "creator": "Subquadratic",
+  "ctx": "4194304",
+  "scores": {
+   "gpqa-diamond": "0.405050505050505",
+   "ifbench": "0.336054421768707",
+   "hle-diamond": "0.306",
+   "terminalbench-hard": "0.0227272727272727"
+  }
+ },
+ "Gemma 4 E2B (Non-reasoning)": {
+  "slug": "gemma-4-e2b",
+  "open": "true",
+  "ii": "null",
+  "params": "5.1",
+  "creator": "Google",
+  "ctx": "128000",
+  "scores": {
+   "gpqa-diamond": "0.405050505050505",
+   "ifbench": "0.336054421768707",
+   "hle-diamond": "0.66",
+   "terminalbench-hard": "0.0227272727272727"
+  }
+ },
+ "GPT-6.3 Astra (High)": {
+  "slug": "gpt-6-3-astra",
+  "open": "false",
+  "ii": "57.6399601431962",
+  "params": "null",
+  "creator": "OpenAI",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.633333333333333",
+   "ifbench": "0.264625850340136",
+   "hle-diamond": "0.66",
+   "terminalbench-hard": "0.0227272727272727"
+  }
+ },
+ "Sarvam 30B (High)": {
+  "slug": "sarvam-30b",
+  "open": "true",
+  "ii": "null",
+  "params": "32.2",
+  "creator": "Sarvam",
+  "ctx": "65536",
+  "scores": {
+   "gpqa-diamond": "0.633333333333333",
+   "ifbench": "0.264625850340136",
+   "hle-diamond": "0.185",
+   "terminalbench-hard": "0.0227272727272727",
+   "scicode": "0.385416666666667"
+  }
+ },
+ "Ling 3.2 Flash": {
+  "slug": "ling-3-2-flash",
+  "open": "true",
+  "ii": "29.5380824027701",
+  "params": "560",
+  "creator": "InclusionAI",
+  "ctx": "1048576",
+  "scores": {
+   "hle-diamond": "0.185",
+   "scicode": "0.385416666666667"
+  }
+ },
+ "Mercury 2.5": {
+  "slug": "mercury-2-5",
+  "open": "false",
+  "ii": "null",
+  "params": "null",
+  "creator": "Inception",
+  "ctx": "260000",
+  "scores": {
+   "hle-diamond": "0.051",
+   "scicode": "0.385416666666667"
+  }
+ },
+ "Claude Fable 5.2 (Xhigh, Default Fallback)": {
+  "slug": "claude-fable-5-2",
+  "open": "false",
+  "ii": "59.0355135616159",
+  "params": "null",
+  "creator": "Anthropic",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.603030303030303",
+   "aime-2025": "0.336666666666667",
+   "livecodebench": "0.346031746031746",
+   "ifbench": "0.405442176870748",
+   "hle-diamond": "0.758",
+   "terminalbench-hard": "0.0681818181818182",
+   "scicode": "0.65625"
+  }
+ },
+ "Nova 2.0 Lite (Non-reasoning)": {
+  "slug": "nova-2-0-lite",
+  "open": "false",
+  "ii": "null",
+  "params": "null",
+  "creator": "Amazon",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.603030303030303",
+   "aime-2025": "0.336666666666667",
+   "livecodebench": "0.346031746031746",
+   "ifbench": "0.405442176870748",
+   "hle-diamond": "0.035",
+   "terminalbench-hard": "0.0681818181818182",
+   "scicode": "0.305555555555556"
+  }
+ },
+ "NVIDIA Nemotron 3 Nano 30B A3B (Reasoning)": {
+  "slug": "nvidia-nemotron-3-nano-30b-a3b",
+  "open": "true",
+  "ii": "null",
+  "params": "31.6",
+  "creator": "NVIDIA",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.756565656565657",
+   "aime-2025": "0.91",
+   "livecodebench": "0.740740740740741",
+   "ifbench": "0.710884353741497",
+   "hle-diamond": "0.035",
+   "terminalbench-hard": "0.136363636363636",
+   "scicode": "0.305555555555556"
+  }
+ },
+ "DeepSeek V4 Flash Vision (Max)": {
+  "slug": "deepseek-v4-flash-vision",
+  "open": "false",
+  "ii": "null",
+  "params": "284",
+  "creator": "DeepSeek",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.913131313131313",
+   "hle-diamond": "0.211",
+   "scicode": "0.496527777777778"
+  }
+ },
+ "Muse Ember 1.1 (Max)": {
+  "slug": "muse-ember-1-1",
+  "open": "false",
+  "ii": "37.3731626783421",
+  "params": "null",
+  "creator": "Meta",
+  "ctx": "1048576",
+  "scores": {
+   "gpqa-diamond": "0.277777777777778",
+   "aime-2025": "0.0233333333333333",
+   "livecodebench": "0.180952380952381",
+   "ifbench": "0.493197278911565",
+   "hle-diamond": "0.29",
+   "terminalbench-hard": "0"
+  }
+ },
+ "MiniCPM5-1B (Reasoning)": {
+  "slug": "minicpm5-1b",
+  "open": "true",
+  "ii": "null",
+  "params": "1",
+  "creator": "OpenBMB",
+  "ctx": "128000",
+  "scores": {
+   "gpqa-diamond": "0.277777777777778",
+   "aime-2025": "0.0233333333333333",
+   "livecodebench": "0.180952380952381",
+   "ifbench": "0.493197278911565",
+   "hle-diamond": "0.247",
+   "terminalbench-hard": "0"
+  }
+ },
+ "Jamba 1.7 Large": {
+  "slug": "jamba-1-7-large",
+  "open": "true",
+  "ii": "null",
+  "params": "398",
+  "creator": "AI21 Labs",
+  "ctx": "256000",
+  "scores": {
+   "gpqa-diamond": "0.38989898989899",
+   "aime-2025": "0.0233333333333333",
+   "livecodebench": "0.180952380952381",
+   "ifbench": "0.351700680272109",
+   "hle-diamond": "0.247",
+   "terminalbench-hard": "0.0227272727272727"
+  }
+ },
+ "Muse Glimmer 1.5 (Xhigh)": {
+  "slug": "muse-glimmer-1-5",
+  "open": "true",
+  "ii": "30.9563487396769",
+  "params": "30",
+  "creator": "Meta",
+  "ctx": "1048576",
+  "scores": {
+   "hle-diamond": "0.247"
+  }
+ },
+ "dfs-flash1": {
+  "slug": "dfs-flash1",
+  "open": "false",
+  "ii": "null",
+  "params": "763",
+  "creator": "depthfirst",
+  "ctx": "1000000",
+  "scores": {
+   "hle-diamond": "0.713"
+  }
+ },
+ "Gemini 4 Neon (Xhigh)": {
+  "slug": "gemini-4-neon",
+  "open": "false",
+  "ii": "59.3904493611637",
+  "params": "null",
+  "creator": "Google",
+  "ctx": "1000000",
+  "scores": {
+   "hle-diamond": "0.713",
+   "scicode": "0.549768518518518"
+  }
+ },
+ "Claude Haiku 5.5 (Max)": {
+  "slug": "claude-haiku-5-5",
+  "open": "false",
+  "ii": "34.1524263353636",
+  "params": "null",
+  "creator": "Anthropic",
+  "ctx": "1000000",
+  "scores": {
+   "hle-diamond": "0.296",
+   "scicode": "0.549768518518518"
+  }
+ },
+ "GPT-6 Luna (High)": {
+  "slug": "gpt-6-luna",
+  "open": "false",
+  "ii": "18.7714935364878",
+  "params": "null",
+  "creator": "OpenAI",
+  "ctx": "1000000",
+  "scores": {
+   "hle-diamond": "0.156",
+   "scicode": "0.503472222222222"
+  }
+ },
+ "Nemotron 3.5 Bolt 74B-A9B": {
+  "slug": "nemotron-3-5-bolt-74b-a9b",
+  "open": "true",
+  "ii": "null",
+  "params": "74",
+  "creator": "NVIDIA",
+  "ctx": "262144",
+  "scores": {
+   "gpqa-diamond": "0.856565656565657",
+   "scicode": "0.396990740740741"
+  }
+ },
+ "Solar Open2 250B": {
+  "slug": "solar-open2-250b",
+  "open": "true",
+  "ii": "null",
+  "params": "250",
+  "creator": "Upstage",
+  "ctx": "1048576",
+  "scores": {
+   "gpqa-diamond": "0.856565656565657",
+   "hle-diamond": "0.057",
+   "scicode": "0.480324074074074"
+  }
+ },
+ "Ling 3.0 Tiny": {
+  "slug": "ling-3-0-tiny",
+  "open": "true",
+  "ii": "null",
+  "params": "7.9",
+  "creator": "InclusionAI",
+  "ctx": "262144",
+  "scores": {
+   "gpqa-diamond": "0.734343434343434",
+   "hle-diamond": "0.057",
+   "scicode": "0.241898148148148"
+  }
+ },
+ "Celeris-1": {
+  "slug": "celeris-1",
+  "open": "false",
+  "ii": "null",
+  "params": "null",
+  "creator": "Celeris",
+  "ctx": "131072",
+  "scores": {
+   "gpqa-diamond": "0.631313131313131",
+   "ifbench": "0.201360544217687",
+   "hle-diamond": "0.057",
+   "terminalbench-hard": "0",
+   "scicode": "0.216435185185185"
+  }
+ },
+ "DeepSeek V4.1 Flash 1214 (Max)": {
+  "slug": "deepseek-v4-1-flash",
+  "open": "true",
+  "ii": "39.5650351114304",
+  "params": "552",
+  "creator": "DeepSeek",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.305050505050505",
+   "ifbench": "0.201360544217687",
+   "hle-diamond": "0.331",
+   "terminalbench-hard": "0",
+   "scicode": "0.409722222222222"
+  }
+ },
+ "Tiny Aya Global": {
+  "slug": "tiny-aya-global",
+  "open": "true",
+  "ii": "null",
+  "params": "3.35",
+  "creator": "Cohere",
+  "ctx": "8192",
+  "scores": {
+   "gpqa-diamond": "0.305050505050505",
+   "aime-2025": "0.24",
+   "livecodebench": "0.293121693121693",
+   "ifbench": "0.201360544217687",
+   "hle-diamond": "0.087",
+   "terminalbench-hard": "0",
+   "scicode": "0.409722222222222"
+  }
+ },
+ "A.X-K2": {
+  "slug": "a-x-k2",
+  "open": "true",
+  "ii": "null",
+  "params": "692",
+  "creator": "SK Telecom",
+  "ctx": "262144",
+  "scores": {
+   "gpqa-diamond": "0.856565656565657",
+   "aime-2025": "0.24",
+   "livecodebench": "0.293121693121693",
+   "ifbench": "0.253061224489796",
+   "hle-diamond": "0.087",
+   "terminalbench-hard": "0",
+   "scicode": "0.409722222222222"
+  }
+ },
+ "Exaone 4.0 1.2B (Non-reasoning)": {
+  "slug": "exaone-4-0-1-2b",
+  "open": "true",
+  "ii": "null",
+  "params": "1.28",
+  "creator": "LG AI Research",
+  "ctx": "64000",
+  "scores": {
+   "gpqa-diamond": "0.424242424242424",
+   "aime-2025": "0.24",
+   "livecodebench": "0.293121693121693",
+   "ifbench": "0.253061224489796",
+   "hle-diamond": "0.507",
+   "terminalbench-hard": "0"
+  }
+ },
+ "Hermes 4 - Llama-3.1 405B (Reasoning)": {
+  "slug": "hermes-4-llama-3-1-405b",
+  "open": "true",
+  "ii": "null",
+  "params": "406",
+  "creator": "Nous Research",
+  "ctx": "128000",
+  "scores": {
+   "gpqa-diamond": "0.727272727272727",
+   "aime-2025": "0.696666666666667",
+   "livecodebench": "0.685714285714286",
+   "ifbench": "0.327210884353742",
+   "hle-diamond": "0.507",
+   "terminalbench-hard": "0.113636363636364"
+  }
+ },
+ "GPT-6.2 Sol (Medium)": {
+  "slug": "gpt-6-2-sol",
+  "open": "false",
+  "ii": "47.8942122420326",
+  "params": "null",
+  "creator": "OpenAI",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.928282828282828",
+   "hle-diamond": "0.507",
+   "scicode": "0.510416666666667"
+  }
+ },
+ "DeepSeek V4 Pro 0813 (Max)": {
+  "slug": "deepseek-v4-pro",
+  "open": "true",
+  "ii": "null",
+  "params": "1600",
+  "creator": "DeepSeek",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.928282828282828",
+   "hle-diamond": "0.195",
+   "scicode": "0.510416666666667"
+  }
+ },
+ "Mi:dm K 3.0 Pro": {
+  "slug": "midm-k-3-0-pro",
+  "open": "false",
+  "ii": "null",
+  "params": "120",
+  "creator": "Korea Telecom",
+  "ctx": "262144",
+  "scores": {
+   "gpqa-diamond": "0.739393939393939",
+   "aime-2025": "0.82",
+   "livecodebench": "0.75026455026455",
+   "ifbench": "0.429931972789116",
+   "hle-diamond": "0.106",
+   "terminalbench-hard": "0.128787878787879"
+  }
+ },
+ "Inkling Interaction": {
+  "slug": "inkling-interaction",
+  "open": "false",
+  "ii": "null",
+  "params": "410",
+  "creator": "Thinking Machines",
+  "ctx": "311000",
+  "scores": {
+   "gpqa-diamond": "0.739393939393939",
+   "aime-2025": "0.82",
+   "livecodebench": "0.75026455026455",
+   "ifbench": "0.429931972789116",
+   "hle-diamond": "0.371",
+   "terminalbench-hard": "0.128787878787879"
+  }
+ },
+ "Magistral Medium 1.2": {
+  "slug": "magistral-medium-2509",
+  "open": "false",
+  "ii": "null",
+  "params": "null",
+  "creator": "Mistral",
+  "ctx": "128000",
+  "scores": {
+   "gpqa-diamond": "0.739393939393939",
+   "aime-2025": "0.82",
+   "livecodebench": "0.75026455026455",
+   "ifbench": "0.429931972789116",
+   "hle-diamond": "0.371",
+   "terminalbench-hard": "0.128787878787879"
+  }
+ },
+ "Ling 3.3 Flash": {
+  "slug": "ling-3-3-flash",
+  "open": "true",
+  "ii": "41.1036552121003",
+  "params": "560",
+  "creator": "InclusionAI",
+  "ctx": "1048576",
+  "scores": {
+   "gpqa-diamond": "0.255555555555556",
+   "ifbench": "0.223809523809524",
+   "hle-diamond": "0.371",
+   "terminalbench-hard": "0"
+  }
+ },
+ "Gemini 4 Hydrogen (Low)": {
+  "slug": "gemini-4-hydrogen",
+  "open": "false",
+  "ii": "22.0302924315659",
+  "params": "null",
+  "creator": "Google",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.255555555555556",
+   "ifbench": "0.223809523809524",
+   "hle-diamond": "0.322",
+   "terminalbench-hard": "0"
+  }
+ },
+ "Apertus 8B Instruct": {
+  "slug": "apertus-8b-instruct",
+  "open": "true",
+  "ii": "null",
+  "params": "8",
+  "creator": "Swiss AI Initiative",
+  "ctx": "65536",
+  "scores": {
+   "gpqa-diamond": "0.255555555555556",
+   "ifbench": "0.223809523809524",
+   "hle-diamond": "0.562",
+   "terminalbench-hard": "0"
+  }
+ },
+ "MAI Code 2.1 (Max)": {
+  "slug": "mai-code-2-1",
+  "open": "false",
+  "ii": "null",
+  "params": "null",
+  "creator": "Microsoft",
+  "ctx": "922000",
+  "scores": {
+   "gpqa-diamond": "0.468686868686869",
+   "ifbench": "0.631972789115646",
+   "hle-diamond": "0.562",
+   "terminalbench-hard": "0.0833333333333333"
+  }
+ },
+ "GPT-6.3 Astra (Medium)": {
+  "slug": "gpt-6-3-astra",
+  "open": "false",
+  "ii": "53.6787721354343",
+  "params": "null",
+  "creator": "OpenAI",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.468686868686869",
+   "ifbench": "0.631972789115646",
+   "hle-diamond": "0.562",
+   "terminalbench-hard": "0.0833333333333333",
+   "scicode": "0.478009259259259"
+  }
+ },
+ "Nemotron 3 Nano Omni 30B A3B Reasoning": {
+  "slug": "nemotron-3-nano-omni-30b-a3b",
+  "open": "true",
+  "ii": "null",
+  "params": "30",
+  "creator": "NVIDIA",
+  "ctx": "256000",
+  "scores": {
+   "gpqa-diamond": "0.468686868686869",
+   "ifbench": "0.631972789115646",
+   "hle-diamond": "0.148",
+   "terminalbench-hard": "0.0833333333333333",
+   "scicode": "0.478009259259259"
+  }
+ },
+ "Kimi K2.7 Code": {
+  "slug": "kimi-k2-7-code",
+  "open": "true",
+  "ii": "null",
+  "params": "1000",
+  "creator": "Kimi",
+  "ctx": "256000",
+  "scores": {
+   "gpqa-diamond": "0.895959595959596",
+   "ifbench": "0.631292517006803",
+   "hle-diamond": "0.148",
+   "terminalbench-hard": "0.446969696969697",
+   "scicode": "0.478009259259259"
+  }
+ },
+ "MiniCPM5-15B-A2.5B": {
+  "slug": "minicpm5-15b-a2-5b",
+  "open": "true",
+  "ii": "null",
+  "params": "15",
+  "creator": "OpenBMB",
+  "ctx": "524288",
+  "scores": {
+   "hle-diamond": "0.082"
+  }
+ },
+ "Claude Opus 5.6 (High, Default Fallback)": {
+  "slug": "claude-opus-5-6",
+  "open": "false",
+  "ii": "61.2017898455013",
+  "params": "null",
+  "creator": "Anthropic",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.935353535353535",
+   "hle-diamond": "0.734",
+   "scicode": "0.540509259259259"
+  }
+ },
+ "Qwen3.8 2.4T A95B": {
+  "slug": "qwen3-8-2-4t-a95b",
+  "open": "true",
+  "ii": "null",
+  "params": "2400",
+  "creator": "Alibaba",
+  "ctx": "262000",
+  "scores": {
+   "gpqa-diamond": "0.935353535353535",
+   "aime-2025": "0.413333333333333",
+   "livecodebench": "0.265608465608466",
+   "ifbench": "0.327891156462585",
+   "hle-diamond": "0.201",
+   "terminalbench-hard": "0",
+   "scicode": "0.540509259259259"
+  }
+ },
+ "Olmo 3 7B Instruct": {
+  "slug": "olmo-3-7b-instruct",
+  "open": "true",
+  "ii": "null",
+  "params": "7",
+  "creator": "Allen Institute for AI",
+  "ctx": "65536",
+  "scores": {
+   "gpqa-diamond": "0.4",
+   "aime-2025": "0.413333333333333",
+   "livecodebench": "0.265608465608466",
+   "ifbench": "0.327891156462585",
+   "hle-diamond": "0.08",
+   "terminalbench-hard": "0"
+  }
+ },
+ "K2 Horizon 32B": {
+  "slug": "k2-horizon-32b",
+  "open": "true",
+  "ii": "null",
+  "params": "32",
+  "creator": "Institute of Foundation Models",
+  "ctx": "524288",
+  "scores": {
+   "hle-diamond": "0.08",
+   "scicode": "0.31712962962963"
+  }
+ },
+ "Gemini 4 Carbon (High)": {
+  "slug": "gemini-4-carbon",
+  "open": "false",
+  "ii": "55.3158529821156",
+  "params": "null",
+  "creator": "Google",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.670707070707071",
+   "aime-2025": "0.193333333333333",
+   "livecodebench": "0.396825396825397",
+   "ifbench": "0.429931972789116",
+   "hle-diamond": "0.691",
+   "terminalbench-hard": "0.0681818181818182",
+   "scicode": "0.31712962962963"
+  }
+ },
+ "Llama 4 Maverick": {
+  "slug": "llama-4-maverick",
+  "open": "true",
+  "ii": "null",
+  "params": "402",
+  "creator": "Meta",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.670707070707071",
+   "aime-2025": "0.193333333333333",
+   "livecodebench": "0.396825396825397",
+   "ifbench": "0.429931972789116",
+   "hle-diamond": "0.45",
+   "terminalbench-hard": "0.0681818181818182",
+   "scicode": "0.31712962962963"
+  }
+ },
+ "Gemini Helium (Medium)": {
+  "slug": "gemini-helium",
+  "open": "false",
+  "ii": "39.9245351842949",
+  "params": "null",
+  "creator": "Google",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.539393939393939",
+   "ifbench": "0.391836734693878",
+   "hle-diamond": "0.45",
+   "terminalbench-hard": "0"
+  }
+ },
+ "GPT-6 Sol (Daybreak Blue, max)": {
+  "slug": "gpt-6-sol-daybreak-blue",
+  "open": "false",
+  "ii": "null",
+  "params": "null",
+  "creator": "OpenAI",
+  "ctx": "1050000",
+  "scores": {
+   "gpqa-diamond": "0.539393939393939",
+   "aime-2025": "0.316666666666667",
+   "livecodebench": "0.302645502645503",
+   "ifbench": "0.391836734693878",
+   "hle-diamond": "0.044",
+   "terminalbench-hard": "0",
+   "scicode": "0.207175925925926"
+  }
+ },
+ "Olmo 3.1 32B Instruct": {
+  "slug": "olmo-3-1-32b-instruct",
+  "open": "true",
+  "ii": "null",
+  "params": "32.2",
+  "creator": "Allen Institute for AI",
+  "ctx": "65536",
+  "scores": {
+   "gpqa-diamond": "0.539393939393939",
+   "aime-2025": "0.316666666666667",
+   "livecodebench": "0.302645502645503",
+   "ifbench": "0.391836734693878",
+   "hle-diamond": "0.044",
+   "terminalbench-hard": "0",
+   "scicode": "0.207175925925926"
+  }
+ },
+ "Ministral 3 8B": {
+  "slug": "ministral-3-8b",
+  "open": "true",
+  "ii": "null",
+  "params": "8",
+  "creator": "Mistral",
+  "ctx": "256000",
+  "scores": {
+   "gpqa-diamond": "0.470707070707071",
+   "aime-2025": "0.316666666666667",
+   "livecodebench": "0.302645502645503",
+   "ifbench": "0.291156462585034",
+   "hle-diamond": "0.044",
+   "terminalbench-hard": "0.0454545454545455",
+   "scicode": "0.207175925925926"
+  }
+ },
+ "Llama 3.3 Instruct 70B": {
+  "slug": "llama-3-3-instruct-70b",
+  "open": "true",
+  "ii": "null",
+  "params": "70",
+  "creator": "Meta",
+  "ctx": "128000",
+  "scores": {
+   "gpqa-diamond": "0.497979797979798",
+   "aime-2025": "0.0766666666666667",
+   "livecodebench": "0.287830687830688",
+   "ifbench": "0.470748299319728",
+   "terminalbench-hard": "0.0303030303030303"
+  }
+ },
+ "Nemotron Cascade 2 30B A3B": {
+  "slug": "nemotron-cascade-2-30b-a3b",
+  "open": "true",
+  "ii": "null",
+  "params": "31.6",
+  "creator": "NVIDIA",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.757575757575758",
+   "ifbench": "0.804081632653061",
+   "hle-diamond": "0.163",
+   "terminalbench-hard": "0.212121212121212",
+   "scicode": "0.505787037037037"
+  }
+ },
+ "R1 1776": {
+  "slug": "r1-1776",
+  "open": "true",
+  "ii": "null",
+  "params": "671",
+  "creator": "Perplexity",
+  "ctx": "128000",
+  "scores": {
+   "gpqa-diamond": "0.923232323232323",
+   "hle-diamond": "0.163",
+   "scicode": "0.505787037037037"
+  }
+ },
+ "Qwen3.8-Flash-Next": {
+  "slug": "qwen3-8-flash-next",
+  "open": "true",
+  "ii": "null",
+  "params": "176",
+  "creator": "Alibaba",
+  "ctx": "256000",
+  "scores": {
+   "gpqa-diamond": "0.923232323232323",
+   "hle-diamond": "0.163",
+   "scicode": "0.505787037037037"
+  }
+ },
+ "Gemini 4 Neon (High)": {
+  "slug": "gemini-4-neon",
+  "open": "false",
+  "ii": "56.8318463351923",
+  "params": "null",
+  "creator": "Google",
+  "ctx": "1000000",
+  "scores": {
+   "hle-diamond": "0.684"
+  }
+ },
+ "Kimi K3.2 Flash (Max)": {
+  "slug": "kimi-k3-2-flash",
+  "open": "false",
+  "ii": "43.6525028354744",
+  "params": "null",
+  "creator": "Kimi",
+  "ctx": "1048576",
+  "scores": {
+   "gpqa-diamond": "0.432323232323232",
+   "livecodebench": "0.213756613756614",
+   "hle-diamond": "0.393",
+   "scicode": "0.0694444444444444"
+  }
+ },
+ "Llama 3.2 Instruct 90B (Vision)": {
+  "slug": "llama-3-2-instruct-90b-vision",
+  "open": "true",
+  "ii": "null",
+  "params": "90",
+  "creator": "Meta",
+  "ctx": "128000",
+  "scores": {
+   "gpqa-diamond": "0.432323232323232",
+   "livecodebench": "0.213756613756614",
+   "ifbench": "0.582312925170068",
+   "hle-diamond": "0.06",
+   "terminalbench-hard": "0.0681818181818182",
+   "scicode": "0.0694444444444444"
+  }
+ },
+ "K2 Horizon 0.9B": {
+  "slug": "k2-horizon-0-9b",
+  "open": "true",
+  "ii": "null",
+  "params": "0.9",
+  "creator": "Institute of Foundation Models",
+  "ctx": "131072",
+  "scores": {
+   "gpqa-diamond": "0.292929292929293",
+   "ifbench": "0.582312925170068",
+   "hle-diamond": "0.06",
+   "terminalbench-hard": "0.0681818181818182",
+   "scicode": "0.0694444444444444"
+  }
+ },
+ "NVIDIA Nemotron 3 Nano 4B": {
+  "slug": "nvidia-nemotron-3-nano-4b",
+  "open": "true",
+  "ii": "null",
+  "params": "3.97",
+  "creator": "NVIDIA",
+  "ctx": "262000",
+  "scores": {
+   "gpqa-diamond": "0.513131313131313",
+   "aime-2025": "0.0666666666666667",
+   "livecodebench": "0.125925925925926",
+   "ifbench": "0.582312925170068",
+   "hle-diamond": "0.028",
+   "terminalbench-hard": "0.0681818181818182",
+   "scicode": "0.16087962962963"
+  }
+ },
+ "Phi-4 Mini Instruct": {
+  "slug": "phi-4-mini",
+  "open": "true",
+  "ii": "null",
+  "params": "3.84",
+  "creator": "Microsoft",
+  "ctx": "128000",
+  "scores": {
+   "gpqa-diamond": "0.331313131313131",
+   "aime-2025": "0.0666666666666667",
+   "livecodebench": "0.125925925925926",
+   "ifbench": "0.210884353741497",
+   "hle-diamond": "0.64",
+   "terminalbench-hard": "0"
+  }
+ },
+ "GPT-6.2 Sol (Max)": {
+  "slug": "gpt-6-2-sol",
+  "open": "false",
+  "ii": "53.8089402758824",
+  "params": "null",
+  "creator": "OpenAI",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.636363636363636",
+   "aime-2025": "0.306666666666667",
+   "livecodebench": "0.473015873015873",
+   "ifbench": "0.520408163265306",
+   "hle-diamond": "0.64",
+   "terminalbench-hard": "0.166666666666667"
+  }
+ },
+ "Nova 2.0 Pro Preview (Non-reasoning)": {
+  "slug": "nova-2-0-pro-preview",
+  "open": "false",
+  "ii": "null",
+  "params": "null",
+  "creator": "Amazon",
+  "ctx": "256000",
+  "scores": {
+   "gpqa-diamond": "0.636363636363636",
+   "aime-2025": "0.306666666666667",
+   "livecodebench": "0.473015873015873",
+   "ifbench": "0.520408163265306",
+   "hle-diamond": "0.759",
+   "terminalbench-hard": "0.166666666666667"
+  }
+ },
+ "Claude Opus 5.6 (Max, Default Fallback)": {
+  "slug": "claude-opus-5-6",
+  "open": "false",
+  "ii": "65.2297308162856",
+  "params": "null",
+  "creator": "Anthropic",
+  "ctx": "1000000",
+  "scores": {
+   "hle-diamond": "0.759"
+  }
+ },
+ "Claude Opus 5.6 (Low, Default Fallback)": {
+  "slug": "claude-opus-5-6",
+  "open": "false",
+  "ii": "58.7071304407288",
+  "params": "null",
+  "creator": "Anthropic",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.776767676767677",
+   "aime-2025": "0.85",
+   "livecodebench": "0.811640211640211",
+   "ifbench": "0.413605442176871",
+   "hle-diamond": "0.686",
+   "terminalbench-hard": "0.25"
+  }
+ },
+ "Gemini 3 Deep Think": {
+  "slug": "gemini-3-deep-think",
+  "open": "false",
+  "ii": "null",
+  "params": "null",
+  "creator": "Google",
+  "ctx": "128000",
+  "scores": {
+   "gpqa-diamond": "0.776767676767677",
+   "aime-2025": "0.85",
+   "livecodebench": "0.811640211640211",
+   "ifbench": "0.413605442176871",
+   "terminalbench-hard": "0.25"
+  }
+ },
+ "ERNIE 5.0 Thinking Preview": {
+  "slug": "ernie-5-0-thinking-preview",
+  "open": "false",
+  "ii": "null",
+  "params": "null",
+  "creator": "Baidu",
+  "ctx": "128000",
+  "scores": {
+   "gpqa-diamond": "0.776767676767677",
+   "aime-2025": "0.85",
+   "livecodebench": "0.811640211640211",
+   "ifbench": "0.413605442176871",
+   "terminalbench-hard": "0.25"
+  }
+ },
+ "Granite 4.0 H 350M": {
+  "slug": "granite-4-0-h-350m",
+  "open": "true",
+  "ii": "null",
+  "params": "0.34",
+  "creator": "IBM",
+  "ctx": "32768",
+  "scores": {
+   "gpqa-diamond": "0.256565656565657",
+   "aime-2025": "0.0133333333333333",
+   "livecodebench": "0.019047619047619",
+   "ifbench": "0.175510204081633",
+   "hle-diamond": "0.179",
+   "terminalbench-hard": "0"
+  }
+ },
+ "Qwen3.5 0.8B (Reasoning)": {
+  "slug": "qwen3-5-0-8b",
+  "open": "true",
+  "ii": "null",
+  "params": "0.873",
+  "creator": "Alibaba",
+  "ctx": "262144",
+  "scores": {
+   "gpqa-diamond": "0.111111111111111",
+   "aime-2025": "0.88",
+   "livecodebench": "0.807407407407407",
+   "ifbench": "0.214965986394558",
+   "hle-diamond": "0.179",
+   "terminalbench-hard": "0"
+  }
+ },
+ "Tencent Hy4 Flash": {
+  "slug": "tencent-hy4-flash",
+  "open": "true",
+  "ii": "22.2505986690725",
+  "params": "220",
+  "creator": "Tencent",
+  "ctx": "1048576",
+  "scores": {
+   "gpqa-diamond": "0.733333333333333",
+   "aime-2025": "0.88",
+   "livecodebench": "0.807407407407407",
+   "ifbench": "0.691156462585034",
+   "hle-diamond": "0.179",
+   "terminalbench-hard": "0.143939393939394"
+  }
+ },
+ "Apriel-v1.6-15B-Thinker": {
+  "slug": "apriel-v1-6-15b-thinker",
+  "open": "true",
+  "ii": "null",
+  "params": "15",
+  "creator": "ServiceNow",
+  "ctx": "128000",
+  "scores": {
+   "gpqa-diamond": "0.733333333333333",
+   "aime-2025": "0.88",
+   "livecodebench": "0.807407407407407",
+   "ifbench": "0.691156462585034",
+   "hle-diamond": "0.345",
+   "terminalbench-hard": "0.143939393939394"
+  }
+ },
+ "GPT-6.2 Sol (Low)": {
+  "slug": "gpt-6-2-sol",
+  "open": "false",
+  "ii": "35.9125644548588",
+  "params": "null",
+  "creator": "OpenAI",
+  "ctx": "1000000",
+  "scores": {
+   "hle-diamond": "0.345"
+  }
+ },
+ "Gemini Helium (Minimal)": {
+  "slug": "gemini-helium",
+  "open": "false",
+  "ii": "20.878648602724",
+  "params": "null",
+  "creator": "Google",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.9",
+   "ifbench": "0.779591836734694",
+   "hle-diamond": "0.271",
+   "terminalbench-hard": "0.46969696969697",
+   "scicode": "0.460648148148148"
+  }
+ },
+ "Qwen3.7 Plus": {
+  "slug": "qwen3-7-plus",
+  "open": "false",
+  "ii": "null",
+  "params": "null",
+  "creator": "Alibaba",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.9",
+   "aime-2025": "0.266666666666667",
+   "livecodebench": "0.194708994708995",
+   "ifbench": "0.779591836734694",
+   "hle-diamond": "0.139",
+   "terminalbench-hard": "0.46969696969697",
+   "scicode": "0.460648148148148"
+  }
+ },
+ "DeepHermes 3 - Mistral 24B Preview (Non-reasoning)": {
+  "slug": "deephermes-3-mistral-24b-preview",
+  "open": "true",
+  "ii": "null",
+  "params": "24",
+  "creator": "Nous Research",
+  "ctx": "32000",
+  "scores": {
+   "gpqa-diamond": "0.381818181818182",
+   "aime-2025": "0.266666666666667",
+   "livecodebench": "0.194708994708995",
+   "ifbench": "0.258503401360544",
+   "terminalbench-hard": "0"
+  }
+ },
+ "NVIDIA Nemotron Nano 12B v2 VL (Non-reasoning)": {
+  "slug": "nvidia-nemotron-nano-12b-v2-vl",
+  "open": "true",
+  "ii": "null",
+  "params": "13.2",
+  "creator": "NVIDIA",
+  "ctx": "128000",
+  "scores": {
+   "gpqa-diamond": "0.439393939393939",
+   "aime-2025": "0.266666666666667",
+   "livecodebench": "0.344973544973545",
+   "ifbench": "0.258503401360544",
+   "terminalbench-hard": "0",
+   "scicode": "0.212962962962963"
+  }
+ },
+ "Step3 VL 10B": {
+  "slug": "step3-vl-10b",
+  "open": "true",
+  "ii": "null",
+  "params": "10.2",
+  "creator": "StepFun",
+  "ctx": "65536",
+  "scores": {
+   "gpqa-diamond": "0.68989898989899",
+   "aime-2025": "0.14",
+   "livecodebench": "0.299470899470899",
+   "ifbench": "0.502040816326531",
+   "hle-diamond": "0.04",
+   "terminalbench-hard": "0.053030303030303",
+   "scicode": "0.212962962962963"
+  }
+ },
+ "Llama 4 Scout": {
+  "slug": "llama-4-scout",
+  "open": "true",
+  "ii": "null",
+  "params": "109",
+  "creator": "Meta",
+  "ctx": "10000000",
+  "scores": {
+   "gpqa-diamond": "0.586868686868687",
+   "aime-2025": "0.14",
+   "livecodebench": "0.299470899470899",
+   "ifbench": "0.395238095238095",
+   "hle-diamond": "0.04",
+   "terminalbench-hard": "0.0151515151515152",
+   "scicode": "0.212962962962963"
+  }
+ },
+ "Granite 4.2 8B": {
+  "slug": "granite-4-2-8b",
+  "open": "true",
+  "ii": "null",
+  "params": "8",
+  "creator": "IBM",
+  "ctx": "131072",
+  "scores": {
+   "gpqa-diamond": "0.631313131313131",
+   "aime-2025": "0.413333333333333",
+   "livecodebench": "0.466666666666667",
+   "ifbench": "0.391156462585034",
+   "hle-diamond": "0.04",
+   "terminalbench-hard": "0.0606060606060606",
+   "scicode": "0.314814814814815"
+  }
+ },
+ "ERNIE 4.5 300B A47B": {
+  "slug": "ernie-4-5-300b-a47b",
+  "open": "true",
+  "ii": "null",
+  "params": "300",
+  "creator": "Baidu",
+  "ctx": "131072",
+  "scores": {
+   "gpqa-diamond": "0.811111111111111",
+   "aime-2025": "0.413333333333333",
+   "livecodebench": "0.466666666666667",
+   "ifbench": "0.391156462585034",
+   "hle-diamond": "0.168",
+   "terminalbench-hard": "0.0606060606060606",
+   "scicode": "0.489583333333333"
+  }
+ },
+ "Claude Haiku 5.5 (Medium)": {
+  "slug": "claude-haiku-5-5",
+  "open": "false",
+  "ii": "22.1049688065803",
+  "params": "null",
+  "creator": "Anthropic",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.24040404040404",
+   "aime-2025": "0",
+   "livecodebench": "0.0391534391534391",
+   "ifbench": "0.196598639455782",
+   "hle-diamond": "0.168",
+   "terminalbench-hard": "0",
+   "scicode": "0.489583333333333"
+  }
+ },
+ "Molmo 7B-D": {
+  "slug": "molmo-7b-d",
+  "open": "true",
+  "ii": "null",
+  "params": "8.02",
+  "creator": "Allen Institute for AI",
+  "ctx": "4096",
+  "scores": {
+   "gpqa-diamond": "0.24040404040404",
+   "aime-2025": "0",
+   "livecodebench": "0.0391534391534391",
+   "ifbench": "0.196598639455782",
+   "terminalbench-hard": "0",
+   "scicode": "0.422453703703704"
+  }
+ },
+ "Motif 3": {
+  "slug": "motif-3",
+  "open": "true",
+  "ii": "null",
+  "params": "314",
+  "creator": "Motif Technologies",
+  "ctx": "262144",
+  "scores": {
+   "gpqa-diamond": "0.834343434343434",
+   "ifbench": "0.380272108843537",
+   "hle-diamond": "0.473",
+   "terminalbench-hard": "0.0303030303030303",
+   "scicode": "0.422453703703704"
+  }
+ },
+ "Gemma 4 E2B (Reasoning)": {
+  "slug": "gemma-4-e2b",
+  "open": "true",
+  "ii": "null",
+  "params": "5.1",
+  "creator": "Google",
+  "ctx": "128000",
+  "scores": {
+   "gpqa-diamond": "0.433333333333333",
+   "ifbench": "0.380272108843537",
+   "hle-diamond": "0.473",
+   "terminalbench-hard": "0.0303030303030303",
+   "scicode": "0.550925925925926"
+  }
+ },
+ "GPT-6.1 Terra (Max)": {
+  "slug": "gpt-6-1-terra",
+  "open": "false",
+  "ii": "47.0572821758839",
+  "params": "null",
+  "creator": "OpenAI",
+  "ctx": "1000000",
+  "scores": {
+   "hle-diamond": "0.473",
+   "scicode": "0.550925925925926"
+  }
+ },
+ "JT-4.1 Flash 236B A21B": {
+  "slug": "jt-4-1-flash-236b-a21b",
+  "open": "false",
+  "ii": "null",
+  "params": "236",
+  "creator": "China Mobile",
+  "ctx": "262144",
+  "scores": {
+   "gpqa-diamond": "0.698989898989899",
+   "aime-2025": "0.56",
+   "livecodebench": "0.591534391534391",
+   "ifbench": "0.617687074829932",
+   "hle-diamond": "0.164",
+   "terminalbench-hard": "0.0378787878787879"
+  }
+ },
+ "Nova 2.0 Omni (Low)": {
+  "slug": "nova-2-0-omni",
+  "open": "false",
+  "ii": "null",
+  "params": "null",
+  "creator": "Amazon",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.698989898989899",
+   "aime-2025": "0.56",
+   "livecodebench": "0.591534391534391",
+   "ifbench": "0.617687074829932",
+   "hle-diamond": "0.619",
+   "terminalbench-hard": "0.0378787878787879"
+  }
+ },
+ "Gemini 4 Carbon (Low)": {
+  "slug": "gemini-4-carbon",
+  "open": "false",
+  "ii": "50.2886005279265",
+  "params": "null",
+  "creator": "Google",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.322222222222222",
+   "aime-2025": "0.00333333333333333",
+   "livecodebench": "0.0613756613756614",
+   "ifbench": "0.313605442176871",
+   "hle-diamond": "0.619",
+   "terminalbench-hard": "0"
+  }
+ },
+ "MiniMax-M4 (High)": {
+  "slug": "minimax-m4",
+  "open": "false",
+  "ii": "null",
+  "params": "2740",
+  "creator": "MiniMax",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.322222222222222",
+   "aime-2025": "0.00333333333333333",
+   "livecodebench": "0.0613756613756614",
+   "ifbench": "0.313605442176871",
+   "hle-diamond": "0.294",
+   "terminalbench-hard": "0",
+   "scicode": "0.40625"
+  }
+ },
+ "Jamba 1.7 Mini": {
+  "slug": "jamba-1-7-mini",
+  "open": "true",
+  "ii": "null",
+  "params": "52",
+  "creator": "AI21 Labs",
+  "ctx": "258000",
+  "scores": {
+   "gpqa-diamond": "0.322222222222222",
+   "aime-2025": "0.00333333333333333",
+   "livecodebench": "0.0613756613756614",
+   "ifbench": "0.313605442176871",
+   "hle-diamond": "0.06",
+   "terminalbench-hard": "0",
+   "scicode": "0.40625"
+  }
+ },
+ "Trinity Large Thinking": {
+  "slug": "trinity-large-thinking",
+  "open": "true",
+  "ii": "null",
+  "params": "399",
+  "creator": "Arcee AI",
+  "ctx": "512000",
+  "scores": {
+   "gpqa-diamond": "0.751515151515151",
+   "aime-2025": "0.74",
+   "livecodebench": "0.0846560846560847",
+   "ifbench": "0.562585034013605",
+   "hle-diamond": "0.06",
+   "terminalbench-hard": "0.227272727272727",
+   "scicode": "0.40625"
+  }
+ },
+ "DeepHermes 3 - Llama-3.1 8B Preview (Non-reasoning)": {
+  "slug": "deephermes-3-llama-3-1-8b-preview",
+  "open": "true",
+  "ii": "null",
+  "params": "8",
+  "creator": "Nous Research",
+  "ctx": "128000",
+  "scores": {
+   "gpqa-diamond": "0.26969696969697",
+   "aime-2025": "0.74",
+   "livecodebench": "0.0846560846560847",
+   "ifbench": "0.434013605442177",
+   "hle-diamond": "0.538",
+   "terminalbench-hard": "0.0378787878787879"
+  }
+ },
+ "Qwen3 Omni 30B A3B (Reasoning)": {
+  "slug": "qwen3-omni-30b-a3b",
+  "open": "true",
+  "ii": "null",
+  "params": "35.3",
+  "creator": "Alibaba",
+  "ctx": "65536",
+  "scores": {
+   "gpqa-diamond": "0.726262626262626",
+   "aime-2025": "0.74",
+   "livecodebench": "0.679365079365079",
+   "ifbench": "0.434013605442177",
+   "hle-diamond": "0.538",
+   "terminalbench-hard": "0.0378787878787879"
+  }
+ },
+ "Claude Sonnet 5.6 (Medium, Default Fallback)": {
+  "slug": "claude-sonnet-5-6",
+  "open": "false",
+  "ii": "49.0657375386896",
+  "params": "null",
+  "creator": "Anthropic",
+  "ctx": "1000000",
+  "scores": {
+   "hle-diamond": "0.538"
+  }
+ },
+ "Inkling (High)": {
+  "slug": "inkling",
+  "open": "true",
+  "ii": "null",
+  "params": "975",
+  "creator": "Thinking Machines",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.872727272727273",
+   "hle-diamond": "0.098",
+   "scicode": "0.429398148148148"
+  }
+ },
+ "K2 Horizon 375B A23B": {
+  "slug": "k2-horizon-375b-a23b",
+  "open": "true",
+  "ii": "null",
+  "params": "375",
+  "creator": "Institute of Foundation Models",
+  "ctx": "524288",
+  "scores": {
+   "gpqa-diamond": "0.872727272727273",
+   "ifbench": "0.771428571428571",
+   "hle-diamond": "0.102",
+   "terminalbench-hard": "0.537878787878788",
+   "scicode": "0.429398148148148"
+  }
+ },
+ "Gemini 3.1 Pro Preview": {
+  "slug": "gemini-3-1-pro-preview",
+  "open": "false",
+  "ii": "null",
+  "params": "null",
+  "creator": "Google",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.941414141414141",
+   "ifbench": "0.771428571428571",
+   "hle-diamond": "0.314",
+   "terminalbench-hard": "0.537878787878788",
+   "scicode": "0.586805555555556"
+  }
+ },
+ "GPT-6 Luna (Low)": {
+  "slug": "gpt-6-luna",
+  "open": "false",
+  "ii": "8.92492523894711",
+  "params": "null",
+  "creator": "OpenAI",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.805050505050505",
+   "ifbench": "0.594557823129252",
+   "hle-diamond": "0.102",
+   "scicode": "0.46875"
+  }
+ },
+ "G9v3-39A5B": {
+  "slug": "g9v3-39a5b",
+  "open": "true",
+  "ii": "null",
+  "params": "39",
+  "creator": "AI9Stars",
+  "ctx": "131072",
+  "scores": {
+   "gpqa-diamond": "0.805050505050505",
+   "ifbench": "0.594557823129252",
+   "hle-diamond": "0.146",
+   "scicode": "0.368055555555556"
+  }
+ },
+ "DiffusionGemma 26B A4B": {
+  "slug": "diffusiongemma-26b-a4b",
+  "open": "true",
+  "ii": "null",
+  "params": "25.2",
+  "creator": "Google",
+  "ctx": "256000",
+  "scores": {
+   "gpqa-diamond": "0.668686868686869",
+   "ifbench": "0.594557823129252",
+   "hle-diamond": "0.146",
+   "scicode": "0.525462962962963"
+  }
+ },
+ "GPT-5.5 Instant (June 2026)": {
+  "slug": "gpt-5-5-instant-06-26",
+  "open": "false",
+  "ii": "null",
+  "params": "null",
+  "creator": "OpenAI",
+  "ctx": "400000",
+  "scores": {
+   "gpqa-diamond": "0.823232323232323",
+   "hle-diamond": "0.146",
+   "scicode": "0.525462962962963"
+  }
+ },
+ "GPT-6.1 Terra (Medium)": {
+  "slug": "gpt-6-1-terra",
+  "open": "false",
+  "ii": "33.6983098706993",
+  "params": "null",
+  "creator": "OpenAI",
+  "ctx": "1000000",
+  "scores": {
+   "hle-diamond": "0.313",
+   "scicode": "0.516203703703704"
+  }
+ },
+ "Solar Mini 4.5": {
+  "slug": "solar-mini-4-5",
+  "open": "false",
+  "ii": "22.7560738813961",
+  "params": "34",
+  "creator": "Upstage",
+  "ctx": "524288",
+  "scores": {
+   "gpqa-diamond": "0.660606060606061",
+   "aime-2025": "0.8",
+   "livecodebench": "0.723809523809524",
+   "ifbench": "0.54421768707483",
+   "hle-diamond": "0.164",
+   "terminalbench-hard": "0.0227272727272727"
+  }
+ },
+ "Falcon-H1R-7B": {
+  "slug": "falcon-h1r-7b",
+  "open": "true",
+  "ii": "null",
+  "params": "7",
+  "creator": "TII UAE",
+  "ctx": "256000",
+  "scores": {
+   "gpqa-diamond": "0.660606060606061",
+   "aime-2025": "0.8",
+   "livecodebench": "0.723809523809524",
+   "ifbench": "0.54421768707483",
+   "hle-diamond": "0.038",
+   "terminalbench-hard": "0.0227272727272727"
+  }
+ },
+ "LFM3-1.7B": {
+  "slug": "lfm3-1-7b",
+  "open": "true",
+  "ii": "null",
+  "params": "1.73",
+  "creator": "Liquid AI",
+  "ctx": "262144",
+  "scores": {
+   "gpqa-diamond": "0.758585858585858",
+   "aime-2025": "0.843333333333333",
+   "livecodebench": "0.784126984126984",
+   "ifbench": "0.606802721088435",
+   "hle-diamond": "0.038",
+   "terminalbench-hard": "0.0984848484848485"
+  }
+ },
+ "Qwen3 Next 80B A3B (Reasoning)": {
+  "slug": "qwen3-next-80b-a3b",
+  "open": "true",
+  "ii": "null",
+  "params": "80",
+  "creator": "Alibaba",
+  "ctx": "262144",
+  "scores": {
+   "gpqa-diamond": "0.758585858585858",
+   "aime-2025": "0.843333333333333",
+   "livecodebench": "0.784126984126984",
+   "ifbench": "0.606802721088435",
+   "hle-diamond": "0.249",
+   "terminalbench-hard": "0.0984848484848485",
+   "scicode": "0.524305555555556"
+  }
+ },
+ "GPT-6.1 Terra (Low)": {
+  "slug": "gpt-6-1-terra",
+  "open": "false",
+  "ii": "25.0242179884643",
+  "params": "null",
+  "creator": "OpenAI",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.671717171717172",
+   "aime-2025": "0.666666666666667",
+   "livecodebench": "0.706878306878307",
+   "ifbench": "0.582993197278912",
+   "hle-diamond": "0.249",
+   "terminalbench-hard": "0.053030303030303",
+   "scicode": "0.524305555555556"
+  }
+ },
+ "gpt-oss-120b (Low)": {
+  "slug": "gpt-oss-120b",
+  "open": "true",
+  "ii": "null",
+  "params": "117",
+  "creator": "OpenAI",
+  "ctx": "131072",
+  "scores": {
+   "gpqa-diamond": "0.671717171717172",
+   "aime-2025": "0.666666666666667",
+   "livecodebench": "0.706878306878307",
+   "ifbench": "0.582993197278912",
+   "hle-diamond": "0.072",
+   "terminalbench-hard": "0.053030303030303",
+   "scicode": "0.454861111111111"
+  }
+ },
+ "Gemma 4 31B (Reasoning)": {
+  "slug": "gemma-4-31b",
+  "open": "true",
+  "ii": "null",
+  "params": "30.7",
+  "creator": "Google",
+  "ctx": "256000",
+  "scores": {
+   "gpqa-diamond": "0.856565656565657",
+   "ifbench": "0.75578231292517",
+   "hle-diamond": "0.072",
+   "terminalbench-hard": "0.363636363636364",
+   "scicode": "0.454861111111111"
+  }
+ },
+ "GPT-6.2 Sol (High)": {
+  "slug": "gpt-6-2-sol",
+  "open": "false",
+  "ii": "51.0594778465979",
+  "params": "null",
+  "creator": "OpenAI",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.728282828282828",
+   "aime-2025": "0.636666666666667",
+   "livecodebench": "0.641269841269841",
+   "ifbench": "0.381632653061225",
+   "hle-diamond": "0.583",
+   "terminalbench-hard": "0.0227272727272727"
+  }
+ },
+ "Llama 3.1 Nemotron Ultra 253B v1 (Reasoning)": {
+  "slug": "llama-3-1-nemotron-ultra-253b-v1",
+  "open": "true",
+  "ii": "null",
+  "params": "253",
+  "creator": "NVIDIA",
+  "ctx": "128000",
+  "scores": {
+   "gpqa-diamond": "0.728282828282828",
+   "aime-2025": "0.636666666666667",
+   "livecodebench": "0.641269841269841",
+   "ifbench": "0.381632653061225",
+   "hle-diamond": "0.608",
+   "terminalbench-hard": "0.0227272727272727",
+   "scicode": "0.577546296296296"
+  }
+ },
+ "Claude Fable 5.2 (Low, Default Fallback)": {
+  "slug": "claude-fable-5-2",
+  "open": "false",
+  "ii": "50.6421645700685",
+  "params": "null",
+  "creator": "Anthropic",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.762626262626263",
+   "ifbench": "0.53469387755102",
+   "hle-diamond": "0.608",
+   "terminalbench-hard": "0.303030303030303",
+   "scicode": "0.577546296296296"
+  }
+ },
+ "Gemma 4 31B (Non-reasoning)": {
+  "slug": "gemma-4-31b",
+  "open": "true",
+  "ii": "null",
+  "params": "30.7",
+  "creator": "Google",
+  "ctx": "256000",
+  "scores": {
+   "gpqa-diamond": "0.762626262626263",
+   "ifbench": "0.53469387755102",
+   "hle-diamond": "0.205",
+   "terminalbench-hard": "0.303030303030303"
+  }
+ },
+ "Amazon Ergo": {
+  "slug": "amazon-ergo",
+  "open": "true",
+  "ii": "35.0742516666963",
+  "params": "1100",
+  "creator": "Amazon",
+  "ctx": "1000000",
+  "scores": {
+   "hle-diamond": "0.205"
+  }
+ },
+ "Tencent Hy4": {
+  "slug": "tencent-hy4",
+  "open": "true",
+  "ii": "32.2165328078716",
+  "params": "774",
+  "creator": "Tencent",
+  "ctx": "1048576",
+  "scores": {
+   "gpqa-diamond": "0.268686868686869",
+   "ifbench": "0.351700680272109",
+   "hle-diamond": "0.327",
+   "terminalbench-hard": "0"
+  }
+ },
+ "MiniCPM5-1B (Non-reasoning)": {
+  "slug": "minicpm5-1b",
+  "open": "true",
+  "ii": "null",
+  "params": "1",
+  "creator": "OpenBMB",
+  "ctx": "128000",
+  "scores": {
+   "gpqa-diamond": "0.268686868686869",
+   "ifbench": "0.351700680272109",
+   "hle-diamond": "0.059",
+   "terminalbench-hard": "0"
+  }
+ },
+ "Qwen4 35B A3B (Non-reasoning)": {
+  "slug": "qwen4-35b-a3b",
+  "open": "true",
+  "ii": "14.0167244654815",
+  "params": "35",
+  "creator": "Alibaba",
+  "ctx": "983616",
+  "scores": {
+   "hle-diamond": "0.059",
+   "scicode": "0.618055555555556"
+  }
+ },
+ "Gemini 4 Argon (High)": {
+  "slug": "gemini-4-argon",
+  "open": "false",
+  "ii": "null",
+  "params": "null",
+  "creator": "Google",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.536363636363636",
+   "aime-2025": "0.153333333333333",
+   "livecodebench": "0.546031746031746",
+   "ifbench": "0.347619047619048",
+   "hle-diamond": "0.567",
+   "terminalbench-hard": "0.0984848484848485",
+   "scicode": "0.618055555555556"
+  }
+ },
+ "Hermes 4 - Llama-3.1 405B (Non-reasoning)": {
+  "slug": "hermes-4-llama-3-1-405b",
+  "open": "true",
+  "ii": "null",
+  "params": "406",
+  "creator": "Nous Research",
+  "ctx": "128000",
+  "scores": {
+   "gpqa-diamond": "0.536363636363636",
+   "aime-2025": "0.153333333333333",
+   "livecodebench": "0.546031746031746",
+   "ifbench": "0.347619047619048",
+   "hle-diamond": "0.281",
+   "terminalbench-hard": "0.0984848484848485",
+   "scicode": "0.533564814814815"
+  }
+ },
+ "MiniMax-M3.1-Flash": {
+  "slug": "minimax-m3-1-flash",
+  "open": "true",
+  "ii": "null",
+  "params": "428",
+  "creator": "MiniMax",
+  "ctx": "1000000",
+  "scores": {
+   "hle-diamond": "0.281",
+   "scicode": "0.533564814814815"
+  }
+ },
+ "Agnes 2.5 Pro Theta": {
+  "slug": "agnes-2-5-pro-theta",
+  "open": "false",
+  "ii": "null",
+  "params": "null",
+  "creator": "Sapiens AI",
+  "ctx": "1000000",
+  "scores": {
+   "hle-diamond": "0.168",
+   "scicode": "0.560185185185185"
+  }
+ },
+ "DeepSeek V4 Pro 0813 (Non-reasoning)": {
+  "slug": "deepseek-v4-pro",
+  "open": "true",
+  "ii": "null",
+  "params": "1600",
+  "creator": "DeepSeek",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.515151515151515",
+   "aime-2025": "0.503333333333333",
+   "livecodebench": "0.516402116402116",
+   "ifbench": "0.229931972789116",
+   "hle-diamond": "0.072",
+   "terminalbench-hard": "0",
+   "scicode": "0.399305555555556"
+  }
+ },
+ "Exaone 4.0 1.2B (Reasoning)": {
+  "slug": "exaone-4-0-1-2b",
+  "open": "true",
+  "ii": "null",
+  "params": "1.28",
+  "creator": "LG AI Research",
+  "ctx": "64000",
+  "scores": {
+   "gpqa-diamond": "0.515151515151515",
+   "aime-2025": "0.503333333333333",
+   "livecodebench": "0.516402116402116",
+   "ifbench": "0.229931972789116",
+   "hle-diamond": "0.037",
+   "terminalbench-hard": "0",
+   "scicode": "0.244212962962963"
+  }
+ },
+ "Gemma 4 E4B (Reasoning)": {
+  "slug": "gemma-4-e4b",
+  "open": "true",
+  "ii": "null",
+  "params": "8",
+  "creator": "Google",
+  "ctx": "128000",
+  "scores": {
+   "gpqa-diamond": "0.575757575757576",
+   "ifbench": "0.442176870748299",
+   "hle-diamond": "0.037",
+   "terminalbench-hard": "0.0833333333333333",
+   "scicode": "0.244212962962963"
+  }
+ },
+ "Inkling 2 Mini": {
+  "slug": "inkling-2-mini",
+  "open": "true",
+  "ii": "19.0080106895478",
+  "params": "26",
+  "creator": "Thinking Machines",
+  "ctx": "1024000",
+  "scores": {
+   "hle-diamond": "0.152"
+  }
+ },
+ "Gemini 4 Hydrogen (Xhigh)": {
+  "slug": "gemini-4-hydrogen",
+  "open": "false",
+  "ii": "50.8867628376171",
+  "params": "null",
+  "creator": "Google",
+  "ctx": "1000000",
+  "scores": {
+   "hle-diamond": "0.588"
+  }
+ },
+ "Gemini 4 Hydrogen (High)": {
+  "slug": "gemini-4-hydrogen",
+  "open": "false",
+  "ii": "47.2728301231341",
+  "params": "null",
+  "creator": "Google",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.262626262626263",
+   "aime-2025": "0.0633333333333333",
+   "livecodebench": "0.115343915343915",
+   "ifbench": "0.261904761904762",
+   "hle-diamond": "0.549",
+   "terminalbench-hard": "0"
+  }
+ },
+ "Granite 4.0 H 1B": {
+  "slug": "granite-4-0-h-nano-1b",
+  "open": "true",
+  "ii": "null",
+  "params": "1.5",
+  "creator": "IBM",
+  "ctx": "128000",
+  "scores": {
+   "gpqa-diamond": "0.262626262626263",
+   "aime-2025": "0.0633333333333333",
+   "livecodebench": "0.115343915343915",
+   "ifbench": "0.261904761904762",
+   "hle-diamond": "0.047",
+   "terminalbench-hard": "0",
+   "scicode": "0.40162037037037"
+  }
+ },
+ "Reka Flash 3": {
+  "slug": "reka-flash-3",
+  "open": "true",
+  "ii": "null",
+  "params": "21",
+  "creator": "Reka AI",
+  "ctx": "128000",
+  "scores": {
+   "gpqa-diamond": "0.529292929292929",
+   "aime-2025": "0.336666666666667",
+   "livecodebench": "0.434920634920635",
+   "ifbench": "0.304081632653061",
+   "hle-diamond": "0.047",
+   "terminalbench-hard": "0",
+   "scicode": "0.40162037037037"
+  }
+ },
+ "Mistral Medium 3.5": {
+  "slug": "mistral-medium-3-5",
+  "open": "true",
+  "ii": "null",
+  "params": "128",
+  "creator": "Mistral",
+  "ctx": "256000",
+  "scores": {
+   "gpqa-diamond": "0.748484848484849",
+   "ifbench": "0.687755102040816",
+   "hle-diamond": "0.047",
+   "terminalbench-hard": "0.333333333333333",
+   "scicode": "0.40162037037037"
+  }
+ },
+ "Qwen4 35B A3B (Xhigh)": {
+  "slug": "qwen4-35b-a3b",
+  "open": "true",
+  "ii": "23.9683373004586",
+  "params": "35",
+  "creator": "Alibaba",
+  "ctx": "983616",
+  "scores": {
+   "gpqa-diamond": "0.557575757575758",
+   "ifbench": "0.556462585034014",
+   "hle-diamond": "0.111",
+   "terminalbench-hard": "0.0454545454545455",
+   "scicode": "0.143518518518519"
+  }
+ },
+ "LFM2.5-2.6B": {
+  "slug": "lfm2-5-2-6b",
+  "open": "true",
+  "ii": "null",
+  "params": "2.7",
+  "creator": "Liquid AI",
+  "ctx": "128000",
+  "scores": {
+   "gpqa-diamond": "0.557575757575758",
+   "ifbench": "0.556462585034014",
+   "hle-diamond": "0.088",
+   "terminalbench-hard": "0.0454545454545455",
+   "scicode": "0.143518518518519"
+  }
+ },
+ "LFM2.5-8B-A1B": {
+  "slug": "lfm2-5-8b-a1b",
+  "open": "true",
+  "ii": "null",
+  "params": "8.3",
+  "creator": "Liquid AI",
+  "ctx": "32768",
+  "scores": {
+   "gpqa-diamond": "0.513131313131313",
+   "ifbench": "0.556462585034014",
+   "hle-diamond": "0.088",
+   "terminalbench-hard": "0.0454545454545455",
+   "scicode": "0.478009259259259"
+  }
+ },
+ "Nemotron 3.5 Super VL": {
+  "slug": "nemotron-3-5-super-vl",
+  "open": "true",
+  "ii": "12.5096467208245",
+  "params": "120",
+  "creator": "NVIDIA",
+  "ctx": "1000000",
+  "scores": {
+   "hle-diamond": "0.088",
+   "scicode": "0.478009259259259"
+  }
+ },
+ "Inkling 2 Small": {
+  "slug": "inkling-2-small",
+  "open": "true",
+  "ii": "27.8827352044188",
+  "params": "594",
+  "creator": "Thinking Machines",
+  "ctx": "1024000",
+  "scores": {
+   "gpqa-diamond": "0.568686868686869",
+   "ifbench": "0.361904761904762",
+   "hle-diamond": "0.287",
+   "terminalbench-hard": "0.0681818181818182",
+   "scicode": "0.523148148148148"
+  }
+ },
+ "GPT-5.5 Pro (Xhigh)": {
+  "slug": "gpt-5-5-pro",
+  "open": "false",
+  "ii": "null",
+  "params": "null",
+  "creator": "OpenAI",
+  "ctx": "922000",
+  "scores": {
+   "gpqa-diamond": "0.568686868686869",
+   "aime-2025": "0.173333333333333",
+   "livecodebench": "0.317460317460317",
+   "ifbench": "0.361904761904762",
+   "hle-diamond": "0.286",
+   "terminalbench-hard": "0.0681818181818182"
+  }
+ },
+ "Nova Premier": {
+  "slug": "nova-premier",
+  "open": "false",
+  "ii": "null",
+  "params": "null",
+  "creator": "Amazon",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.568686868686869",
+   "aime-2025": "0.173333333333333",
+   "livecodebench": "0.317460317460317",
+   "ifbench": "0.361904761904762",
+   "hle-diamond": "0.286",
+   "terminalbench-hard": "0.0681818181818182"
+  }
+ },
+ "DeepSeek V4.1 Flash 1214 (High)": {
+  "slug": "deepseek-v4-1-flash",
+  "open": "true",
+  "ii": "37.4344274081691",
+  "params": "552",
+  "creator": "DeepSeek",
+  "ctx": "1000000",
+  "scores": {
+   "hle-diamond": "0.286",
+   "scicode": "0.533564814814815"
+  }
+ },
+ "GPT-6.1 Terra (Xhigh)": {
+  "slug": "gpt-6-1-terra",
+  "open": "false",
+  "ii": "41.0686596540158",
+  "params": "null",
+  "creator": "OpenAI",
+  "ctx": "1000000",
+  "scores": {
+   "hle-diamond": "0.423",
+   "scicode": "0.533564814814815"
+  }
+ },
+ "DeepSeek V4 Pro 0813 (High)": {
+  "slug": "deepseek-v4-pro",
+  "open": "true",
+  "ii": "null",
+  "params": "1600",
+  "creator": "DeepSeek",
+  "ctx": "1000000",
+  "scores": {
+   "hle-diamond": "0.205",
+   "scicode": "0.517361111111111"
+  }
+ },
+ "Muse Wonder Full (Max)": {
+  "slug": "muse-wonder-full",
+  "open": "false",
+  "ii": "46.4893123212574",
+  "params": "null",
+  "creator": "Meta",
+  "ctx": "1000000",
+  "scores": {
+   "hle-diamond": "0.485",
+   "scicode": "0.626157407407407"
+  }
+ },
+ "Gemini Helium (Xhigh)": {
+  "slug": "gemini-helium",
+  "open": "false",
+  "ii": "55.3116012239496",
+  "params": "null",
+  "creator": "Google",
+  "ctx": "1000000",
+  "scores": {
+   "hle-diamond": "0.647",
+   "scicode": "0.516203703703704"
+  }
+ },
+ "GPT-6.1 Terra (High)": {
+  "slug": "gpt-6-1-terra",
+  "open": "false",
+  "ii": "37.9312786790921",
+  "params": "null",
+  "creator": "OpenAI",
+  "ctx": "1000000",
+  "scores": {
+   "hle-diamond": "0.354",
+   "scicode": "0.516203703703704"
+  }
+ },
+ "Mistral Large 4 (High)": {
+  "slug": "mistral-large-4",
+  "open": "true",
+  "ii": "24.4039183130241",
+  "params": "1050",
+  "creator": "Mistral",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.767676767676768",
+   "aime-2025": "0.726666666666667",
+   "livecodebench": "0.687830687830688",
+   "ifbench": "0.462585034013605",
+   "hle-diamond": "0.173",
+   "terminalbench-hard": "0.166666666666667",
+   "scicode": "0.450231481481481"
+  }
+ },
+ "Cogito v2.1 (Reasoning)": {
+  "slug": "cogito-v2-1",
+  "open": "true",
+  "ii": "null",
+  "params": "671",
+  "creator": "Deep Cogito",
+  "ctx": "128000",
+  "scores": {
+   "gpqa-diamond": "0.767676767676768",
+   "aime-2025": "0.726666666666667",
+   "livecodebench": "0.687830687830688",
+   "ifbench": "0.462585034013605",
+   "hle-diamond": "0.156",
+   "terminalbench-hard": "0.166666666666667",
+   "scicode": "0.450231481481481"
+  }
+ },
+ "Ring-2.6-1T": {
+  "slug": "ring-2-6-1t",
+  "open": "true",
+  "ii": "null",
+  "params": "1000",
+  "creator": "InclusionAI",
+  "ctx": "262144",
+  "scores": {
+   "gpqa-diamond": "0.856565656565657",
+   "aime-2025": "0.18",
+   "livecodebench": "0.230687830687831",
+   "ifbench": "0.445578231292517",
+   "hle-diamond": "0.156",
+   "terminalbench-hard": "0.287878787878788",
+   "scicode": "0.450231481481481"
+  }
+ },
+ "Beam 2.0 (Pre-RL Checkpoint)": {
+  "slug": "reflection-beam-2-0-pre-rl-checkpoint",
+  "open": "false",
+  "ii": "null",
+  "params": "null",
+  "creator": "Reflection",
+  "ctx": "1048576",
+  "scores": {
+   "gpqa-diamond": "0.574747474747475",
+   "aime-2025": "0.18",
+   "livecodebench": "0.230687830687831",
+   "ifbench": "0.235374149659864",
+   "hle-diamond": "0.156",
+   "terminalbench-hard": "0.0378787878787879"
+  }
+ },
+ "Phi-4": {
+  "slug": "phi-4",
+  "open": "true",
+  "ii": "null",
+  "params": "14",
+  "creator": "Microsoft",
+  "ctx": "16000",
+  "scores": {
+   "gpqa-diamond": "0.574747474747475",
+   "aime-2025": "0.18",
+   "livecodebench": "0.230687830687831",
+   "ifbench": "0.235374149659864",
+   "hle-diamond": "0.3",
+   "terminalbench-hard": "0.0378787878787879"
+  }
+ },
+ "Muse Ember 1.1 (Xhigh)": {
+  "slug": "muse-ember-1-1",
+  "open": "false",
+  "ii": "35.7025840551655",
+  "params": "null",
+  "creator": "Meta",
+  "ctx": "1048576",
+  "scores": {
+   "gpqa-diamond": "0.781818181818182",
+   "aime-2025": "0.934416666666667",
+   "livecodebench": "0.878306878306878",
+   "ifbench": "0.689795918367347",
+   "hle-diamond": "0.3",
+   "terminalbench-hard": "0.234848484848485",
+   "scicode": "0.340277777777778"
+  }
+ },
+ "gpt-oss-120b (High)": {
+  "slug": "gpt-oss-120b",
+  "open": "true",
+  "ii": "null",
+  "params": "117",
+  "creator": "OpenAI",
+  "ctx": "131072",
+  "scores": {
+   "gpqa-diamond": "0.781818181818182",
+   "aime-2025": "0.934416666666667",
+   "livecodebench": "0.878306878306878",
+   "ifbench": "0.689795918367347",
+   "hle-diamond": "0.038",
+   "terminalbench-hard": "0.234848484848485",
+   "scicode": "0.340277777777778"
+  }
+ },
+ "Gemini 4 Hydrogen (Medium)": {
+  "slug": "gemini-4-hydrogen",
+  "open": "false",
+  "ii": "36.3880762802963",
+  "params": "null",
+  "creator": "Google",
+  "ctx": "1000000",
+  "scores": {
+   "hle-diamond": "0.477"
+  }
+ },
+ "MiniMax-M4 (Low)": {
+  "slug": "minimax-m4",
+  "open": "false",
+  "ii": "37.8277340231236",
+  "params": "2740",
+  "creator": "MiniMax",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.56969696969697",
+   "aime-2025": "0.696666666666667",
+   "livecodebench": "0.723809523809524",
+   "ifbench": "0.276190476190476",
+   "hle-diamond": "0.292",
+   "terminalbench-hard": "0.0151515151515152"
+  }
+ },
+ "NVIDIA Nemotron Nano 9B V2 (Reasoning)": {
+  "slug": "nvidia-nemotron-nano-9b-v2",
+  "open": "true",
+  "ii": "null",
+  "params": "9",
+  "creator": "NVIDIA",
+  "ctx": "131072",
+  "scores": {
+   "gpqa-diamond": "0.56969696969697",
+   "aime-2025": "0.696666666666667",
+   "livecodebench": "0.723809523809524",
+   "ifbench": "0.276190476190476",
+   "hle-diamond": "0.106",
+   "terminalbench-hard": "0.0151515151515152"
+  }
+ },
+ "Ling-3.2-air": {
+  "slug": "ling-3-2-air",
+  "open": "true",
+  "ii": "null",
+  "params": "124",
+  "creator": "InclusionAI",
+  "ctx": "1048576",
+  "scores": {
+   "gpqa-diamond": "0.750505050505051",
+   "aime-2025": "0.633333333333333",
+   "livecodebench": "0.638095238095238",
+   "ifbench": "0.795918367346939",
+   "hle-diamond": "0.106",
+   "terminalbench-hard": "0.174242424242424"
+  }
+ },
+ "GLM-5.4 (High)": {
+  "slug": "glm-5-4",
+  "open": "true",
+  "ii": "null",
+  "params": "754",
+  "creator": "Z.ai",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.750505050505051",
+   "aime-2025": "0.633333333333333",
+   "livecodebench": "0.638095238095238",
+   "ifbench": "0.795918367346939",
+   "hle-diamond": "0.25",
+   "terminalbench-hard": "0.174242424242424"
+  }
+ },
+ "Nova 2.0 Pro Preview (Low)": {
+  "slug": "nova-2-0-pro-preview",
+  "open": "false",
+  "ii": "null",
+  "params": "null",
+  "creator": "Amazon",
+  "ctx": "256000",
+  "scores": {
+   "gpqa-diamond": "0.750505050505051",
+   "aime-2025": "0.633333333333333",
+   "livecodebench": "0.638095238095238",
+   "ifbench": "0.795918367346939",
+   "hle-diamond": "0.131",
+   "terminalbench-hard": "0.174242424242424",
+   "scicode": "0.481481481481481"
+  }
+ },
+ "Jamba Reasoning 3B": {
+  "slug": "jamba-reasoning-3b",
+  "open": "true",
+  "ii": "null",
+  "params": "3",
+  "creator": "AI21 Labs",
+  "ctx": "262000",
+  "scores": {
+   "gpqa-diamond": "0.333333333333333",
+   "aime-2025": "0.106666666666667",
+   "livecodebench": "0.20952380952381",
+   "ifbench": "0.524489795918367",
+   "hle-diamond": "0.131",
+   "terminalbench-hard": "0.00757575757575758",
+   "scicode": "0.481481481481481"
+  }
+ },
+ "Quasar 438B (Max, Based on GLM-5.2)": {
+  "slug": "quasar-438b",
+  "open": "false",
+  "ii": "null",
+  "params": "438",
+  "creator": "Multiverse Computing",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.732323232323232",
+   "hle-diamond": "0.131",
+   "terminalbench-hard": "0",
+   "scicode": "0.481481481481481"
+  }
+ },
+ "GLM-5.4 (Max)": {
+  "slug": "glm-5-4",
+  "open": "true",
+  "ii": "37.1729820912623",
+  "params": "754",
+  "creator": "Z.ai",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.473737373737374",
+   "aime-2025": "0.886666666666667",
+   "livecodebench": "0.663492063492063",
+   "ifbench": "0.458503401360544",
+   "hle-diamond": "0.369",
+   "terminalbench-hard": "0"
+  }
+ },
+ "LFM2 24B A2B": {
+  "slug": "lfm2-24b-a2b",
+  "open": "true",
+  "ii": "null",
+  "params": "23.8",
+  "creator": "Liquid AI",
+  "ctx": "32768",
+  "scores": {
+   "gpqa-diamond": "0.473737373737374",
+   "aime-2025": "0.886666666666667",
+   "livecodebench": "0.663492063492063",
+   "ifbench": "0.458503401360544",
+   "terminalbench-hard": "0"
+  }
+ },
+ "Nova 2.0 Lite (Medium)": {
+  "slug": "nova-2-0-lite",
+  "open": "false",
+  "ii": "null",
+  "params": "null",
+  "creator": "Amazon",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.767676767676768",
+   "aime-2025": "0.886666666666667",
+   "livecodebench": "0.663492063492063",
+   "ifbench": "0.685034013605442",
+   "hle-diamond": "0.043",
+   "terminalbench-hard": "0.174242424242424",
+   "scicode": "0.362268518518519"
+  }
+ },
+ "KAT Coder Pro V2": {
+  "slug": "kat-coder-pro-v2",
+  "open": "false",
+  "ii": "null",
+  "params": "null",
+  "creator": "KwaiKAT",
+  "ctx": "256000",
+  "scores": {
+   "gpqa-diamond": "0.854545454545454",
+   "ifbench": "0.666666666666667",
+   "hle-diamond": "0.043",
+   "terminalbench-hard": "0.492424242424242",
+   "scicode": "0.362268518518519"
+  }
+ },
+ "Qwen3 Coder Next": {
+  "slug": "qwen3-coder-next",
+  "open": "true",
+  "ii": "null",
+  "params": "79.7",
+  "creator": "Alibaba",
+  "ctx": "256000",
+  "scores": {
+   "gpqa-diamond": "0.737373737373737",
+   "ifbench": "0.352380952380952",
+   "hle-diamond": "0.043",
+   "terminalbench-hard": "0.181818181818182",
+   "scicode": "0.362268518518519"
+  }
+ },
+ "Claude Fable 5.2 (High, Default Fallback)": {
+  "slug": "claude-fable-5-2",
+  "open": "false",
+  "ii": "58.0533971742478",
+  "params": "null",
+  "creator": "Anthropic",
+  "ctx": "1000000",
+  "scores": {
+   "gpqa-diamond": "0.752525252525252",
+   "ifbench": "0.735374149659864",
+   "hle-diamond": "0.738",
+   "terminalbench-hard": "0.181818181818182",
+   "scicode": "0.594907407407407"
+  }
+ },
+ "Gemma 4 12B (Reasoning)": {
+  "slug": "gemma-4-12b",
+  "open": "true",
+  "ii": "null",
+  "params": "12",
+  "creator": "Google",
+  "ctx": "262144",
+  "scores": {
+   "gpqa-diamond": "0.752525252525252",
+   "ifbench": "0.735374149659864",
+   "hle-diamond": "0.052",
+   "terminalbench-hard": "0.181818181818182"
+  }
+ },
+ "Qwen4 Max": {
+  "slug": "qwen4-max",
+  "open": "false",
+  "ii": "39.4395314368925",
+  "params": "null",
+  "creator": "Alibaba",
+  "ctx": "983616",
+  "scores": {
+   "hle-diamond": "0.449",
+   "scicode": "0.603009259259259"
+  }
+ },
+ "Muse Wonder (Max)": {
+  "slug": "muse-wonder",
+  "open": "false",
+  "ii": "40.3102676643246",
+  "params": "null",
+  "creator": "Meta",
+  "ctx": "1048576",
+  "scores": {
+   "hle-diamond": "0.39",
+   "scicode": "0.603009259259259"
+  }
+ }
+}

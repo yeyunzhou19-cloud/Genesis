@@ -1,0 +1,49 @@
+{
+ "label": "s1-teacher-s43",
+ "model": "runs/s1-teacher-s43/final",
+ "inputs": "test.inputs.jsonl",
+ "inputs_sha256": "22b7a2685102492f69d6fcc4cc84acdd18c261a17befce2074bc75fa1dd779ed",
+ "n": 195,
+ "correct": 93,
+ "accuracy": 0.4769,
+ "answer_line_rate": 1.0,
+ "by_task": {
+  "math_word_add": {
+   "n": 40,
+   "correct": 24,
+   "accuracy": 0.6
+  },
+  "math_word_mul": {
+   "n": 40,
+   "correct": 3,
+   "accuracy": 0.075
+  },
+  "logic_ordering": {
+   "n": 40,
+   "correct": 33,
+   "accuracy": 0.825
+  },
+  "code_output": {
+   "n": 35,
+   "correct": 3,
+   "accuracy": 0.0857
+  },
+  "instruction_format": {
+   "n": 40,
+   "correct": 30,
+   "accuracy": 0.75
+  }
+ },
+ "generated_tokens": 1868,
+ "seconds": 13.8,
+ "decoding": {
+  "do_sample": false,
+  "max_new_tokens": 200,
+  "chat_template": "model default",
+  "enable_thinking": "template default"
+ },
+ "env": {
+  "python": "3.13.5",
+  "torch": "2.7.1+cpu"
+ }
+}

@@ -1,0 +1,44 @@
+# probe time: 2026-12-28 03:26:22 CST
+# box egress: CN
+== GET https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/resolve/main/config.json
+HTTP 403
+This model is not available in your region.
+== GET https://huggingface.co/meta-models/Muse-Glimmer-30B/resolve/main/config.json
+HTTP 403
+This model is not available in your region.
+== GET https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct/resolve/main/config.json
+HTTP 401
+Access to model meta-llama/Llama-3.2-1B-Instruct is restricted. You must have access to it and be authenticated to access it. Please log in.
+== GET https://huggingface.co/google/gemma-3-270m/resolve/main/config.json
+HTTP 401
+Access to model google/gemma-3-270m is restricted. You must have access to it and be authenticated to access it. Please log in.
+== GET https://huggingface.co/HuggingFaceTB/SmolLM2-135M-Instruct/resolve/main/config.json
+HTTP 200
+{
+  "architectures": [
+    "LlamaForCausalLM"
+  ],
+  "attention_bias": false,
+  "attention_dropout": 0.0,
+  "bos_token_id": 1,
+  "eos_token_id": 2,
+  "hidden_act": "silu",
+  "hidden_size": 576,
+  "initializer_range": 0.041666666666666664,
+  "intermediate_size": 1536,
+  "is_llama_config": true,
+  "ma
+== GET https://huggingface.co/google/gemma-4-E2B-it/resolve/main/config.json
+HTTP 200
+{
+  "architectures": [
+    "Gemma4ForConditionalGeneration"
+  ],
+  "audio_config": {
+    "_name_or_path": "",
+    "architectures": null,
+    "attention_chunk_size": 12,
+    "attention_context_left": 13,
+    "attention_context_right": 0,
+    "attention_invalid_logits_value": -1000000000.0,
+    "atten

@@ -1,0 +1,120 @@
+{
+ "experiment_id": "exp0-HuggingFaceTB__SmolLM2-135M-Instruct-full",
+ "model_id": "HuggingFaceTB/SmolLM2-135M-Instruct",
+ "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+ "seed": 42,
+ "steps": {
+  "1_download_and_hash": {
+   "status": "ok",
+   "seconds": 1.97,
+   "result": {
+    "local_dir": "models/SmolLM2-135M-Instruct",
+    "weight_sha256": {
+     "model.safetensors": "5af571cbf074e6d21a03528d2330792e532ca608f24ac70a143f6b369968ab8c"
+    },
+    "n_files": 78
+   }
+  },
+  "2_load": {
+   "status": "ok",
+   "seconds": 0.3,
+   "result": {
+    "parameters": 134515008,
+    "class": "LlamaForCausalLM",
+    "dtype": "torch.float32"
+   }
+  },
+  "3_inference": {
+   "status": "ok",
+   "seconds": 0.05,
+   "result": {
+    "prompt": "Question: What is 17 + 25?\nAnswer:",
+    "greedy_output": ""
+   }
+  },
+  "4_forward": {
+   "status": "ok",
+   "seconds": 0.13,
+   "result": {
+    "loss": 2.4318578243255615,
+    "trainable_parameters": 134515008,
+    "mode": "full"
+   }
+  },
+  "5_backward": {
+   "status": "ok",
+   "seconds": 0.31,
+   "result": {
+    "tensors_with_grad": 272,
+    "grad_norm": 19.851274490356445
+   }
+  },
+  "6_save_checkpoint": {
+   "status": "ok",
+   "seconds": 4.73,
+   "result": {
+    "losses": [
+     2.4318578243255615,
+     1.082293152809143,
+     0.6563268303871155
+    ],
+    "checkpoint": "runs/exp0-smollm2-135m-full/checkpoint-step3",
+    "files": {
+     "trainer_state.pt": "6b90a5dae0e7cb557ca65296d28cfbd17afea3b6bbc5a8b30586dfcb78b86379",
+     "model.safetensors": "c7ca4441f335e3b1d6c7173bb2db01953d7d7145f78b87d6db9b7767ae50ac3f",
+     "config.json": "6762d937823b3115ab398526de4e5afd7403ce1dff874273420f0e7944a0a6df",
+     "generation_config.json": "ba7f9657065da2a8b49f997a5b81dc5e892e699fe82461102fa6a581ee5ea8a6"
+    }
+   }
+  },
+  "7_resume_training": {
+   "status": "ok",
+   "seconds": 3.61,
+   "result": {
+    "resumed_from_step": 3,
+    "losses_after_resume": [
+     0.4636531472206116,
+     0.37481218576431274
+    ],
+    "checkpoint": "runs/exp0-smollm2-135m-full/checkpoint-step5",
+    "files": {
+     "model.safetensors": "dca8709147cf35faff01e65192a4e75013593a5fbf82313e5c540e0793c14f38",
+     "config.json": "6762d937823b3115ab398526de4e5afd7403ce1dff874273420f0e7944a0a6df",
+     "generation_config.json": "ba7f9657065da2a8b49f997a5b81dc5e892e699fe82461102fa6a581ee5ea8a6"
+    }
+   }
+  },
+  "8_load_finetuned": {
+   "status": "ok",
+   "seconds": 0.53,
+   "result": {
+    "loaded_from": "runs/exp0-smollm2-135m-full/checkpoint-step5",
+    "class": "LlamaForCausalLM",
+    "files": {
+     "model.safetensors": "dca8709147cf35faff01e65192a4e75013593a5fbf82313e5c540e0793c14f38",
+     "config.json": "6762d937823b3115ab398526de4e5afd7403ce1dff874273420f0e7944a0a6df",
+     "generation_config.json": "ba7f9657065da2a8b49f997a5b81dc5e892e699fe82461102fa6a581ee5ea8a6"
+    }
+   }
+  },
+  "9_independent_inference": {
+   "status": "ok",
+   "seconds": 0.3,
+   "result": {
+    "prompt": "Question: What is 17 + 25?\nAnswer:",
+    "greedy_output": " 40.\nAnswer: 40.\n"
+   }
+  }
+ },
+ "env": {
+  "python": "3.13.5",
+  "torch": "2.7.1+cpu",
+  "cuda_available": false,
+  "platform": "Linux-6.12.115+-x86_64-with-glibc2.41",
+  "cpu_count": 8,
+  "threads": 8,
+  "transformers": "5.27.1",
+  "peft": "0.22.0"
+ },
+ "peak_rss_mb": 3990.6
+}

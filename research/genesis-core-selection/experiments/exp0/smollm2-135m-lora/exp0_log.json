@@ -1,0 +1,123 @@
+{
+ "experiment_id": "exp0-HuggingFaceTB__SmolLM2-135M-Instruct-lora",
+ "model_id": "HuggingFaceTB/SmolLM2-135M-Instruct",
+ "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+ "seed": 42,
+ "steps": {
+  "1_download_and_hash": {
+   "status": "ok",
+   "seconds": 1.8,
+   "result": {
+    "local_dir": "models/SmolLM2-135M-Instruct",
+    "weight_sha256": {
+     "model.safetensors": "5af571cbf074e6d21a03528d2330792e532ca608f24ac70a143f6b369968ab8c"
+    },
+    "n_files": 78
+   }
+  },
+  "2_load": {
+   "status": "ok",
+   "seconds": 0.29,
+   "result": {
+    "parameters": 134515008,
+    "class": "LlamaForCausalLM",
+    "dtype": "torch.float32"
+   }
+  },
+  "3_inference": {
+   "status": "ok",
+   "seconds": 0.04,
+   "result": {
+    "prompt": "Question: What is 17 + 25?\nAnswer:",
+    "greedy_output": ""
+   }
+  },
+  "4_forward": {
+   "status": "ok",
+   "seconds": 0.17,
+   "result": {
+    "loss": 2.4318578243255615,
+    "trainable_parameters": 460800,
+    "mode": "lora"
+   }
+  },
+  "5_backward": {
+   "status": "ok",
+   "seconds": 0.1,
+   "result": {
+    "tensors_with_grad": 120,
+    "grad_norm": 0.9105325937271118
+   }
+  },
+  "6_save_checkpoint": {
+   "status": "ok",
+   "seconds": 0.82,
+   "result": {
+    "losses": [
+     2.4318578243255615,
+     2.4154224395751953,
+     2.3986868858337402
+    ],
+    "checkpoint": "runs/exp0-smollm2-135m-lora/checkpoint-step3",
+    "files": {
+     "README.md": "1d40e0a06c28551d9a58c46101991fb12ce1272b4cbdc7353f743b8c99236ef1",
+     "trainer_state.pt": "ae21db1c26727f9ecf7d7cd8f4f5dc438efe1d60ee24a2819231aa91d958c184",
+     "adapter_model.safetensors": "b51df87eefd732bbb4b267456a0a117d3106c6c86af1bb05e7578bf6c2b0788b",
+     "adapter_config.json": "39cde75576e38d486748f7eb67a8bb1fd599883a1187f025a0a6a348d1b71369"
+    }
+   }
+  },
+  "7_resume_training": {
+   "status": "ok",
+   "seconds": 0.68,
+   "result": {
+    "resumed_from_step": 3,
+    "losses_after_resume": [
+     2.3815784454345703,
+     2.3640835285186768
+    ],
+    "checkpoint": "runs/exp0-smollm2-135m-lora/checkpoint-step5",
+    "files": {
+     "README.md": "1d40e0a06c28551d9a58c46101991fb12ce1272b4cbdc7353f743b8c99236ef1",
+     "adapter_model.safetensors": "6f3c9f2d5f5490f46be653f35e8ddd45a848bfed2fb53528d4691f0435718625",
+     "adapter_config.json": "39cde75576e38d486748f7eb67a8bb1fd599883a1187f025a0a6a348d1b71369"
+    }
+   }
+  },
+  "8_load_finetuned": {
+   "status": "ok",
+   "seconds": 1.17,
+   "result": {
+    "loaded_from": "runs/exp0-smollm2-135m-lora/merged-step5",
+    "class": "LlamaForCausalLM",
+    "files": {
+     "model.safetensors": "7c069965e08cc8fe8a0f949438601c6b2b6bd571521e1ea15189649ea441c8fb",
+     "tokenizer.json": "d0ebbf7e56c06f82c6219b10b5c3db5ec8f50635b6dc2debde07690121b7bbdf",
+     "config.json": "6762d937823b3115ab398526de4e5afd7403ce1dff874273420f0e7944a0a6df",
+     "tokenizer_config.json": "47b4a92de79d133d06b4cec56e9b8226d2be0b62936209577181d5a76444a08a",
+     "chat_template.jinja": "872be49dbb638044ad01b60388f48d469ff2980e5f0dccdc22ec907db54d0788",
+     "generation_config.json": "ba7f9657065da2a8b49f997a5b81dc5e892e699fe82461102fa6a581ee5ea8a6"
+    }
+   }
+  },
+  "9_independent_inference": {
+   "status": "ok",
+   "seconds": 0.06,
+   "result": {
+    "prompt": "Question: What is 17 + 25?\nAnswer:",
+    "greedy_output": ""
+   }
+  }
+ },
+ "env": {
+  "python": "3.13.5",
+  "torch": "2.7.1+cpu",
+  "cuda_available": false,
+  "platform": "Linux-6.12.115+-x86_64-with-glibc2.41",
+  "cpu_count": 8,
+  "threads": 8,
+  "transformers": "5.27.1",
+  "peft": "0.22.0"
+ },
+ "peak_rss_mb": 2101.7
+}

@@ -1,0 +1,352 @@
+{
+ "splits": {
+  "test": [
+   {
+    "run": "base-smollm2",
+    "description": "SmolLM2-135M-Instruct, untrained",
+    "n": 195,
+    "correct": 2,
+    "accuracy": 0.0103,
+    "wilson95": [
+     0.0028,
+     0.0366
+    ],
+    "answer_line_rate": 0.2154,
+    "by_task_correct": {
+     "math_word_add": "1/40",
+     "math_word_mul": "0/40",
+     "logic_ordering": "1/40",
+     "code_output": "0/35",
+     "instruction_format": "0/40"
+    }
+   },
+   {
+    "run": "teacher-qwen3",
+    "description": "Qwen3-0.6B teacher, untrained",
+    "n": 195,
+    "correct": 114,
+    "accuracy": 0.5846,
+    "wilson95": [
+     0.5145,
+     0.6515
+    ],
+    "answer_line_rate": 1.0,
+    "by_task_correct": {
+     "math_word_add": "38/40",
+     "math_word_mul": "40/40",
+     "logic_ordering": "22/40",
+     "code_output": "3/35",
+     "instruction_format": "11/40"
+    }
+   },
+   {
+    "run": "s1-teacher-s42",
+    "description": "student trained on verified teacher outputs, seed 42",
+    "n": 195,
+    "correct": 82,
+    "accuracy": 0.4205,
+    "wilson95": [
+     0.3534,
+     0.4907
+    ],
+    "answer_line_rate": 1.0,
+    "by_task_correct": {
+     "math_word_add": "23/40",
+     "math_word_mul": "6/40",
+     "logic_ordering": "25/40",
+     "code_output": "2/35",
+     "instruction_format": "26/40"
+    }
+   },
+   {
+    "run": "s1-teacher-s43",
+    "description": "student trained on verified teacher outputs, seed 43",
+    "n": 195,
+    "correct": 93,
+    "accuracy": 0.4769,
+    "wilson95": [
+     0.4079,
+     0.5468
+    ],
+    "answer_line_rate": 1.0,
+    "by_task_correct": {
+     "math_word_add": "24/40",
+     "math_word_mul": "3/40",
+     "logic_ordering": "33/40",
+     "code_output": "3/35",
+     "instruction_format": "30/40"
+    }
+   },
+   {
+    "run": "s1-reference-fixed-s42",
+    "description": "student trained on reference answers, same 767 rows, seed 42",
+    "n": 195,
+    "correct": 85,
+    "accuracy": 0.4359,
+    "wilson95": [
+     0.3682,
+     0.5061
+    ],
+    "answer_line_rate": 1.0,
+    "by_task_correct": {
+     "math_word_add": "14/40",
+     "math_word_mul": "5/40",
+     "logic_ordering": "35/40",
+     "code_output": "1/35",
+     "instruction_format": "30/40"
+    }
+   },
+   {
+    "run": "s1-reference-fixed-s43",
+    "description": "student trained on reference answers, same 767 rows, seed 43",
+    "n": 195,
+    "correct": 86,
+    "accuracy": 0.441,
+    "wilson95": [
+     0.3731,
+     0.5112
+    ],
+    "answer_line_rate": 1.0,
+    "by_task_correct": {
+     "math_word_add": "17/40",
+     "math_word_mul": "7/40",
+     "logic_ordering": "33/40",
+     "code_output": "1/35",
+     "instruction_format": "28/40"
+    }
+   },
+   {
+    "run": "s1-reference-s42",
+    "description": "INVALID control: bug made it train on teacher outputs, seed 42",
+    "n": 195,
+    "correct": 82,
+    "accuracy": 0.4205,
+    "wilson95": [
+     0.3534,
+     0.4907
+    ],
+    "answer_line_rate": 1.0,
+    "by_task_correct": {
+     "math_word_add": "23/40",
+     "math_word_mul": "6/40",
+     "logic_ordering": "25/40",
+     "code_output": "2/35",
+     "instruction_format": "26/40"
+    }
+   },
+   {
+    "run": "s1-reference-s43",
+    "description": "INVALID control: bug made it train on teacher outputs, seed 43",
+    "n": 195,
+    "correct": 93,
+    "accuracy": 0.4769,
+    "wilson95": [
+     0.4079,
+     0.5468
+    ],
+    "answer_line_rate": 1.0,
+    "by_task_correct": {
+     "math_word_add": "24/40",
+     "math_word_mul": "3/40",
+     "logic_ordering": "33/40",
+     "code_output": "3/35",
+     "instruction_format": "30/40"
+    }
+   }
+  ],
+  "val": [
+   {
+    "run": "base-smollm2",
+    "description": "SmolLM2-135M-Instruct, untrained",
+    "n": 150,
+    "correct": 0,
+    "accuracy": 0.0,
+    "wilson95": [
+     0.0,
+     0.025
+    ],
+    "answer_line_rate": 0.0933,
+    "by_task_correct": {
+     "math_word_add": "0/30",
+     "math_word_mul": "0/30",
+     "logic_ordering": "0/30",
+     "code_output": "0/30",
+     "instruction_format": "0/30"
+    }
+   },
+   {
+    "run": "teacher-qwen3",
+    "description": "Qwen3-0.6B teacher, untrained",
+    "n": 150,
+    "correct": 79,
+    "accuracy": 0.5267,
+    "wilson95": [
+     0.4471,
+     0.6049
+    ],
+    "answer_line_rate": 1.0,
+    "by_task_correct": {
+     "math_word_add": "27/30",
+     "math_word_mul": "29/30",
+     "logic_ordering": "11/30",
+     "code_output": "0/30",
+     "instruction_format": "12/30"
+    }
+   },
+   {
+    "run": "s1-teacher-s42",
+    "description": "student trained on verified teacher outputs, seed 42",
+    "n": 150,
+    "correct": 59,
+    "accuracy": 0.3933,
+    "wilson95": [
+     0.3188,
+     0.4732
+    ],
+    "answer_line_rate": 1.0,
+    "by_task_correct": {
+     "math_word_add": "19/30",
+     "math_word_mul": "11/30",
+     "logic_ordering": "0/30",
+     "code_output": "0/30",
+     "instruction_format": "29/30"
+    }
+   },
+   {
+    "run": "s1-teacher-s43",
+    "description": "student trained on verified teacher outputs, seed 43",
+    "n": 150,
+    "correct": 57,
+    "accuracy": 0.38,
+    "wilson95": [
+     0.3062,
+     0.4598
+    ],
+    "answer_line_rate": 1.0,
+    "by_task_correct": {
+     "math_word_add": "16/30",
+     "math_word_mul": "12/30",
+     "logic_ordering": "0/30",
+     "code_output": "0/30",
+     "instruction_format": "29/30"
+    }
+   },
+   {
+    "run": "s1-reference-fixed-s42",
+    "description": "student trained on reference answers, same 767 rows, seed 42",
+    "n": 150,
+    "correct": 45,
+    "accuracy": 0.3,
+    "wilson95": [
+     0.2324,
+     0.3776
+    ],
+    "answer_line_rate": 1.0,
+    "by_task_correct": {
+     "math_word_add": "5/30",
+     "math_word_mul": "11/30",
+     "logic_ordering": "0/30",
+     "code_output": "0/30",
+     "instruction_format": "29/30"
+    }
+   },
+   {
+    "run": "s1-reference-fixed-s43",
+    "description": "student trained on reference answers, same 767 rows, seed 43",
+    "n": 150,
+    "correct": 44,
+    "accuracy": 0.2933,
+    "wilson95": [
+     0.2264,
+     0.3706
+    ],
+    "answer_line_rate": 1.0,
+    "by_task_correct": {
+     "math_word_add": "4/30",
+     "math_word_mul": "12/30",
+     "logic_ordering": "0/30",
+     "code_output": "0/30",
+     "instruction_format": "28/30"
+    }
+   },
+   {
+    "run": "s1-reference-s42",
+    "description": "INVALID control: bug made it train on teacher outputs, seed 42",
+    "n": 150,
+    "correct": 59,
+    "accuracy": 0.3933,
+    "wilson95": [
+     0.3188,
+     0.4732
+    ],
+    "answer_line_rate": 1.0,
+    "by_task_correct": {
+     "math_word_add": "19/30",
+     "math_word_mul": "11/30",
+     "logic_ordering": "0/30",
+     "code_output": "0/30",
+     "instruction_format": "29/30"
+    }
+   },
+   {
+    "run": "s1-reference-s43",
+    "description": "INVALID control: bug made it train on teacher outputs, seed 43",
+    "n": 150,
+    "correct": 57,
+    "accuracy": 0.38,
+    "wilson95": [
+     0.3062,
+     0.4598
+    ],
+    "answer_line_rate": 1.0,
+    "by_task_correct": {
+     "math_word_add": "16/30",
+     "math_word_mul": "12/30",
+     "logic_ordering": "0/30",
+     "code_output": "0/30",
+     "instruction_format": "29/30"
+    }
+   }
+  ]
+ },
+ "paired_teacher_vs_reference": {
+  "test": {
+   "42": {
+    "teacher_only_correct": 15,
+    "reference_only_correct": 18,
+    "exact_two_sided_p": 0.7283
+   },
+   "43": {
+    "teacher_only_correct": 20,
+    "reference_only_correct": 13,
+    "exact_two_sided_p": 0.2962
+   }
+  },
+  "val": {
+   "42": {
+    "teacher_only_correct": 16,
+    "reference_only_correct": 2,
+    "exact_two_sided_p": 0.0013
+   },
+   "43": {
+    "teacher_only_correct": 16,
+    "reference_only_correct": 3,
+    "exact_two_sided_p": 0.0044
+   }
+  }
+ },
+ "invalid_control_check": {
+  "test-seed42": {
+   "outputs_identical_to_teacher_run": true
+  },
+  "test-seed43": {
+   "outputs_identical_to_teacher_run": true
+  },
+  "val-seed42": {
+   "outputs_identical_to_teacher_run": true
+  },
+  "val-seed43": {
+   "outputs_identical_to_teacher_run": true
+  }
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "label": "smollm2-135m-instruct-base",
+ "model": "models/SmolLM2-135M-Instruct",
+ "inputs": "test.inputs.jsonl",
+ "inputs_sha256": "22b7a2685102492f69d6fcc4cc84acdd18c261a17befce2074bc75fa1dd779ed",
+ "n": 195,
+ "correct": 2,
+ "accuracy": 0.0103,
+ "answer_line_rate": 0.2154,
+ "by_task": {
+  "math_word_add": {
+   "n": 40,
+   "correct": 1,
+   "accuracy": 0.025
+  },
+  "math_word_mul": {
+   "n": 40,
+   "correct": 0,
+   "accuracy": 0.0
+  },
+  "logic_ordering": {
+   "n": 40,
+   "correct": 1,
+   "accuracy": 0.025
+  },
+  "code_output": {
+   "n": 35,
+   "correct": 0,
+   "accuracy": 0.0
+  },
+  "instruction_format": {
+   "n": 40,
+   "correct": 0,
+   "accuracy": 0.0
+  }
+ },
+ "generated_tokens": 11915,
+ "seconds": 84.5,
+ "decoding": {
+  "do_sample": false,
+  "max_new_tokens": 200,
+  "chat_template": "model default",
+  "enable_thinking": "template default"
+ },
+ "env": {
+  "python": "3.13.5",
+  "torch": "2.7.1+cpu"
+ }
+}

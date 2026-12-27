@@ -1,0 +1,20 @@
+{
+ "seed": 20261228,
+ "counts": {
+  "train": 1000,
+  "validation": 150,
+  "test": 195
+ },
+ "cross_split_exact_overlap": {
+  "train&validation": 0,
+  "test&train": 0,
+  "test&validation": 0
+ },
+ "tasks": [
+  "math_word_add",
+  "math_word_mul",
+  "logic_ordering",
+  "code_output",
+  "instruction_format"
+ ]
+}

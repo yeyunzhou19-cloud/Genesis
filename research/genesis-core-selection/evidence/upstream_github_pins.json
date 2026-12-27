@@ -1,0 +1,191 @@
+{
+ "huggingface/transformers": {
+  "default_branch": "main",
+  "sha": "f49b28caecaa62d8ada68f639d06aad8b2aea7b6",
+  "commit_date": "2026-12-24T16:42:32Z",
+  "pushed_at": "2026-12-26T22:49:47Z",
+  "license": "Apache-2.0",
+  "archived": false,
+  "stars": 170414
+ },
+ "huggingface/trl": {
+  "default_branch": "main",
+  "sha": "651791eb03249025d946a7a951d9fdc3ece28ec7",
+  "commit_date": "2026-12-26T13:04:23Z",
+  "pushed_at": "2026-12-27T06:33:48Z",
+  "license": "Apache-2.0",
+  "archived": false,
+  "stars": 20104
+ },
+ "huggingface/peft": {
+  "default_branch": "main",
+  "sha": "ffbece50fa9bb146853a28e92e5cc4cb9f4a31af",
+  "commit_date": "2026-12-23T11:48:36Z",
+  "pushed_at": "2026-12-23T11:48:36Z",
+  "license": "Apache-2.0",
+  "archived": false,
+  "stars": 22076
+ },
+ "huggingface/accelerate": {
+  "default_branch": "main",
+  "sha": "b87587b67c9ead3383f2661819544c257075a307",
+  "commit_date": "2026-12-22T16:14:17Z",
+  "pushed_at": "2026-12-22T16:14:17Z",
+  "license": "Apache-2.0",
+  "archived": false,
+  "stars": 9997
+ },
+ "huggingface/datasets": {
+  "default_branch": "main",
+  "sha": "adb6f8cb62607f6f13440a474a4b02877f81fc72",
+  "commit_date": "2026-12-23T17:33:42Z",
+  "pushed_at": "2026-12-23T17:33:43Z",
+  "license": "Apache-2.0",
+  "archived": false,
+  "stars": 22300
+ },
+ "hiyouga/LLaMA-Factory": {
+  "default_branch": "main",
+  "sha": "6f0ec85c4aca070985c00aaf9f4984f6d84bc759",
+  "commit_date": "2026-12-11T10:27:04Z",
+  "pushed_at": "2026-12-25T03:02:10Z",
+  "license": "Apache-2.0",
+  "archived": false,
+  "stars": 76725
+ },
+ "axolotl-ai-cloud/axolotl": {
+  "default_branch": "main",
+  "sha": "d57914cf6cf5f5673faabe150560cfed84775c73",
+  "commit_date": "2026-12-23T10:05:36Z",
+  "pushed_at": "2026-12-25T18:23:23Z",
+  "license": "Apache-2.0",
+  "archived": false,
+  "stars": 12827
+ },
+ "unslothai/unsloth": {
+  "default_branch": "main",
+  "sha": "565c35925159d89c62200c9c50a97243be4ed94c",
+  "commit_date": "2026-12-27T19:21:45Z",
+  "pushed_at": "2026-12-27T19:21:48Z",
+  "license": "Apache-2.0",
+  "archived": false,
+  "stars": 85442
+ },
+ "OpenRLHF/OpenRLHF": {
+  "default_branch": "main",
+  "sha": "69686e5d108af8dfa7f8bcdbd9b5f741b1591a71",
+  "commit_date": "2026-12-17T05:22:03Z",
+  "pushed_at": "2026-12-17T05:22:03Z",
+  "license": "Apache-2.0",
+  "archived": false,
+  "stars": 10242
+ },
+ "volcengine/verl": {
+  "default_branch": "main",
+  "sha": "8cbf2fe24c5eaf359170a88ca4c6ef715411b9d3",
+  "commit_date": "2026-12-26T13:11:07Z",
+  "pushed_at": "2026-12-26T13:11:07Z",
+  "license": "Apache-2.0",
+  "archived": false,
+  "stars": 24678
+ },
+ "NVIDIA-NeMo/NeMo": {
+  "default_branch": "main",
+  "sha": "a95306824ab8fc6c5b1c875866cf47f2016a0346",
+  "commit_date": "2026-12-26T15:42:12Z",
+  "pushed_at": "2026-12-26T15:42:15Z",
+  "license": "Apache-2.0",
+  "archived": false,
+  "stars": 18871
+ },
+ "NVIDIA/Megatron-LM": {
+  "default_branch": "main",
+  "sha": "30968f9bbd225ba6d1aeeeb0ee060de394b23083",
+  "commit_date": "2026-12-25T11:55:13Z",
+  "pushed_at": "2026-12-27T18:26:35Z",
+  "license": "NOASSERTION",
+  "archived": false,
+  "stars": 18903
+ },
+ "microsoft/DeepSpeed": {
+  "default_branch": "master",
+  "sha": "f0a9f58c991130c9d6a7370dba37056383c236b0",
+  "commit_date": "2026-12-27T14:34:41Z",
+  "pushed_at": "2026-12-27T15:15:24Z",
+  "license": "Apache-2.0",
+  "archived": false,
+  "stars": 43520
+ },
+ "EleutherAI/lm-evaluation-harness": {
+  "default_branch": "main",
+  "sha": "65a25f43a712bceced763bcb2a1e31e16936253f",
+  "commit_date": "2026-12-21T14:44:08Z",
+  "pushed_at": "2026-12-21T14:44:09Z",
+  "license": "MIT",
+  "archived": false,
+  "stars": 14761
+ },
+ "huggingface/lighteval": {
+  "default_branch": "main",
+  "sha": "b97a6533bec22c4184b88526366fdf5d73d502c9",
+  "commit_date": "2026-10-29T14:15:10Z",
+  "pushed_at": "2026-11-18T00:35:15Z",
+  "license": "MIT",
+  "archived": false,
+  "stars": 2620
+ },
+ "vllm-project/vllm": {
+  "default_branch": "main",
+  "sha": "15ed2a49b51113cbb94e5f10b1c2ad35ef31a034",
+  "commit_date": "2026-12-27T15:38:06Z",
+  "pushed_at": "2026-12-27T15:38:07Z",
+  "license": "Apache-2.0",
+  "archived": false,
+  "stars": 99704
+ },
+ "sgl-project/sglang": {
+  "default_branch": "main",
+  "sha": "bc47ea1aa125e400342095b3cf0e6f550b9614f2",
+  "commit_date": "2026-12-27T16:47:41Z",
+  "pushed_at": "2026-12-27T19:08:31Z",
+  "license": "Apache-2.0",
+  "archived": false,
+  "stars": 40241
+ },
+ "arcee-ai/mergekit": {
+  "default_branch": "main",
+  "sha": "add55c029182bbbc6f45b8867eee160ff0195bfe",
+  "commit_date": "2026-12-07T02:07:23Z",
+  "pushed_at": "2026-12-07T02:07:23Z",
+  "license": "LGPL-3.0",
+  "archived": false,
+  "stars": 7533
+ },
+ "meta-models/muse-inference": {
+  "default_branch": "main",
+  "sha": "2593f4f4ffe11e0786decd688aa620b3f4abf5c8",
+  "commit_date": "2026-12-22T18:45:17Z",
+  "pushed_at": "2026-12-26T11:50:24Z",
+  "license": "Apache-2.0",
+  "archived": false,
+  "stars": 773
+ },
+ "mistral/Mistral5-NemoChonk-Preview": {
+  "default_branch": "main",
+  "sha": "16916ca8d880553d3fa46e40715654c1b6d2f2c3",
+  "commit_date": "2026-12-17T15:33:13Z",
+  "pushed_at": "2026-12-24T17:33:58Z",
+  "license": "Apache-2.0",
+  "archived": false,
+  "stars": 84
+ },
+ "openai/gpt-oss": {
+  "default_branch": "main",
+  "sha": "277020131d524f06bed5f66b694a92ed7f6e5224",
+  "commit_date": "2026-10-29T16:42:12Z",
+  "pushed_at": "2026-10-29T16:42:13Z",
+  "license": "Apache-2.0",
+  "archived": false,
+  "stars": 20652
+ }
+}

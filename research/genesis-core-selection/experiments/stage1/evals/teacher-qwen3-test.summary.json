@@ -1,0 +1,49 @@
+{
+ "label": "qwen3-0.6b-teacher",
+ "model": "models/Qwen3-0.6B",
+ "inputs": "test.inputs.jsonl",
+ "inputs_sha256": "22b7a2685102492f69d6fcc4cc84acdd18c261a17befce2074bc75fa1dd779ed",
+ "n": 195,
+ "correct": 114,
+ "accuracy": 0.5846,
+ "answer_line_rate": 1.0,
+ "by_task": {
+  "math_word_add": {
+   "n": 40,
+   "correct": 38,
+   "accuracy": 0.95
+  },
+  "math_word_mul": {
+   "n": 40,
+   "correct": 40,
+   "accuracy": 1.0
+  },
+  "logic_ordering": {
+   "n": 40,
+   "correct": 22,
+   "accuracy": 0.55
+  },
+  "code_output": {
+   "n": 35,
+   "correct": 3,
+   "accuracy": 0.0857
+  },
+  "instruction_format": {
+   "n": 40,
+   "correct": 11,
+   "accuracy": 0.275
+  }
+ },
+ "generated_tokens": 2287,
+ "seconds": 50.5,
+ "decoding": {
+  "do_sample": false,
+  "max_new_tokens": 200,
+  "chat_template": "model default",
+  "enable_thinking": false
+ },
+ "env": {
+  "python": "3.13.5",
+  "torch": "2.7.1+cpu"
+ }
+}
