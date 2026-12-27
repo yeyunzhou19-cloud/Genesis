@@ -5,6 +5,7 @@ from tempfile import TemporaryDirectory
 
 import torch
 
+from genesis.registry import load_checkpoint
 from genesis.training import Config, train
 
 
@@ -47,7 +48,18 @@ class HybridResume(unittest.TestCase):
             ]:
                 with self.assertRaisesRegex(ValueError, "differs"):
                     train(other, c, 42, b, True)
-            train(text, cfg, 42, b, True)
+            import shutil
+
+            (b / "43").mkdir()
+            shutil.copy(b / "42/last.pt", b / "43/last.pt")
+            with self.assertRaisesRegex(ValueError, "differs"):
+                train(text, cfg, 43, b, True)
+            final = train(text, cfg, 42, b, True)
+            restored, vocab = load_checkpoint(b / "42/last.pt")
+            self.assertEqual(vocab, sorted(set(text)))
+            self.assertTrue(identical(final.state_dict(), restored.state_dict()))
+            best, _ = load_checkpoint(b / "42/best.pt")
+            self.assertFalse(best.training)
 
             def load(root):
                 return torch.load(root / "42/last.pt", weights_only=True)

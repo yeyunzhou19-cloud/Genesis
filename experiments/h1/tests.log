@@ -1,0 +1,97 @@
+test_causal_frozen_reference (test_adaptive.AdaptiveTests.test_causal_frozen_reference) ... ok
+test_no_reference_or_stable_consensus (test_adaptive.AdaptiveTests.test_no_reference_or_stable_consensus) ... ok
+test_s33_controls (test_adaptive.AdaptiveTests.test_s33_controls) ... ok
+test_features (test_context_gate.ContextTests.test_features) ... ok
+test_replay (test_context_gate.ContextTests.test_replay) ... ok
+test_gate (test_core.CTMCore.test_gate) ... skipped 'requires verified S3 cells'
+test_memory_roundtrip (test_core.CTMCore.test_memory_roundtrip) ... skipped 'requires verified S3 cells'
+test_readout (test_core.CTMCore.test_readout) ... skipped 'requires verified S3 cells'
+test_resume (test_core.CTMCore.test_resume) ... skipped 'requires verified S3 cells'
+test_gate (test_core.Core.test_gate) ... ok
+test_memory_roundtrip (test_core.Core.test_memory_roundtrip) ... ok
+test_readout (test_core.Core.test_readout) ... ok
+test_resume (test_core.Core.test_resume) ... ok
+test_causal_and_expiry (test_drift.DriftTests.test_causal_and_expiry) ... ok
+test_minimum_and_threshold (test_drift.DriftTests.test_minimum_and_threshold) ... ok
+test_replay (test_drift.DriftTests.test_replay) ... ok
+test_legacy (test_hybrid_resume.HybridResume.test_legacy) ... ok
+test_resume_and_reject (test_hybrid_resume.HybridResume.test_resume_and_reject) ... ok
+test_conflict_before_filter (test_lineage.LineageTests.test_conflict_before_filter) ... ok
+test_origins (test_lineage.LineageTests.test_origins) ... ok
+test_replay (test_lineage.LineageTests.test_replay) ... ok
+test_position_controls (test_matched.MatchedTests.test_position_controls) ... ok
+test_replay (test_matched.MatchedTests.test_replay) ... ok
+test_correct_one_event_once (test_memory.MemoryTests.test_correct_one_event_once) ... ok
+test_read_only (test_memory.MemoryTests.test_read_only) ... ok
+test_routing (test_memory.MemoryTests.test_routing) ... ok
+test_stale (test_memory.MemoryTests.test_stale) ... ok
+test_constraints (test_pairing.PairingTests.test_constraints) ... ok
+test_saved_pairs (test_pairing.PairingTests.test_saved_pairs) ... ok
+test_consecutive_is_not_independent (test_review.Review.test_consecutive_is_not_independent) ... ok
+test_duplicate (test_review.Review.test_duplicate) ... ok
+test_invalid (test_review.Review.test_invalid) ... ok
+test_no_self_feedback (test_review.Review.test_no_self_feedback) ... ok
+test_abstain (test_revision.RevisionTests.test_abstain) ... ok
+test_frozen_reward (test_revision.RevisionTests.test_frozen_reward) ... ok
+test_source_identity (test_revision.RevisionTests.test_source_identity) ... ok
+test_threshold (test_revision.RevisionTests.test_threshold) ... ok
+test_vote_scaling (test_revision.RevisionTests.test_vote_scaling) ... ok
+test_archives (test_s40.FullPassTests.test_archives) ... ERROR
+test_budget_and_paired_results (test_s40.FullPassTests.test_budget_and_paired_results) ... ok
+test_replay_and_causality (test_s41.RoutingTests.test_replay_and_causality) ... ERROR
+test_schedules (test_s41.RoutingTests.test_schedules) ... ok
+test_architectures (test_scaling.ScalingTests.test_architectures) ... ERROR
+test_budget_and_scores (test_scaling.ScalingTests.test_budget_and_scores) ... ok
+test_generate (test_transformer.TransformerTests.test_generate) ... ok
+test_prefix_and_gqa (test_transformer.TransformerTests.test_prefix_and_gqa) ... ok
+test_reference_attention (test_transformer.TransformerTests.test_reference_attention) ... ok
+test_sharing_and_update (test_transformer.TransformerTests.test_sharing_and_update) ... ok
+test_single_step_training (test_transformer.TransformerTests.test_single_step_training) ... ok
+test_ticks (test_transformer.TransformerTests.test_ticks) ... ok
+test_validation (test_transformer.TransformerTests.test_validation) ... ok
+test_folds_and_replay (test_trust.TrustTests.test_folds_and_replay) ... ok
+test_history (test_trust.TrustTests.test_history) ... ok
+
+======================================================================
+ERROR: test_archives (test_s40.FullPassTests.test_archives)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/Genesis/tests/test_s40.py", line 15, in test_archives
+    net = load("ctm", step)
+          ^^^^^^^^^^^^^^^^^
+  File "/workspace/Genesis/experiments/s40/evaluate.py", line 19, in load
+    model = CTM(width=WIDTH)
+            ^^^^^^^^^^^^^^^^
+  File "/workspace/Genesis/src/genesis/models.py", line 50, in __init__
+    from models.cells.ctm import ContinuousThoughtMachine
+ModuleNotFoundError: No module named 'models'
+
+======================================================================
+ERROR: test_replay_and_causality (test_s41.RoutingTests.test_replay_and_causality)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/Genesis/.venv/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/Genesis/tests/test_s41.py", line 16, in test_replay_and_causality
+    net = CTM(24, 16).eval()
+          ^^^^^^^^^^^
+  File "/workspace/Genesis/src/genesis/models.py", line 50, in __init__
+    from models.cells.ctm import ContinuousThoughtMachine
+ModuleNotFoundError: No module named 'models'
+
+======================================================================
+ERROR: test_architectures (test_scaling.ScalingTests.test_architectures)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/Genesis/tests/test_scaling.py", line 16, in test_architectures
+    model = cls(width=width)
+            ^^^^^^^^^^^^^^^^
+  File "/workspace/Genesis/src/genesis/models.py", line 50, in __init__
+    from models.cells.ctm import ContinuousThoughtMachine
+ModuleNotFoundError: No module named 'models'
+
+----------------------------------------------------------------------
+Ran 53 tests in 3.017s
+
+FAILED (errors=3, skipped=4)

@@ -101,3 +101,25 @@ class TransformerTests(unittest.TestCase):
         self.m.train()
         self.assertTrue(torch.equal(self.m.generate(self.x, 3), seq))
         self.assertTrue(self.m.training)
+
+    def test_single_step_training(self):
+        from tempfile import TemporaryDirectory
+
+        from genesis.training import train
+
+        for name, policy, want in (
+            ("transformer", "auto", False),
+            ("gru", "one", False),
+            ("gru", "auto", True),
+            ("gru", "random", True),
+        ):
+            c = replace(self.c, model=name, tick_policy=policy, batch=2, steps=1)
+            with (
+                TemporaryDirectory() as d,
+                patch("genesis.training.torch.randint", wraps=torch.randint) as randint,
+            ):
+                train("天地玄黄" * 100, c, 42, d)
+                self.assertEqual(
+                    any(call.args[:2] == (1, 3) for call in randint.call_args_list),
+                    want,
+                )
