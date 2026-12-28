@@ -1,0 +1,96 @@
+{
+  "ok": true,
+  "errors": [],
+  "count": 300,
+  "by_area": {
+    "chinese": 30,
+    "reasoning": 30,
+    "decision": 30,
+    "planning": 30,
+    "tools": 30,
+    "coding": 30,
+    "execution": 30,
+    "longctx": 30,
+    "selfcorr": 30,
+    "reliability": 30
+  },
+  "machine_checkable": 285,
+  "rubric": 15,
+  "check_types": {
+    "exact": 150,
+    "choice": 82,
+    "json_fields": 10,
+    "rubric": 15,
+    "yesno": 27,
+    "code_tests": 16
+  },
+  "difficulty": {
+    "medium": 166,
+    "hard": 130,
+    "easy": 4
+  },
+  "subskill_coverage": {
+    "chinese": {
+      "covered": 6,
+      "required": 6,
+      "missing": []
+    },
+    "reasoning": {
+      "covered": 6,
+      "required": 6,
+      "missing": []
+    },
+    "decision": {
+      "covered": 7,
+      "required": 7,
+      "missing": []
+    },
+    "planning": {
+      "covered": 8,
+      "required": 8,
+      "missing": []
+    },
+    "tools": {
+      "covered": 8,
+      "required": 8,
+      "missing": []
+    },
+    "coding": {
+      "covered": 8,
+      "required": 8,
+      "missing": []
+    },
+    "execution": {
+      "covered": 7,
+      "required": 7,
+      "missing": []
+    },
+    "longctx": {
+      "covered": 6,
+      "required": 6,
+      "missing": []
+    },
+    "selfcorr": {
+      "covered": 5,
+      "required": 5,
+      "missing": []
+    },
+    "reliability": {
+      "covered": 7,
+      "required": 7,
+      "missing": []
+    }
+  },
+  "near_dup_threshold": 0.6,
+  "max_similarity_vs_quick60": {
+    "score": 0.2,
+    "full300": "FB-tools-001",
+    "quick60": "Q25"
+  },
+  "max_internal_similarity": {
+    "score": 0.358,
+    "a": "FB-longctx-001",
+    "b": "FB-longctx-003"
+  },
+  "evidence_label": "题集校验：已实际执行（CPU）；模型作答：尚未验证"
+}

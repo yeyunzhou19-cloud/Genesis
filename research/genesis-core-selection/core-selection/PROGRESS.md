@@ -13,6 +13,7 @@ git ls-remote origin refs/heads/research/genesis-core-benchmark-v1
 ```
 
 - 本次提交的父提交：`f53ee1b91c7b0bff6c42a36ff445d4fbc6787ee2`
+- 构建 full300 时，远端 `research/genesis-core-benchmark-v1` 为 `9a099cbfafc98c50540d3aeea57e3cadcd8b7ead`，即本次 full300 提交的父提交。
 
 ## 本轮完成（无需 GPU）
 
@@ -24,10 +25,20 @@ git ls-remote origin refs/heads/research/genesis-core-benchmark-v1
 - [x] 记录评分锁定时间戳不一致（见 DECISIONS D4）。
 - [x] 300 题集起步：`benchmarks/full300/full300_partial.json`，20 道原创题，**尚未完成**。
 
+## full300 完整题集（本次，无需 GPU）
+
+- [x] `benchmarks/full300/full300.json`：300 道原创题，10 个能力域各 30 道，覆盖第十一节各域列出的全部子能力。
+- [x] 机评 285 道，rubric 15 道（5%）。检查方式复用 scorer.py 的严格规则，新增 `evaluators/full300_checker.py` 支持 exact 的 accept 列表。
+- [x] `benchmarks/full300/validate_full300.py` 与 `tests/test_full300.py`：结构、子能力、近似重复、评分器自测、题面原文不能通过、锁定文件哈希。
+- [x] 与 quick60 的最大相似度 0.200（阈值 0.6）；内部最大相似度 0.358。
+- [x] quick60 与 `scoring_scheme_v1.json` 未修改。
+- 题集为**原创**，**尚未对任何候选模型运行**。
+- 局限：未经独立人工复核；长上下文题文档较短；工具与仓库阅读题为文本题。
+
 ## 未做
 
 - [ ] 任何候选真实加载、60 题作答、Agent 任务实跑（缺 GPU）
-- [ ] 300 题全集（当前 20/300）
+- [x] 300 题全集已构建（300/300），尚未运行
 - [ ] 并发性能与后训练实测
 - [ ] 付费租卡（待授权）
 

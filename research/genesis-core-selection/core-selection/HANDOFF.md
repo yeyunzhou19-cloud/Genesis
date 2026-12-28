@@ -15,3 +15,11 @@
 - 注册表：`registry/candidate-registry.json`
 - 复用：`research/reuse-manifest.json`
 - 题集：`benchmarks/quick60/quick60.json`
+
+## full300
+
+- 题集：`benchmarks/full300/full300.json`（300 道，原创，尚未对任何候选模型运行）。
+- 源文件：`benchmarks/full300/sources/`（目录名避开了 .gitignore 中的 `build/`）。
+- 评分：`evaluators/full300_checker.py` 的 `score_full300(answers)`。rubric 题需人工评审。
+- 校验：`python3 benchmarks/full300/validate_full300.py`。
+- 下一步：人工抽查题目与答案；获得算力后先跑 quick60，再对剩余候选跑 full300。

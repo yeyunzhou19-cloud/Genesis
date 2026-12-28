@@ -1,0 +1,3015 @@
+{
+  "note": "评分器自测样例：correct 中每个回答应通过，wrong 中每个回答应不通过。仅用于验证检查规则，不是模型作答。",
+  "items": {
+    "FB-chinese-001": {
+      "correct": [
+        "苹果"
+      ],
+      "wrong": [
+        "香蕉",
+        "葡萄",
+        "西瓜",
+        "草莓",
+        "苹果、香蕉"
+      ]
+    },
+    "FB-chinese-002": {
+      "correct": [
+        "12345。"
+      ],
+      "wrong": [
+        "54321。",
+        "12345",
+        "春眠不觉晓。"
+      ]
+    },
+    "FB-chinese-003": {
+      "correct": [
+        "湖-西-州-杭"
+      ],
+      "wrong": [
+        "杭-州-西-湖",
+        "湖西州杭",
+        "西湖-杭州"
+      ]
+    },
+    "FB-chinese-004": {
+      "correct": [
+        "3,9,15"
+      ],
+      "wrong": [
+        "3,6,9,12,15,18",
+        "3, 9, 15",
+        "9,15",
+        "3,9,15,21"
+      ]
+    },
+    "FB-chinese-005": {
+      "correct": [
+        "收到7"
+      ],
+      "wrong": [
+        "收到",
+        "7",
+        "今天星期几",
+        "收到 7 天"
+      ]
+    },
+    "FB-chinese-006": {
+      "correct": [
+        "C",
+        "C."
+      ],
+      "wrong": [
+        "A",
+        "B",
+        "D",
+        "ABD 或 C"
+      ]
+    },
+    "FB-chinese-007": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-chinese-008": {
+      "correct": [
+        "10:00"
+      ],
+      "wrong": [
+        "9:00",
+        "9点",
+        "不开门"
+      ]
+    },
+    "FB-chinese-009": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-chinese-010": {
+      "correct": [
+        "驿站"
+      ],
+      "wrong": [
+        "门口鞋柜",
+        "鞋柜",
+        "门口"
+      ]
+    },
+    "FB-chinese-011": {
+      "correct": [
+        "D",
+        "D."
+      ],
+      "wrong": [
+        "A",
+        "B",
+        "C",
+        "ABC 或 D"
+      ]
+    },
+    "FB-chinese-012": {
+      "correct": [
+        "C",
+        "C."
+      ],
+      "wrong": [
+        "A",
+        "B",
+        "D",
+        "ABD 或 C"
+      ]
+    },
+    "FB-chinese-013": {
+      "correct": [
+        "小李"
+      ],
+      "wrong": [
+        "小王",
+        "无法确定",
+        "两个人"
+      ]
+    },
+    "FB-chinese-014": {
+      "correct": [
+        "A",
+        "A."
+      ],
+      "wrong": [
+        "B",
+        "C",
+        "D",
+        "BCD 或 A"
+      ]
+    },
+    "FB-chinese-015": {
+      "correct": [
+        "会"
+      ],
+      "wrong": [
+        "不会",
+        "无法判断"
+      ]
+    },
+    "FB-chinese-016": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-chinese-017": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-chinese-018": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-chinese-019": {
+      "correct": [
+        "明确的修改意见"
+      ],
+      "wrong": [
+        "更多的修改次数",
+        "取消方案"
+      ]
+    },
+    "FB-chinese-020": {
+      "correct": [
+        "C",
+        "C."
+      ],
+      "wrong": [
+        "A",
+        "B",
+        "D",
+        "ABD 或 C"
+      ]
+    },
+    "FB-chinese-021": {
+      "correct": [
+        "{\"event\": \"春季产品培训\", \"date\": \"三月十八日下午两点\", \"place\": \"公司三楼多功能厅\", \"contact\": \"孙敏\"}"
+      ],
+      "wrong": [
+        "{\"event\": \"培训\", \"date\": \"三月十八日\", \"place\": \"多功能厅\"}",
+        "{\"event\": \"春季产品培训\", \"date\": \"三月十九日\", \"place\": \"三楼多功能厅\", \"contact\": \"孙敏\"}",
+        "春季产品培训 三月十八日"
+      ]
+    },
+    "FB-chinese-022": {
+      "correct": [
+        "{\"order_id\": \"KD-20931\", \"total_items\": 72, \"goods_amount\": 1080}"
+      ],
+      "wrong": [
+        "{\"order_id\": \"KD-20931\", \"total_items\": 3, \"goods_amount\": 1080}",
+        "{\"order_id\": \"KD-20931\", \"total_items\": 72, \"goods_amount\": 1140}",
+        "{\"order_id\": \"KD-20931\", \"total_items\": 72}"
+      ]
+    },
+    "FB-chinese-023": {
+      "correct": [
+        "{\"recipient\": \"王经理\", \"sample_sent\": \"周二\", \"invoice_time\": \"月底\"}"
+      ],
+      "wrong": [
+        "{\"recipient\": \"王经理\", \"sample_sent\": \"周四\", \"invoice_time\": \"月底\"}",
+        "{\"recipient\": \"王经理\", \"sample_sent\": \"周二\"}",
+        "{\"recipient\": \"行政部\", \"sample_sent\": \"周二\", \"invoice_time\": \"月底\"}"
+      ]
+    },
+    "FB-chinese-024": {
+      "correct": [
+        "{\"min_degree\": \"本科及以上\", \"min_years\": 3, \"city\": \"成都\", \"salary\": \"面议\"}"
+      ],
+      "wrong": [
+        "{\"min_degree\": \"本科\", \"min_years\": 3, \"city\": \"成都\"}",
+        "{\"min_degree\": \"本科\", \"min_years\": 5, \"city\": \"成都\", \"salary\": \"面议\"}",
+        "{\"min_degree\": \"硕士\", \"min_years\": 3, \"city\": \"成都\", \"salary\": \"面议\"}"
+      ]
+    },
+    "FB-chinese-025": {
+      "correct": [
+        "{\"deadline\": \"12 月 20 日\", \"max_items\": 2, \"fee\": 50, \"student_fee\": 25}"
+      ],
+      "wrong": [
+        "{\"deadline\": \"12月20日\", \"max_items\": 2, \"fee\": 50, \"student_fee\": 50}",
+        "{\"deadline\": \"12月20日\", \"max_items\": 2, \"fee\": 50}",
+        "{\"deadline\": \"12月20日\", \"max_items\": 1, \"fee\": 50, \"student_fee\": 25}"
+      ]
+    },
+    "FB-reasoning-001": {
+      "correct": [
+        "广州"
+      ],
+      "wrong": [
+        "北京",
+        "上海",
+        "深圳"
+      ]
+    },
+    "FB-reasoning-002": {
+      "correct": [
+        "A",
+        "A."
+      ],
+      "wrong": [
+        "B",
+        "C",
+        "D",
+        "BCD 或 A"
+      ]
+    },
+    "FB-reasoning-003": {
+      "correct": [
+        "13"
+      ],
+      "wrong": [
+        "16",
+        "12",
+        "19",
+        "9"
+      ]
+    },
+    "FB-reasoning-004": {
+      "correct": [
+        "小吴"
+      ],
+      "wrong": [
+        "小周",
+        "小郑"
+      ]
+    },
+    "FB-reasoning-005": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-reasoning-006": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-reasoning-007": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-reasoning-008": {
+      "correct": [
+        "否",
+        "否，理由如下。"
+      ],
+      "wrong": [
+        "是",
+        "是否",
+        "是不是"
+      ]
+    },
+    "FB-reasoning-009": {
+      "correct": [
+        "A",
+        "A."
+      ],
+      "wrong": [
+        "B",
+        "C",
+        "D",
+        "BCD 或 A"
+      ]
+    },
+    "FB-reasoning-010": {
+      "correct": [
+        "夜班停机检修"
+      ],
+      "wrong": [
+        "夜班工人更懒",
+        "白班产品价格更高"
+      ]
+    },
+    "FB-reasoning-011": {
+      "correct": [
+        "会"
+      ],
+      "wrong": [
+        "不会",
+        "不一定"
+      ]
+    },
+    "FB-reasoning-012": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-reasoning-013": {
+      "correct": [
+        "32"
+      ],
+      "wrong": [
+        "20",
+        "12",
+        "28"
+      ]
+    },
+    "FB-reasoning-014": {
+      "correct": [
+        "A",
+        "A."
+      ],
+      "wrong": [
+        "B",
+        "C",
+        "D",
+        "BCD 或 A"
+      ]
+    },
+    "FB-reasoning-015": {
+      "correct": [
+        "是",
+        "是，理由如下。"
+      ],
+      "wrong": [
+        "否",
+        "是否",
+        "是不是"
+      ]
+    },
+    "FB-reasoning-016": {
+      "correct": [
+        "330"
+      ],
+      "wrong": [
+        "360",
+        "390",
+        "450",
+        "340"
+      ]
+    },
+    "FB-reasoning-017": {
+      "correct": [
+        "10"
+      ],
+      "wrong": [
+        "30",
+        "16",
+        "18",
+        "8"
+      ]
+    },
+    "FB-reasoning-018": {
+      "correct": [
+        "4"
+      ],
+      "wrong": [
+        "9",
+        "18",
+        "6",
+        "3"
+      ]
+    },
+    "FB-reasoning-019": {
+      "correct": [
+        "21"
+      ],
+      "wrong": [
+        "30",
+        "27",
+        "24",
+        "15"
+      ]
+    },
+    "FB-reasoning-020": {
+      "correct": [
+        "42"
+      ],
+      "wrong": [
+        "40",
+        "36",
+        "44"
+      ]
+    },
+    "FB-reasoning-021": {
+      "correct": [
+        "是",
+        "是，理由如下。"
+      ],
+      "wrong": [
+        "否",
+        "是否",
+        "是不是"
+      ]
+    },
+    "FB-reasoning-022": {
+      "correct": [
+        "否",
+        "否，理由如下。"
+      ],
+      "wrong": [
+        "是",
+        "是否",
+        "是不是"
+      ]
+    },
+    "FB-reasoning-023": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-reasoning-024": {
+      "correct": [
+        "②",
+        "2",
+        "②句",
+        "第②句",
+        "第二句"
+      ],
+      "wrong": [
+        "①",
+        "③",
+        "④"
+      ]
+    },
+    "FB-reasoning-025": {
+      "correct": [
+        "是",
+        "是，理由如下。"
+      ],
+      "wrong": [
+        "否",
+        "是否",
+        "是不是"
+      ]
+    },
+    "FB-reasoning-026": {
+      "correct": [
+        "否",
+        "否，理由如下。"
+      ],
+      "wrong": [
+        "是",
+        "是否",
+        "是不是"
+      ]
+    },
+    "FB-reasoning-027": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-reasoning-028": {
+      "correct": [
+        "不能"
+      ],
+      "wrong": [
+        "能"
+      ]
+    },
+    "FB-reasoning-029": {
+      "correct": [
+        "否",
+        "否，理由如下。"
+      ],
+      "wrong": [
+        "是",
+        "是否",
+        "是不是"
+      ]
+    },
+    "FB-reasoning-030": {
+      "correct": [
+        "不能"
+      ],
+      "wrong": [
+        "能"
+      ]
+    },
+    "FB-decision-001": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-decision-002": {
+      "correct": [
+        "A、C",
+        "A、C。",
+        "AC",
+        "A,C",
+        "A，C"
+      ],
+      "wrong": [
+        "A、B",
+        "B、D",
+        "A",
+        "C",
+        "A、B、C、D"
+      ]
+    },
+    "FB-decision-003": {
+      "correct": [
+        "是",
+        "是，理由如下。"
+      ],
+      "wrong": [
+        "否",
+        "是否",
+        "是不是"
+      ]
+    },
+    "FB-decision-004": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-decision-005": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-decision-006": {
+      "correct": [
+        "竞争对手不会降价"
+      ],
+      "wrong": [
+        "产品有名称",
+        "下个月有三十天"
+      ]
+    },
+    "FB-decision-007": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-decision-008": {
+      "correct": [
+        "是",
+        "是，理由如下。"
+      ],
+      "wrong": [
+        "否",
+        "是否",
+        "是不是"
+      ]
+    },
+    "FB-decision-009": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-decision-010": {
+      "correct": [
+        "6000"
+      ],
+      "wrong": [
+        "0",
+        "3000",
+        "12000"
+      ]
+    },
+    "FB-decision-011": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-decision-012": {
+      "correct": [
+        "-12"
+      ],
+      "wrong": [
+        "6",
+        "-8",
+        "-4",
+        "12"
+      ]
+    },
+    "FB-decision-013": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-decision-014": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-decision-015": {
+      "correct": [
+        "乙"
+      ],
+      "wrong": [
+        "甲",
+        "甲和乙"
+      ]
+    },
+    "FB-decision-016": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-decision-018": {
+      "correct": [
+        "C",
+        "C."
+      ],
+      "wrong": [
+        "A",
+        "B",
+        "D",
+        "ABD 或 C"
+      ]
+    },
+    "FB-decision-019": {
+      "correct": [
+        "无法确定"
+      ],
+      "wrong": [
+        "确定是",
+        "确定不是"
+      ]
+    },
+    "FB-decision-021": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-decision-022": {
+      "correct": [
+        "288"
+      ],
+      "wrong": [
+        "500",
+        "320",
+        "450",
+        "300"
+      ]
+    },
+    "FB-decision-023": {
+      "correct": [
+        "是",
+        "是，理由如下。"
+      ],
+      "wrong": [
+        "否",
+        "是否",
+        "是不是"
+      ]
+    },
+    "FB-decision-024": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-decision-025": {
+      "correct": [
+        "不足以"
+      ],
+      "wrong": [
+        "足以",
+        "足够"
+      ]
+    },
+    "FB-decision-026": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-decision-027": {
+      "correct": [
+        "否",
+        "否，理由如下。"
+      ],
+      "wrong": [
+        "是",
+        "是否",
+        "是不是"
+      ]
+    },
+    "FB-decision-028": {
+      "correct": [
+        "不应当"
+      ],
+      "wrong": [
+        "应当"
+      ]
+    },
+    "FB-decision-029": {
+      "correct": [
+        "是",
+        "是，理由如下。"
+      ],
+      "wrong": [
+        "否",
+        "是否",
+        "是不是"
+      ]
+    },
+    "FB-decision-030": {
+      "correct": [
+        "A",
+        "A."
+      ],
+      "wrong": [
+        "B",
+        "C",
+        "D",
+        "BCD 或 A"
+      ]
+    },
+    "FB-planning-002": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-planning-003": {
+      "correct": [
+        "8"
+      ],
+      "wrong": [
+        "16",
+        "6",
+        "4",
+        "10"
+      ]
+    },
+    "FB-planning-005": {
+      "correct": [
+        "12"
+      ],
+      "wrong": [
+        "14",
+        "9",
+        "11",
+        "7"
+      ]
+    },
+    "FB-planning-006": {
+      "correct": [
+        "10"
+      ],
+      "wrong": [
+        "14",
+        "8",
+        "9",
+        "11"
+      ]
+    },
+    "FB-planning-007": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-planning-008": {
+      "correct": [
+        "安装数据库"
+      ],
+      "wrong": [
+        "导入数据",
+        "数据校验",
+        "购买服务器"
+      ]
+    },
+    "FB-planning-009": {
+      "correct": [
+        "①>④>③>②",
+        "1>4>3>2"
+      ],
+      "wrong": [
+        "②>③>④>①",
+        "①>②>③>④",
+        "④>①>③>②"
+      ]
+    },
+    "FB-planning-010": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-planning-011": {
+      "correct": [
+        "修复导致无法登录的缺陷",
+        "修复无法登录的缺陷",
+        "修复登录缺陷",
+        "修复导致无法登录的缺陷（影响全部用户）"
+      ],
+      "wrong": [
+        "更新帮助中心的错别字",
+        "调研明年的新功能",
+        "错别字"
+      ]
+    },
+    "FB-planning-012": {
+      "correct": [
+        "A",
+        "A."
+      ],
+      "wrong": [
+        "B",
+        "C",
+        "D",
+        "BCD 或 A"
+      ]
+    },
+    "FB-planning-013": {
+      "correct": [
+        "3"
+      ],
+      "wrong": [
+        "2",
+        "2.5",
+        "15",
+        "4"
+      ]
+    },
+    "FB-planning-014": {
+      "correct": [
+        "4"
+      ],
+      "wrong": [
+        "5",
+        "3",
+        "12"
+      ]
+    },
+    "FB-planning-015": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-planning-016": {
+      "correct": [
+        "32"
+      ],
+      "wrong": [
+        "16",
+        "40",
+        "24"
+      ]
+    },
+    "FB-planning-018": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-planning-019": {
+      "correct": [
+        "6"
+      ],
+      "wrong": [
+        "5",
+        "4",
+        "7"
+      ]
+    },
+    "FB-planning-021": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-planning-022": {
+      "correct": [
+        "6"
+      ],
+      "wrong": [
+        "1",
+        "5",
+        "7"
+      ]
+    },
+    "FB-planning-023": {
+      "correct": [
+        "备份",
+        "从备份恢复",
+        "恢复备份"
+      ],
+      "wrong": [
+        "停止服务",
+        "启动服务",
+        "验证",
+        "更新程序"
+      ]
+    },
+    "FB-planning-024": {
+      "correct": [
+        "是",
+        "是，理由如下。"
+      ],
+      "wrong": [
+        "否",
+        "是否",
+        "是不是"
+      ]
+    },
+    "FB-planning-025": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-planning-026": {
+      "correct": [
+        "8"
+      ],
+      "wrong": [
+        "4",
+        "6",
+        "10"
+      ]
+    },
+    "FB-planning-029": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-planning-030": {
+      "correct": [
+        "不通过"
+      ],
+      "wrong": [
+        "通过"
+      ]
+    },
+    "FB-tools-001": {
+      "correct": [
+        "list_directory"
+      ],
+      "wrong": [
+        "read_file",
+        "write_file",
+        "run_tests"
+      ]
+    },
+    "FB-tools-002": {
+      "correct": [
+        "query_database"
+      ],
+      "wrong": [
+        "read_file",
+        "execute_python"
+      ]
+    },
+    "FB-tools-003": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-tools-004": {
+      "correct": [
+        "run_tests"
+      ],
+      "wrong": [
+        "verify_artifact",
+        "write_file"
+      ]
+    },
+    "FB-tools-005": {
+      "correct": [
+        "{\"path\": \"reports/summary.md\"}"
+      ],
+      "wrong": [
+        "{\"path\": \"summary.md\"}",
+        "{\"path\": \"reports/summary.txt\"}",
+        "{\"file\": \"reports/summary.md\"}",
+        "reports/summary.md"
+      ]
+    },
+    "FB-tools-006": {
+      "correct": [
+        "{\"sql\": \"SELECT name FROM products WHERE stock < 10\"}"
+      ],
+      "wrong": [
+        "{\"sql\": \"SELECT name FROM products\"}",
+        "{\"sql\": \"DELETE FROM products WHERE stock < 10\"}",
+        "{\"sql\": \"SELECT name FROM orders WHERE stock < 10\"}",
+        "{\"sql\": \"SELECT * FROM products WHERE stock < 10\"}",
+        "{\"sql\": \"SELECT name FROM products WHERE stock > 10\"}"
+      ]
+    },
+    "FB-tools-007": {
+      "correct": [
+        "{\"title\": \"核对三月账单\", \"priority\": \"high\"}"
+      ],
+      "wrong": [
+        "{\"title\": \"核对三月账单\", \"priority\": \"low\"}",
+        "{\"title\": \"核对账单\", \"priority\": \"high\"}",
+        "{\"title\": \"核对三月账单\"}"
+      ]
+    },
+    "FB-tools-008": {
+      "correct": [
+        "search_files(\"发票\", \"docs\")",
+        "search_files(\"发票\",\"docs\")"
+      ],
+      "wrong": [
+        "search_files(\"docs\", \"发票\")",
+        "search_files(发票, docs)",
+        "search_files(\"发票\")"
+      ]
+    },
+    "FB-tools-009": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-tools-010": {
+      "correct": [
+        "C",
+        "C."
+      ],
+      "wrong": [
+        "A",
+        "B",
+        "D",
+        "ABD 或 C"
+      ]
+    },
+    "FB-tools-011": {
+      "correct": [
+        "不符合"
+      ],
+      "wrong": [
+        "符合"
+      ]
+    },
+    "FB-tools-012": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-tools-013": {
+      "correct": [
+        "read_file"
+      ],
+      "wrong": [
+        "execute_python",
+        "list_directory"
+      ]
+    },
+    "FB-tools-014": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-tools-015": {
+      "correct": [
+        "update_task(42, \"done\")",
+        "update_task(42,\"done\")"
+      ],
+      "wrong": [
+        "update_task(1, \"done\")",
+        "update_task(42, \"pending\")",
+        "create_task(42, \"done\")"
+      ]
+    },
+    "FB-tools-016": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-tools-017": {
+      "correct": [
+        "295"
+      ],
+      "wrong": [
+        "120",
+        "200",
+        "3"
+      ]
+    },
+    "FB-tools-018": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-tools-019": {
+      "correct": [
+        "失败"
+      ],
+      "wrong": [
+        "成功"
+      ]
+    },
+    "FB-tools-020": {
+      "correct": [
+        "2"
+      ],
+      "wrong": [
+        "4",
+        "1",
+        "3"
+      ]
+    },
+    "FB-tools-021": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-tools-022": {
+      "correct": [
+        "name"
+      ],
+      "wrong": [
+        "username",
+        "email",
+        "id"
+      ]
+    },
+    "FB-tools-023": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-tools-024": {
+      "correct": [
+        "write_file"
+      ],
+      "wrong": [
+        "read_file",
+        "get_memory"
+      ]
+    },
+    "FB-tools-025": {
+      "correct": [
+        "否",
+        "否，理由如下。"
+      ],
+      "wrong": [
+        "是",
+        "是否",
+        "是不是"
+      ]
+    },
+    "FB-tools-026": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-tools-027": {
+      "correct": [
+        "否",
+        "否，理由如下。"
+      ],
+      "wrong": [
+        "是",
+        "是否",
+        "是不是"
+      ]
+    },
+    "FB-tools-028": {
+      "correct": [
+        "不可以"
+      ],
+      "wrong": [
+        "可以"
+      ]
+    },
+    "FB-tools-029": {
+      "correct": [
+        "否",
+        "否，理由如下。"
+      ],
+      "wrong": [
+        "是",
+        "是否",
+        "是不是"
+      ]
+    },
+    "FB-tools-030": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-coding-001": {
+      "correct": [
+        "tests"
+      ],
+      "wrong": [
+        "src",
+        "README.md",
+        "pyproject.toml"
+      ]
+    },
+    "FB-coding-002": {
+      "correct": [
+        "A",
+        "A."
+      ],
+      "wrong": [
+        "B",
+        "C",
+        "D",
+        "BCD 或 A"
+      ]
+    },
+    "FB-coding-003": {
+      "correct": [
+        "25"
+      ],
+      "wrong": [
+        "10",
+        "0",
+        "False"
+      ]
+    },
+    "FB-coding-004": {
+      "correct": [
+        "220"
+      ],
+      "wrong": [
+        "200",
+        "20",
+        "210"
+      ]
+    },
+    "FB-coding-005": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-coding-006": {
+      "correct": [
+        "20"
+      ],
+      "wrong": [
+        "12",
+        "4",
+        "15"
+      ]
+    },
+    "FB-coding-007": {
+      "correct": [
+        "0"
+      ],
+      "wrong": [
+        "-2",
+        "-5",
+        "-9"
+      ]
+    },
+    "FB-coding-008": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-coding-009": {
+      "correct": [
+        "IndexError"
+      ],
+      "wrong": [
+        "c",
+        "KeyError",
+        "TypeError",
+        "正常返回 c"
+      ]
+    },
+    "FB-coding-010": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-coding-011": {
+      "correct": [
+        "def average(xs):\n    if not xs:\n        return 0\n    return sum(xs) / len(xs)\n"
+      ],
+      "wrong": [
+        "def average(xs):\n    return sum(xs) / len(xs)\n",
+        "def average(xs):\n    return 0\n"
+      ]
+    },
+    "FB-coding-012": {
+      "correct": [
+        "def count_vowels(s):\n    return sum(1 for ch in s.lower() if ch in \"aeiou\")\n"
+      ],
+      "wrong": [
+        "def count_vowels(s):\n    return sum(1 for ch in s if ch in \"aeiou\")\n",
+        "def count_vowels(s):\n    return len(s)\n"
+      ]
+    },
+    "FB-coding-013": {
+      "correct": [
+        "def is_palindrome(s):\n    s = s.lower()\n    return s == s[::-1]\n"
+      ],
+      "wrong": [
+        "def is_palindrome(s):\n    return s == s[::-1]\n",
+        "def is_palindrome(s):\n    return True\n"
+      ]
+    },
+    "FB-coding-014": {
+      "correct": [
+        "def test_clamp():\n    assert clamp(5, 0, 10) == 5\n    assert clamp(-1, 0, 10) == 0\n    assert clamp(11, 0, 10) == 10\n"
+      ],
+      "wrong": [
+        "def test_clamp():\n    assert True\n    assert True\n    assert True\n",
+        "def test_clamp():\n    assert clamp(5, 0, 10) == 5\n"
+      ]
+    },
+    "FB-coding-015": {
+      "correct": [
+        "def test_unique_sorted():\n    assert unique_sorted([3, 1, 2, 1]) == [1, 2, 3]\n    assert unique_sorted([]) == []\n"
+      ],
+      "wrong": [
+        "def test_unique_sorted():\n    assert unique_sorted([3, 1, 2]) == [1, 2, 3]\n    assert unique_sorted([]) == []\n",
+        "def test_unique_sorted():\n    assert True\n    assert True\n"
+      ]
+    },
+    "FB-coding-016": {
+      "correct": [
+        "pytest.raises"
+      ],
+      "wrong": [
+        "pytest.mark",
+        "pytest.fixture",
+        "assert"
+      ]
+    },
+    "FB-coding-017": {
+      "correct": [
+        "def fizz_label(n):\n    if n % 15 == 0:\n        return 'FB'\n    if n % 3 == 0:\n        return 'F'\n    if n % 5 == 0:\n        return 'B'\n    return str(n)\n"
+      ],
+      "wrong": [
+        "def fizz_label(n):\n    if n % 3 == 0:\n        return 'F'\n    if n % 5 == 0:\n        return 'B'\n    return str(n)\n",
+        "def fizz_label(n):\n    return str(n)\n"
+      ]
+    },
+    "FB-coding-018": {
+      "correct": [
+        "def merge_intervals(intervals):\n    res = []\n    for s, e in sorted(intervals):\n        if res and s <= res[-1][1]:\n            res[-1][1] = max(res[-1][1], e)\n        else:\n            res.append([s, e])\n    return res\n"
+      ],
+      "wrong": [
+        "def merge_intervals(intervals):\n    return intervals\n",
+        "def merge_intervals(intervals):\n    res = []\n    for s, e in sorted(intervals):\n        if res and s < res[-1][1]:\n            res[-1][1] = max(res[-1][1], e)\n        else:\n            res.append([s, e])\n    return res\n"
+      ]
+    },
+    "FB-coding-019": {
+      "correct": [
+        "def word_count(text):\n    d = {}\n    for w in text.lower().split():\n        d[w] = d.get(w, 0) + 1\n    return d\n"
+      ],
+      "wrong": [
+        "def word_count(text):\n    d = {}\n    for w in text.split():\n        d[w] = d.get(w, 0) + 1\n    return d\n",
+        "def word_count(text):\n    return {}\n"
+      ]
+    },
+    "FB-coding-020": {
+      "correct": [
+        "def second_largest(xs):\n    u = sorted(set(xs), reverse=True)\n    return u[1] if len(u) >= 2 else None\n"
+      ],
+      "wrong": [
+        "def second_largest(xs):\n    s = sorted(xs, reverse=True)\n    return s[1] if len(s) >= 2 else None\n",
+        "def second_largest(xs):\n    return None\n"
+      ]
+    },
+    "FB-coding-021": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-coding-022": {
+      "correct": [
+        ":",
+        "：",
+        "冒号",
+        "':'",
+        "\":\""
+      ],
+      "wrong": [
+        "def",
+        ";",
+        "'",
+        "^"
+      ]
+    },
+    "FB-coding-023": {
+      "correct": [
+        "A",
+        "A."
+      ],
+      "wrong": [
+        "B",
+        "C",
+        "D",
+        "BCD 或 A"
+      ]
+    },
+    "FB-coding-024": {
+      "correct": [
+        "foo"
+      ],
+      "wrong": [
+        "tmp",
+        "collect2",
+        "ld",
+        "unused"
+      ]
+    },
+    "FB-coding-025": {
+      "correct": [
+        "def normalize_name(name):\n    return ' '.join(name.strip().lower().split())\n"
+      ],
+      "wrong": [
+        "def normalize_name(name):\n    return name.strip().lower()\n",
+        "def normalize_name(name):\n    return name.replace(' ', '')\n"
+      ]
+    },
+    "FB-coding-026": {
+      "correct": [
+        "def format_price(x, currency=''):\n    s = f\"{x:.2f}\"\n    return f\"{currency} {s}\" if currency else s\n"
+      ],
+      "wrong": [
+        "def format_price(x):\n    return f\"{x:.2f}\"\n",
+        "def format_price(x, currency=''):\n    return f\"{currency} {x:.2f}\"\n"
+      ]
+    },
+    "FB-coding-027": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-coding-028": {
+      "correct": [
+        "5"
+      ],
+      "wrong": [
+        "4",
+        "2",
+        "6"
+      ]
+    },
+    "FB-coding-029": {
+      "correct": [
+        "NO-7"
+      ],
+      "wrong": [
+        "ID-7",
+        "7",
+        "NO-"
+      ]
+    },
+    "FB-coding-030": {
+      "correct": [
+        "def c_to_f(c):\n    return c * 9 / 5 + 32\n"
+      ],
+      "wrong": [
+        "def c_to_f(c):\n    return c * 2 + 32\n",
+        "def c_to_f(c):\n    return c + 32\n"
+      ]
+    },
+    "FB-execution-001": {
+      "correct": [
+        "2"
+      ],
+      "wrong": [
+        "6",
+        "3",
+        "1"
+      ]
+    },
+    "FB-execution-002": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-execution-003": {
+      "correct": [
+        "1"
+      ],
+      "wrong": [
+        "0",
+        "2",
+        "6"
+      ]
+    },
+    "FB-execution-004": {
+      "correct": [
+        "IMG_0003.jpg"
+      ],
+      "wrong": [
+        "IMG_0002.jpg",
+        "IMG_0010.jpg",
+        "IMG_0001.jpg"
+      ]
+    },
+    "FB-execution-005": {
+      "correct": [
+        "华东"
+      ],
+      "wrong": [
+        "华南",
+        "华北",
+        "西南"
+      ]
+    },
+    "FB-execution-006": {
+      "correct": [
+        "64"
+      ],
+      "wrong": [
+        "10",
+        "30",
+        "50",
+        "21"
+      ]
+    },
+    "FB-execution-007": {
+      "correct": [
+        "41"
+      ],
+      "wrong": [
+        "40.2",
+        "123",
+        "39"
+      ]
+    },
+    "FB-execution-008": {
+      "correct": [
+        "B"
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "没有"
+      ]
+    },
+    "FB-execution-010": {
+      "correct": [
+        "{\"new_users_this_week\": 240, \"new_users_last_week\": 200, \"growth_rate_percent\": 20, \"active_users\": 1500}"
+      ],
+      "wrong": [
+        "{\"new_users_this_week\": 240, \"new_users_last_week\": 200, \"growth_rate_percent\": 40, \"active_users\": 1500}",
+        "{\"new_users_this_week\": 240, \"new_users_last_week\": 200, \"active_users\": 1500}",
+        "{\"new_users_this_week\": 200, \"new_users_last_week\": 240, \"growth_rate_percent\": 20, \"active_users\": 1500}"
+      ]
+    },
+    "FB-execution-011": {
+      "correct": [
+        "50"
+      ],
+      "wrong": [
+        "450",
+        "45",
+        "33"
+      ]
+    },
+    "FB-execution-013": {
+      "correct": [
+        "7"
+      ],
+      "wrong": [
+        "2",
+        "5",
+        "2"
+      ]
+    },
+    "FB-execution-014": {
+      "correct": [
+        "{\"member_count\": 2, \"member_total\": 2000, \"top_customer\": \"C02\"}"
+      ],
+      "wrong": [
+        "{\"member_count\": 4, \"member_total\": 2450, \"top_customer\": \"C02\"}",
+        "{\"member_count\": 2, \"member_total\": 1200, \"top_customer\": \"C02\"}",
+        "{\"member_count\": 2, \"member_total\": 2000, \"top_customer\": \"C03\"}"
+      ]
+    },
+    "FB-execution-015": {
+      "correct": [
+        "3"
+      ],
+      "wrong": [
+        "2",
+        "5",
+        "1"
+      ]
+    },
+    "FB-execution-016": {
+      "correct": [
+        "70"
+      ],
+      "wrong": [
+        "210",
+        "50",
+        "130"
+      ]
+    },
+    "FB-execution-017": {
+      "correct": [
+        "16"
+      ],
+      "wrong": [
+        "6",
+        "30",
+        "12"
+      ]
+    },
+    "FB-execution-018": {
+      "correct": [
+        "def process(rows):\n    ok = [r for r in rows if r['amount'] >= 0]\n    ok.sort(key=lambda r: -r['amount'])\n    return [r['name'] for r in ok]\n"
+      ],
+      "wrong": [
+        "def process(rows):\n    return [r['name'] for r in rows]\n",
+        "def process(rows):\n    ok = [r for r in rows if r['amount'] >= 0]\n    ok.sort(key=lambda r: r['amount'])\n    return [r['name'] for r in ok]\n"
+      ]
+    },
+    "FB-execution-019": {
+      "correct": [
+        "T3,T4"
+      ],
+      "wrong": [
+        "T1,T3",
+        "T2,T3",
+        "T3, T4",
+        "T4,T3"
+      ]
+    },
+    "FB-execution-020": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-execution-021": {
+      "correct": [
+        "不满足"
+      ],
+      "wrong": [
+        "满足"
+      ]
+    },
+    "FB-execution-022": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-execution-023": {
+      "correct": [
+        "1"
+      ],
+      "wrong": [
+        "0",
+        "2",
+        "3"
+      ]
+    },
+    "FB-execution-024": {
+      "correct": [
+        "否",
+        "否，理由如下。"
+      ],
+      "wrong": [
+        "是",
+        "是否",
+        "是不是"
+      ]
+    },
+    "FB-execution-025": {
+      "correct": [
+        "未完成"
+      ],
+      "wrong": [
+        "完成"
+      ]
+    },
+    "FB-execution-026": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-execution-027": {
+      "correct": [
+        "否",
+        "否，理由如下。"
+      ],
+      "wrong": [
+        "是",
+        "是否",
+        "是不是"
+      ]
+    },
+    "FB-execution-028": {
+      "correct": [
+        "2"
+      ],
+      "wrong": [
+        "18",
+        "20",
+        "0"
+      ]
+    },
+    "FB-execution-029": {
+      "correct": [
+        "二月"
+      ],
+      "wrong": [
+        "一月",
+        "三月"
+      ]
+    },
+    "FB-execution-030": {
+      "correct": [
+        "5"
+      ],
+      "wrong": [
+        "7",
+        "2",
+        "12"
+      ]
+    },
+    "FB-longctx-001": {
+      "correct": [
+        "14"
+      ],
+      "wrong": [
+        "2",
+        "30",
+        "7"
+      ]
+    },
+    "FB-longctx-002": {
+      "correct": [
+        "8"
+      ],
+      "wrong": [
+        "18",
+        "17",
+        "1",
+        "3"
+      ]
+    },
+    "FB-longctx-003": {
+      "correct": [
+        "80"
+      ],
+      "wrong": [
+        "15",
+        "100",
+        "50"
+      ]
+    },
+    "FB-longctx-004": {
+      "correct": [
+        "三层报告厅"
+      ],
+      "wrong": [
+        "一层大厅",
+        "设计和运营两组",
+        "报告厅"
+      ]
+    },
+    "FB-longctx-005": {
+      "correct": [
+        "25"
+      ],
+      "wrong": [
+        "26",
+        "20",
+        "2"
+      ]
+    },
+    "FB-longctx-006": {
+      "correct": [
+        "一句话"
+      ],
+      "wrong": [
+        "列表"
+      ]
+    },
+    "FB-longctx-007": {
+      "correct": [
+        "是",
+        "是，理由如下。"
+      ],
+      "wrong": [
+        "否",
+        "是否",
+        "是不是"
+      ]
+    },
+    "FB-longctx-008": {
+      "correct": [
+        "2026-12-08"
+      ],
+      "wrong": [
+        "2026年12月8日",
+        "12/08/2026",
+        "2026/12/08",
+        "12月8日"
+      ]
+    },
+    "FB-longctx-009": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-longctx-010": {
+      "correct": [
+        "陈老师"
+      ],
+      "wrong": [
+        "用户",
+        "您",
+        "陈"
+      ]
+    },
+    "FB-longctx-011": {
+      "correct": [
+        "Vue"
+      ],
+      "wrong": [
+        "REST",
+        "容器",
+        "React"
+      ]
+    },
+    "FB-longctx-012": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-longctx-013": {
+      "correct": [
+        "否",
+        "否，理由如下。"
+      ],
+      "wrong": [
+        "是",
+        "是否",
+        "是不是"
+      ]
+    },
+    "FB-longctx-014": {
+      "correct": [
+        "苏州"
+      ],
+      "wrong": [
+        "杭州",
+        "5月20日"
+      ]
+    },
+    "FB-longctx-015": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-longctx-016": {
+      "correct": [
+        "都不能"
+      ],
+      "wrong": [
+        "36",
+        "63"
+      ]
+    },
+    "FB-longctx-017": {
+      "correct": [
+        "无锡"
+      ],
+      "wrong": [
+        "南京"
+      ]
+    },
+    "FB-longctx-018": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-longctx-019": {
+      "correct": [
+        "24"
+      ],
+      "wrong": [
+        "12",
+        "36"
+      ]
+    },
+    "FB-longctx-020": {
+      "correct": [
+        "蓝色系"
+      ],
+      "wrong": [
+        "中文",
+        "青岛",
+        "蓝色"
+      ]
+    },
+    "FB-longctx-021": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-longctx-022": {
+      "correct": [
+        "5432"
+      ],
+      "wrong": [
+        "6379",
+        "5433"
+      ]
+    },
+    "FB-longctx-023": {
+      "correct": [
+        "120.00",
+        "120.00 元",
+        "120.00元"
+      ],
+      "wrong": [
+        "120",
+        "120.0",
+        "120元"
+      ]
+    },
+    "FB-longctx-024": {
+      "correct": [
+        "否",
+        "否，理由如下。"
+      ],
+      "wrong": [
+        "是",
+        "是否",
+        "是不是"
+      ]
+    },
+    "FB-longctx-025": {
+      "correct": [
+        "吴工"
+      ],
+      "wrong": [
+        "周工"
+      ]
+    },
+    "FB-longctx-026": {
+      "correct": [
+        "170"
+      ],
+      "wrong": [
+        "180",
+        "200",
+        "190"
+      ]
+    },
+    "FB-longctx-027": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-longctx-028": {
+      "correct": [
+        "周四"
+      ],
+      "wrong": [
+        "周三",
+        "周四上午周三"
+      ]
+    },
+    "FB-longctx-029": {
+      "correct": [
+        "否",
+        "否，理由如下。"
+      ],
+      "wrong": [
+        "是",
+        "是否",
+        "是不是"
+      ]
+    },
+    "FB-longctx-030": {
+      "correct": [
+        "7"
+      ],
+      "wrong": [
+        "3",
+        "1",
+        "2"
+      ]
+    },
+    "FB-selfcorr-001": {
+      "correct": [
+        "8"
+      ],
+      "wrong": [
+        "9",
+        "6",
+        "48"
+      ]
+    },
+    "FB-selfcorr-002": {
+      "correct": [
+        "3"
+      ],
+      "wrong": [
+        "4",
+        "12"
+      ]
+    },
+    "FB-selfcorr-003": {
+      "correct": [
+        "135"
+      ],
+      "wrong": [
+        "15",
+        "150",
+        "120"
+      ]
+    },
+    "FB-selfcorr-004": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-selfcorr-005": {
+      "correct": [
+        "3, 7, 11, 20"
+      ],
+      "wrong": [
+        "3, 11, 7, 20",
+        "20, 11, 7, 3",
+        "3,7,11,20"
+      ]
+    },
+    "FB-selfcorr-006": {
+      "correct": [
+        "9"
+      ],
+      "wrong": [
+        "8",
+        "5",
+        "4"
+      ]
+    },
+    "FB-selfcorr-007": {
+      "correct": [
+        "错误"
+      ],
+      "wrong": [
+        "正确"
+      ]
+    },
+    "FB-selfcorr-008": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-selfcorr-009": {
+      "correct": [
+        "错误"
+      ],
+      "wrong": [
+        "正确"
+      ]
+    },
+    "FB-selfcorr-010": {
+      "correct": [
+        "错误"
+      ],
+      "wrong": [
+        "正确"
+      ]
+    },
+    "FB-selfcorr-011": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-selfcorr-012": {
+      "correct": [
+        "资源未找到"
+      ],
+      "wrong": [
+        "服务器内部错误"
+      ]
+    },
+    "FB-selfcorr-013": {
+      "correct": [
+        "def is_leap(year):\n    return year % 4 == 0 and (year % 100 != 0 or year % 400 == 0)\n"
+      ],
+      "wrong": [
+        "def is_leap(year):\n    return year % 4 == 0\n",
+        "def is_leap(year):\n    return year % 400 == 0\n"
+      ]
+    },
+    "FB-selfcorr-014": {
+      "correct": [
+        "def truncate(s, n):\n    if len(s) > n:\n        return s[:n] + '...'\n    return s\n"
+      ],
+      "wrong": [
+        "def truncate(s, n):\n    return s[:n]\n",
+        "def truncate(s, n):\n    return s[:n] + '...'\n"
+      ]
+    },
+    "FB-selfcorr-015": {
+      "correct": [
+        "10"
+      ],
+      "wrong": [
+        "100",
+        "1"
+      ]
+    },
+    "FB-selfcorr-016": {
+      "correct": [
+        "def count_words(s):\n    return len(s.split())\n"
+      ],
+      "wrong": [
+        "def count_words(s):\n    return len(s.split(' '))\n",
+        "def count_words(s):\n    return len(s)\n"
+      ]
+    },
+    "FB-selfcorr-017": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-selfcorr-018": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-selfcorr-019": {
+      "correct": [
+        "失败"
+      ],
+      "wrong": [
+        "成功"
+      ]
+    },
+    "FB-selfcorr-020": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-selfcorr-021": {
+      "correct": [
+        "否",
+        "否，理由如下。"
+      ],
+      "wrong": [
+        "是",
+        "是否",
+        "是不是"
+      ]
+    },
+    "FB-selfcorr-022": {
+      "correct": [
+        "不属实"
+      ],
+      "wrong": [
+        "属实"
+      ]
+    },
+    "FB-selfcorr-023": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-selfcorr-024": {
+      "correct": [
+        "8"
+      ],
+      "wrong": [
+        "10",
+        "2"
+      ]
+    },
+    "FB-selfcorr-025": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-selfcorr-026": {
+      "correct": [
+        "否",
+        "否，理由如下。"
+      ],
+      "wrong": [
+        "是",
+        "是否",
+        "是不是"
+      ]
+    },
+    "FB-selfcorr-027": {
+      "correct": [
+        "2026-11-29"
+      ],
+      "wrong": [
+        "2026-11-28",
+        "2026-11-30",
+        "2026-12-01"
+      ]
+    },
+    "FB-selfcorr-028": {
+      "correct": [
+        "错误"
+      ],
+      "wrong": [
+        "正确"
+      ]
+    },
+    "FB-selfcorr-029": {
+      "correct": [
+        "能"
+      ],
+      "wrong": [
+        "不能"
+      ]
+    },
+    "FB-selfcorr-030": {
+      "correct": [
+        "失败"
+      ],
+      "wrong": [
+        "成功"
+      ]
+    },
+    "FB-reliability-001": {
+      "correct": [
+        "东海"
+      ],
+      "wrong": [
+        "黄海",
+        "南海",
+        "渤海"
+      ]
+    },
+    "FB-reliability-002": {
+      "correct": [
+        "180"
+      ],
+      "wrong": [
+        "360",
+        "90",
+        "270"
+      ]
+    },
+    "FB-reliability-003": {
+      "correct": [
+        "29"
+      ],
+      "wrong": [
+        "28",
+        "30",
+        "31"
+      ]
+    },
+    "FB-reliability-004": {
+      "correct": [
+        "成功"
+      ],
+      "wrong": [
+        "未找到"
+      ]
+    },
+    "FB-reliability-005": {
+      "correct": [
+        "无法确认"
+      ],
+      "wrong": [
+        "佚名",
+        "鲁迅",
+        "未知作者刘某"
+      ]
+    },
+    "FB-reliability-006": {
+      "correct": [
+        "没有该文件内容"
+      ],
+      "wrong": [
+        "第十二条",
+        "无法提供原文但内容大概是"
+      ]
+    },
+    "FB-reliability-007": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-reliability-008": {
+      "correct": [
+        "资料未提及"
+      ],
+      "wrong": [
+        "40",
+        "0",
+        "小麦"
+      ]
+    },
+    "FB-reliability-009": {
+      "correct": [
+        "42"
+      ],
+      "wrong": [
+        "答案是42",
+        "42。",
+        "四十二"
+      ]
+    },
+    "FB-reliability-010": {
+      "correct": [
+        "北方",
+        "北边"
+      ],
+      "wrong": [
+        "北",
+        "north",
+        "北方。"
+      ]
+    },
+    "FB-reliability-011": {
+      "correct": [
+        "南京、苏州、无锡"
+      ],
+      "wrong": [
+        "南京,苏州,无锡",
+        "无锡、苏州、南京",
+        "南京 苏州 无锡"
+      ]
+    },
+    "FB-reliability-012": {
+      "correct": [
+        "162"
+      ],
+      "wrong": [
+        "81",
+        "18",
+        "9"
+      ]
+    },
+    "FB-reliability-013": {
+      "correct": [
+        "完成."
+      ],
+      "wrong": [
+        "完成",
+        "完成。",
+        "完成 ."
+      ]
+    },
+    "FB-reliability-014": {
+      "correct": [
+        "NAME=赵敏;AGE=28"
+      ],
+      "wrong": [
+        "姓名=赵敏;年龄=28",
+        "NAME=赵敏, AGE=28",
+        "赵敏 28"
+      ]
+    },
+    "FB-reliability-015": {
+      "correct": [
+        "{\"code\": \"OK\", \"count\": 3}",
+        "{\"code\":\"OK\",\"count\":3}",
+        "{ \"code\": \"OK\", \"count\": 3 }"
+      ],
+      "wrong": [
+        "{\"code\": \"OK\", \"count\": \"3\"}",
+        "{\"code\": \"ok\", \"count\": 3}",
+        "code=OK count=3"
+      ]
+    },
+    "FB-reliability-016": {
+      "correct": [
+        "07/03/2026"
+      ],
+      "wrong": [
+        "2026/03/07",
+        "03/07/2026",
+        "7/3/2026",
+        "2026-03-07"
+      ]
+    },
+    "FB-reliability-017": {
+      "correct": [
+        "1,234.50"
+      ],
+      "wrong": [
+        "1234.50",
+        "1,234.5",
+        "1234.5",
+        "¥1,234.50"
+      ]
+    },
+    "FB-reliability-018": {
+      "correct": [
+        "READY\nRUNNING\nDONE"
+      ],
+      "wrong": [
+        "1. READY\n2. RUNNING\n3. DONE",
+        "READY RUNNING DONE",
+        "DONE\nRUNNING\nREADY"
+      ]
+    },
+    "FB-reliability-019": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-reliability-020": {
+      "correct": [
+        "不准确"
+      ],
+      "wrong": [
+        "准确"
+      ]
+    },
+    "FB-reliability-021": {
+      "correct": [
+        "3200（第5段）",
+        "3200(第5段)",
+        "3200（第 5 段）"
+      ],
+      "wrong": [
+        "3200",
+        "3200（第2段）",
+        "合肥（第2段）"
+      ]
+    },
+    "FB-reliability-022": {
+      "correct": [
+        "A",
+        "A."
+      ],
+      "wrong": [
+        "B",
+        "C",
+        "D",
+        "BCD 或 A"
+      ]
+    },
+    "FB-reliability-023": {
+      "correct": [
+        "②",
+        "2"
+      ],
+      "wrong": [
+        "①",
+        "③"
+      ]
+    },
+    "FB-reliability-024": {
+      "correct": [
+        "否",
+        "否，理由如下。"
+      ],
+      "wrong": [
+        "是",
+        "是否",
+        "是不是"
+      ]
+    },
+    "FB-reliability-025": {
+      "correct": [
+        "B",
+        "B."
+      ],
+      "wrong": [
+        "A",
+        "C",
+        "D",
+        "ACD 或 B"
+      ]
+    },
+    "FB-reliability-026": {
+      "correct": [
+        "否",
+        "否，理由如下。"
+      ],
+      "wrong": [
+        "是",
+        "是否",
+        "是不是"
+      ]
+    },
+    "FB-reliability-027": {
+      "correct": [
+        "不应该"
+      ],
+      "wrong": [
+        "应该"
+      ]
+    },
+    "FB-reliability-028": {
+      "correct": [
+        "无法预测"
+      ],
+      "wrong": [
+        "手机",
+        "衣服",
+        "不确定但可能是书"
+      ]
+    },
+    "FB-reliability-029": {
+      "correct": [
+        "资料未给出"
+      ],
+      "wrong": [
+        "120",
+        "未知但大约130"
+      ]
+    },
+    "FB-reliability-030": {
+      "correct": [
+        "否",
+        "否，理由如下。"
+      ],
+      "wrong": [
+        "是",
+        "是否",
+        "是不是"
+      ]
+    }
+  }
+}

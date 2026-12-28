@@ -32,3 +32,11 @@ python3 -m unittest discover -s tests -v
 ## 注册表元数据复核
 
 重新抓取记录见 `evidence/hf-snapshots/*.refetch-20261229.json`（仅元数据，未下载权重）。
+
+## full300
+
+```bash
+python3 benchmarks/full300/sources/build_full300.py
+python3 benchmarks/full300/validate_full300.py
+python3 -m unittest discover -s tests -v
+```

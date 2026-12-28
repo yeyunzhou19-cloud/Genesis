@@ -17,3 +17,7 @@
 ## 目录
 
 见各子目录 README / 文件；入口文档：PROGRESS.md、HANDOFF.md、DECISIONS.md、REPRODUCE.md。
+
+## full300
+
+`benchmarks/full300/full300.json`：300 道原创完整评测题，10 域各 30 道，285 道可机评。尚未对任何候选模型运行。说明见 `benchmarks/full300/README.md`。
