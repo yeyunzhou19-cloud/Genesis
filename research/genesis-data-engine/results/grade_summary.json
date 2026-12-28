@@ -1,0 +1,1123 @@
+{
+ "engine": "genesis-data-engine-v0.1",
+ "grades_definition": {
+  "S": "answer and key steps independently verified",
+  "A": "answer verified, explanation professionally reviewed",
+  "B": "answer verified, explanation cannot be fully checked; final-answer training only",
+  "C": "multi-teacher agreement without independent verification; pending review",
+  "D": "disputed or insufficient; quarantine",
+  "F": "confirmed wrong; exclude or keep as correction samples"
+ },
+ "layer3_reference_recomputation": {
+  "round2_train": {
+   "rows": 1000,
+   "stored_reference_matches_recomputation": 1000,
+   "sha256": "341715f2a7b5290507ede4f792d7c93cc5450a779dfc49bab91a4074098da3eb"
+  },
+  "round2_validation": {
+   "rows": 150,
+   "stored_reference_matches_recomputation": 150,
+   "sha256": "bb6a9f23ac5de1159d98e6b810942202662231e5dee71213af9b1df1430f0abf"
+  },
+  "round2_test": {
+   "rows": 1080,
+   "stored_reference_matches_recomputation": 1080,
+   "sha256": "79e648b2b3bef5e0e55c750d36328a5e6a7382f23e47760c24b0da8fd2bca8d7"
+  },
+  "round4_hidden_test": {
+   "rows": 600,
+   "stored_reference_matches_recomputation": 600,
+   "sha256": "54382269a4f62c089fc9c2063c8cc0d2aa938d6dcae9eb62d9ec0fe7464b126b"
+  }
+ },
+ "layer3_domain_coverage": {
+  "math (Genesis templates)": "implemented: independent recomputation from the question text",
+  "code output prediction (Genesis templates)": "implemented: restricted AST interpreter, no exec",
+  "logic ordering (Genesis templates)": "implemented: chain / height ordering solver",
+  "instruction list reverse/sort (Genesis templates)": "implemented",
+  "programming with unit tests": "not_implemented: hook only (compile, run, unit tests in a sandbox)",
+  "general logic / constraint solving": "not_implemented: hook only",
+  "SQL": "not_implemented: hook only (execute in an isolated database)",
+  "tool calls": "not_implemented: hook only (controlled environment)",
+  "JSON schema": "not_implemented: hook only",
+  "fact knowledge": "not_implemented: hook only (authoritative source cross-check)",
+  "task planning": "not_implemented: hook only (simulated execution and acceptance)"
+ },
+ "layer2_teacher_agreement": {
+  "teachers": [
+   "teacher_qwen3_0.6b_train",
+   "teacher_qwen2.5_0.5b_train",
+   "teacher_smollm2_360m_train"
+  ],
+  "questions": 1000,
+  "questions_all_teachers_agree": 319,
+  "questions_at_least_two_agree": 762,
+  "questions_at_least_two_agree_on_wrong_answer": 107,
+  "questions_all_agree_on_wrong_answer": 19,
+  "note": "Agreement between teachers is recorded but never treated as proof of correctness."
+ },
+ "layer6_not_yet_checkable": {
+  "semantic_near_duplicates": "not_yet_checkable: only character-shingle similarity is implemented; paraphrase detection needs an embedding model",
+  "stale_knowledge": "not_yet_checkable: the current Genesis tasks are synthetic and timeless; needs dated sources for factual data",
+  "near_overlap_with_eval_by_meaning": "not_yet_checkable: only exact and character-shingle overlap are checked"
+ },
+ "datasets": {
+  "round2_group_A": {
+   "path": "genesis-core-selection/round2/datasets/groups/group_A.jsonl",
+   "sha256": "eecd727ae5084fd33758eb3fd7104acfcf12c30b3341f150d1a41a03ebd04252",
+   "rows": 1000,
+   "questions": 1000,
+   "grades": {
+    "S": 0,
+    "A": 0,
+    "B": 1000,
+    "C": 0,
+    "D": 0,
+    "F": 0
+   },
+   "grades_by_task": {
+    "code_output": {
+     "S": 0,
+     "A": 0,
+     "B": 200,
+     "C": 0,
+     "D": 0,
+     "F": 0
+    },
+    "instruction_format": {
+     "S": 0,
+     "A": 0,
+     "B": 200,
+     "C": 0,
+     "D": 0,
+     "F": 0
+    },
+    "logic_ordering": {
+     "S": 0,
+     "A": 0,
+     "B": 200,
+     "C": 0,
+     "D": 0,
+     "F": 0
+    },
+    "math_word_add": {
+     "S": 0,
+     "A": 0,
+     "B": 200,
+     "C": 0,
+     "D": 0,
+     "F": 0
+    },
+    "math_word_mul": {
+     "S": 0,
+     "A": 0,
+     "B": 200,
+     "C": 0,
+     "D": 0,
+     "F": 0
+    }
+   },
+   "grades_by_source": {
+    "program_reference_answer": {
+     "S": 0,
+     "A": 0,
+     "B": 1000,
+     "C": 0,
+     "D": 0,
+     "F": 0
+    }
+   },
+   "layer1_source_classes": {
+    "program_generated_verifiable": 1000
+   },
+   "layer3_answer_status": {
+    "correct": 1000
+   },
+   "layer4_step_status": {
+    "no_reasoning_answer_only": 1000
+   },
+   "layer6_flags": {
+    "train_eval_near_overlap_rows": 336,
+    "near_duplicate_question_rows": 27
+   },
+   "layer6_distinct_question_templates": 10,
+   "layer6_top_templates": [
+    {
+     "template": "W has N W. W gives W N more W. how many W does W W now?",
+     "rows": 200
+    },
+    {
+     "template": "there are N W and each box holds N W. how many W are there in total?",
+     "rows": 200
+    },
+    {
+     "template": "W is taller than W. W is taller than W. who is the shortest?",
+     "rows": 109
+    }
+   ],
+   "highest_quality_pool_rows": 0,
+   "historical_verification_vs_new_grade": {}
+  },
+  "round2_group_B": {
+   "path": "genesis-core-selection/round2/datasets/groups/group_B.jsonl",
+   "sha256": "be99a3db3cbc5a61466f1eb84905a336847f2f37ead0c2966daf16bc2a4740af",
+   "rows": 1000,
+   "questions": 1000,
+   "grades": {
+    "S": 167,
+    "A": 0,
+    "B": 600,
+    "C": 0,
+    "D": 0,
+    "F": 233
+   },
+   "grades_by_task": {
+    "code_output": {
+     "S": 0,
+     "A": 0,
+     "B": 156,
+     "C": 0,
+     "D": 0,
+     "F": 44
+    },
+    "instruction_format": {
+     "S": 0,
+     "A": 0,
+     "B": 80,
+     "C": 0,
+     "D": 0,
+     "F": 120
+    },
+    "logic_ordering": {
+     "S": 0,
+     "A": 0,
+     "B": 143,
+     "C": 0,
+     "D": 0,
+     "F": 57
+    },
+    "math_word_add": {
+     "S": 135,
+     "A": 0,
+     "B": 54,
+     "C": 0,
+     "D": 0,
+     "F": 11
+    },
+    "math_word_mul": {
+     "S": 32,
+     "A": 0,
+     "B": 167,
+     "C": 0,
+     "D": 0,
+     "F": 1
+    }
+   },
+   "grades_by_source": {
+    "Qwen/Qwen3-0.6B": {
+     "S": 167,
+     "A": 0,
+     "B": 600,
+     "C": 0,
+     "D": 0,
+     "F": 233
+    }
+   },
+   "layer1_source_classes": {
+    "model_generated": 1000
+   },
+   "layer3_answer_status": {
+    "correct": 767,
+    "wrong": 233
+   },
+   "layer4_step_status": {
+    "no_reasoning_answer_only": 827,
+    "all_steps_checked": 167,
+    "wrong_step": 4,
+    "contradicts_verified_result": 2
+   },
+   "layer6_flags": {
+    "wrong_or_unverified_teacher_rows": 233,
+    "rows_with_wrong_equation": 4,
+    "train_eval_near_overlap_rows": 336,
+    "near_duplicate_question_rows": 27
+   },
+   "layer6_distinct_question_templates": 10,
+   "layer6_top_templates": [
+    {
+     "template": "W has N W. W gives W N more W. how many W does W W now?",
+     "rows": 200
+    },
+    {
+     "template": "there are N W and each box holds N W. how many W are there in total?",
+     "rows": 200
+    },
+    {
+     "template": "W is taller than W. W is taller than W. who is the shortest?",
+     "rows": 109
+    }
+   ],
+   "highest_quality_pool_rows": 167,
+   "historical_verification_vs_new_grade": {
+    "correct -> B": 600,
+    "correct -> S": 167,
+    "wrong -> F": 233
+   }
+  },
+  "round2_group_C": {
+   "path": "genesis-core-selection/round2/datasets/groups/group_C.jsonl",
+   "sha256": "17a9939a16691f06fddcd552f1bda6bd2cdabf6d17fd3881d57eee3f431010e6",
+   "rows": 1000,
+   "questions": 1000,
+   "grades": {
+    "S": 210,
+    "A": 0,
+    "B": 557,
+    "C": 0,
+    "D": 0,
+    "F": 233
+   },
+   "grades_by_task": {
+    "code_output": {
+     "S": 0,
+     "A": 0,
+     "B": 156,
+     "C": 0,
+     "D": 0,
+     "F": 44
+    },
+    "instruction_format": {
+     "S": 0,
+     "A": 0,
+     "B": 80,
+     "C": 0,
+     "D": 0,
+     "F": 120
+    },
+    "logic_ordering": {
+     "S": 0,
+     "A": 0,
+     "B": 143,
+     "C": 0,
+     "D": 0,
+     "F": 57
+    },
+    "math_word_add": {
+     "S": 142,
+     "A": 0,
+     "B": 47,
+     "C": 0,
+     "D": 0,
+     "F": 11
+    },
+    "math_word_mul": {
+     "S": 68,
+     "A": 0,
+     "B": 131,
+     "C": 0,
+     "D": 0,
+     "F": 1
+    }
+   },
+   "grades_by_source": {
+    "Qwen/Qwen3-0.6B": {
+     "S": 210,
+     "A": 0,
+     "B": 557,
+     "C": 0,
+     "D": 0,
+     "F": 233
+    }
+   },
+   "layer1_source_classes": {
+    "model_generated": 1000
+   },
+   "layer3_answer_status": {
+    "correct": 767,
+    "wrong": 233
+   },
+   "layer4_step_status": {
+    "all_steps_checked": 210,
+    "partly_or_fully_unchecked": 40,
+    "no_reasoning_answer_only": 742,
+    "wrong_step": 6,
+    "contradicts_verified_result": 2
+   },
+   "layer6_flags": {
+    "wrong_or_unverified_teacher_rows": 233,
+    "rows_with_wrong_equation": 6,
+    "train_eval_near_overlap_rows": 336,
+    "near_duplicate_question_rows": 27
+   },
+   "layer6_distinct_question_templates": 10,
+   "layer6_top_templates": [
+    {
+     "template": "W has N W. W gives W N more W. how many W does W W now?",
+     "rows": 200
+    },
+    {
+     "template": "there are N W and each box holds N W. how many W are there in total?",
+     "rows": 200
+    },
+    {
+     "template": "W is taller than W. W is taller than W. who is the shortest?",
+     "rows": 109
+    }
+   ],
+   "highest_quality_pool_rows": 210,
+   "historical_verification_vs_new_grade": {
+    "correct -> B": 557,
+    "correct -> S": 210,
+    "wrong -> F": 233
+   }
+  },
+  "round2_group_D": {
+   "path": "genesis-core-selection/round2/datasets/groups/group_D.jsonl",
+   "sha256": "06e375bf0c82d678b8c0dbfacf2feb961106c542b157bb45d0f5d78a12bf6647",
+   "rows": 2000,
+   "questions": 1000,
+   "grades": {
+    "S": 399,
+    "A": 0,
+    "B": 1002,
+    "C": 0,
+    "D": 3,
+    "F": 596
+   },
+   "grades_by_task": {
+    "code_output": {
+     "S": 0,
+     "A": 0,
+     "B": 231,
+     "C": 0,
+     "D": 3,
+     "F": 166
+    },
+    "instruction_format": {
+     "S": 0,
+     "A": 0,
+     "B": 161,
+     "C": 0,
+     "D": 0,
+     "F": 239
+    },
+    "logic_ordering": {
+     "S": 0,
+     "A": 0,
+     "B": 232,
+     "C": 0,
+     "D": 0,
+     "F": 168
+    },
+    "math_word_add": {
+     "S": 329,
+     "A": 0,
+     "B": 51,
+     "C": 0,
+     "D": 0,
+     "F": 20
+    },
+    "math_word_mul": {
+     "S": 70,
+     "A": 0,
+     "B": 327,
+     "C": 0,
+     "D": 0,
+     "F": 3
+    }
+   },
+   "grades_by_source": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "S": 189,
+     "A": 0,
+     "B": 445,
+     "C": 0,
+     "D": 3,
+     "F": 363
+    },
+    "Qwen/Qwen3-0.6B": {
+     "S": 210,
+     "A": 0,
+     "B": 557,
+     "C": 0,
+     "D": 0,
+     "F": 233
+    }
+   },
+   "layer1_source_classes": {
+    "model_generated": 2000
+   },
+   "layer3_answer_status": {
+    "correct": 1401,
+    "wrong": 595,
+    "conflicting_final_answers": 4
+   },
+   "layer4_step_status": {
+    "all_steps_checked": 399,
+    "wrong_step": 22,
+    "partly_or_fully_unchecked": 312,
+    "no_reasoning_answer_only": 1265,
+    "contradicts_verified_result": 2
+   },
+   "layer6_flags": {
+    "rows_with_wrong_equation": 22,
+    "wrong_or_unverified_teacher_rows": 599,
+    "train_eval_near_overlap_rows": 672,
+    "near_duplicate_question_rows": 54,
+    "rows_with_conflicting_final_answers": 4
+   },
+   "layer6_distinct_question_templates": 10,
+   "layer6_top_templates": [
+    {
+     "template": "W has N W. W gives W N more W. how many W does W W now?",
+     "rows": 400
+    },
+    {
+     "template": "there are N W and each box holds N W. how many W are there in total?",
+     "rows": 400
+    },
+    {
+     "template": "W is taller than W. W is taller than W. who is the shortest?",
+     "rows": 218
+    }
+   ],
+   "highest_quality_pool_rows": 399,
+   "historical_verification_vs_new_grade": {
+    "correct -> B": 984,
+    "correct -> D": 3,
+    "correct -> F": 1,
+    "correct -> S": 399,
+    "wrong -> B": 18,
+    "wrong -> F": 595
+   }
+  },
+  "round2_group_E": {
+   "path": "genesis-core-selection/round2/datasets/groups/group_E.jsonl",
+   "sha256": "66243a17caa2a04443c6feffdb798d2c22cbe42e0fcba7f5adaedc62d7619ec4",
+   "rows": 1387,
+   "questions": 843,
+   "grades": {
+    "S": 399,
+    "A": 0,
+    "B": 984,
+    "C": 0,
+    "D": 3,
+    "F": 1
+   },
+   "grades_by_task": {
+    "code_output": {
+     "S": 0,
+     "A": 0,
+     "B": 213,
+     "C": 0,
+     "D": 3,
+     "F": 1
+    },
+    "instruction_format": {
+     "S": 0,
+     "A": 0,
+     "B": 161,
+     "C": 0,
+     "D": 0,
+     "F": 0
+    },
+    "logic_ordering": {
+     "S": 0,
+     "A": 0,
+     "B": 232,
+     "C": 0,
+     "D": 0,
+     "F": 0
+    },
+    "math_word_add": {
+     "S": 329,
+     "A": 0,
+     "B": 51,
+     "C": 0,
+     "D": 0,
+     "F": 0
+    },
+    "math_word_mul": {
+     "S": 70,
+     "A": 0,
+     "B": 327,
+     "C": 0,
+     "D": 0,
+     "F": 0
+    }
+   },
+   "grades_by_source": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "S": 189,
+     "A": 0,
+     "B": 427,
+     "C": 0,
+     "D": 3,
+     "F": 1
+    },
+    "Qwen/Qwen3-0.6B": {
+     "S": 210,
+     "A": 0,
+     "B": 557,
+     "C": 0,
+     "D": 0,
+     "F": 0
+    }
+   },
+   "layer1_source_classes": {
+    "model_generated": 1387
+   },
+   "layer3_answer_status": {
+    "correct": 1383,
+    "conflicting_final_answers": 3,
+    "wrong": 1
+   },
+   "layer4_step_status": {
+    "all_steps_checked": 399,
+    "partly_or_fully_unchecked": 270,
+    "no_reasoning_answer_only": 718
+   },
+   "layer6_flags": {
+    "train_eval_near_overlap_rows": 435,
+    "near_duplicate_question_rows": 25,
+    "rows_with_conflicting_final_answers": 3,
+    "wrong_or_unverified_teacher_rows": 4
+   },
+   "layer6_distinct_question_templates": 10,
+   "layer6_top_templates": [
+    {
+     "template": "there are N W and each box holds N W. how many W are there in total?",
+     "rows": 397
+    },
+    {
+     "template": "W has N W. W gives W N more W. how many W does W W now?",
+     "rows": 380
+    },
+    {
+     "template": "W is taller than W. W is taller than W. who is the tallest?",
+     "rows": 120
+    }
+   ],
+   "highest_quality_pool_rows": 399,
+   "historical_verification_vs_new_grade": {
+    "correct -> B": 984,
+    "correct -> D": 3,
+    "correct -> F": 1,
+    "correct -> S": 399
+   }
+  },
+  "round2_group_F": {
+   "path": "genesis-core-selection/round2/datasets/groups/group_F.jsonl",
+   "sha256": "32c8d595395a7bc37d92f1d8f183df7b43709a4b8e6533fcf5a871bf74551b8c",
+   "rows": 1000,
+   "questions": 1000,
+   "grades": {
+    "S": 1000,
+    "A": 0,
+    "B": 0,
+    "C": 0,
+    "D": 0,
+    "F": 0
+   },
+   "grades_by_task": {
+    "code_output": {
+     "S": 200,
+     "A": 0,
+     "B": 0,
+     "C": 0,
+     "D": 0,
+     "F": 0
+    },
+    "instruction_format": {
+     "S": 200,
+     "A": 0,
+     "B": 0,
+     "C": 0,
+     "D": 0,
+     "F": 0
+    },
+    "logic_ordering": {
+     "S": 200,
+     "A": 0,
+     "B": 0,
+     "C": 0,
+     "D": 0,
+     "F": 0
+    },
+    "math_word_add": {
+     "S": 200,
+     "A": 0,
+     "B": 0,
+     "C": 0,
+     "D": 0,
+     "F": 0
+    },
+    "math_word_mul": {
+     "S": 200,
+     "A": 0,
+     "B": 0,
+     "C": 0,
+     "D": 0,
+     "F": 0
+    }
+   },
+   "grades_by_source": {
+    "program_reference_answer+program_explanation": {
+     "S": 1000,
+     "A": 0,
+     "B": 0,
+     "C": 0,
+     "D": 0,
+     "F": 0
+    }
+   },
+   "layer1_source_classes": {
+    "program_generated_verifiable": 1000
+   },
+   "layer3_answer_status": {
+    "correct": 1000
+   },
+   "layer4_step_status": {
+    "all_steps_checked": 1000
+   },
+   "layer6_flags": {
+    "train_eval_near_overlap_rows": 336,
+    "near_duplicate_question_rows": 27
+   },
+   "layer6_distinct_question_templates": 10,
+   "layer6_top_templates": [
+    {
+     "template": "W has N W. W gives W N more W. how many W does W W now?",
+     "rows": 200
+    },
+    {
+     "template": "there are N W and each box holds N W. how many W are there in total?",
+     "rows": 200
+    },
+    {
+     "template": "W is taller than W. W is taller than W. who is the shortest?",
+     "rows": 109
+    }
+   ],
+   "highest_quality_pool_rows": 1000,
+   "historical_verification_vs_new_grade": {
+    "correct -> S": 1000
+   }
+  },
+  "teacher_qwen3_0.6b_train": {
+   "path": "genesis-core-selection/datasets/teacher_qwen3_0.6b/train.teacher.jsonl",
+   "sha256": "7ec33bc9095e7eac0d56f0d3df840ea7b74fb4fc5803a1f24e5625ce8ef9415d",
+   "rows": 1000,
+   "questions": 1000,
+   "grades": {
+    "S": 210,
+    "A": 0,
+    "B": 557,
+    "C": 0,
+    "D": 0,
+    "F": 233
+   },
+   "grades_by_task": {
+    "code_output": {
+     "S": 0,
+     "A": 0,
+     "B": 156,
+     "C": 0,
+     "D": 0,
+     "F": 44
+    },
+    "instruction_format": {
+     "S": 0,
+     "A": 0,
+     "B": 80,
+     "C": 0,
+     "D": 0,
+     "F": 120
+    },
+    "logic_ordering": {
+     "S": 0,
+     "A": 0,
+     "B": 143,
+     "C": 0,
+     "D": 0,
+     "F": 57
+    },
+    "math_word_add": {
+     "S": 142,
+     "A": 0,
+     "B": 47,
+     "C": 0,
+     "D": 0,
+     "F": 11
+    },
+    "math_word_mul": {
+     "S": 68,
+     "A": 0,
+     "B": 131,
+     "C": 0,
+     "D": 0,
+     "F": 1
+    }
+   },
+   "grades_by_source": {
+    "Qwen/Qwen3-0.6B": {
+     "S": 210,
+     "A": 0,
+     "B": 557,
+     "C": 0,
+     "D": 0,
+     "F": 233
+    }
+   },
+   "layer1_source_classes": {
+    "model_generated": 1000
+   },
+   "layer3_answer_status": {
+    "correct": 767,
+    "wrong": 233
+   },
+   "layer4_step_status": {
+    "all_steps_checked": 210,
+    "partly_or_fully_unchecked": 40,
+    "no_reasoning_answer_only": 742,
+    "wrong_step": 6,
+    "contradicts_verified_result": 2
+   },
+   "layer6_flags": {
+    "wrong_or_unverified_teacher_rows": 233,
+    "rows_with_wrong_equation": 6,
+    "train_eval_near_overlap_rows": 336,
+    "near_duplicate_question_rows": 27
+   },
+   "layer6_distinct_question_templates": 10,
+   "layer6_top_templates": [
+    {
+     "template": "W has N W. W gives W N more W. how many W does W W now?",
+     "rows": 200
+    },
+    {
+     "template": "there are N W and each box holds N W. how many W are there in total?",
+     "rows": 200
+    },
+    {
+     "template": "W is taller than W. W is taller than W. who is the shortest?",
+     "rows": 109
+    }
+   ],
+   "highest_quality_pool_rows": 210,
+   "historical_verification_vs_new_grade": {
+    "correct -> B": 557,
+    "correct -> S": 210,
+    "wrong -> F": 233
+   }
+  },
+  "teacher_qwen2.5_0.5b_train": {
+   "path": "genesis-core-selection/round2/experiments/teachers/teacher2_qwen25_05b.train.jsonl",
+   "sha256": "c0ce51bbf972325e4e6ec7d20ff231281193bfbf9397c443805ea049521344b6",
+   "rows": 1000,
+   "questions": 1000,
+   "grades": {
+    "S": 189,
+    "A": 0,
+    "B": 445,
+    "C": 0,
+    "D": 3,
+    "F": 363
+   },
+   "grades_by_task": {
+    "code_output": {
+     "S": 0,
+     "A": 0,
+     "B": 75,
+     "C": 0,
+     "D": 3,
+     "F": 122
+    },
+    "instruction_format": {
+     "S": 0,
+     "A": 0,
+     "B": 81,
+     "C": 0,
+     "D": 0,
+     "F": 119
+    },
+    "logic_ordering": {
+     "S": 0,
+     "A": 0,
+     "B": 89,
+     "C": 0,
+     "D": 0,
+     "F": 111
+    },
+    "math_word_add": {
+     "S": 187,
+     "A": 0,
+     "B": 4,
+     "C": 0,
+     "D": 0,
+     "F": 9
+    },
+    "math_word_mul": {
+     "S": 2,
+     "A": 0,
+     "B": 196,
+     "C": 0,
+     "D": 0,
+     "F": 2
+    }
+   },
+   "grades_by_source": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "S": 189,
+     "A": 0,
+     "B": 445,
+     "C": 0,
+     "D": 3,
+     "F": 363
+    }
+   },
+   "layer1_source_classes": {
+    "model_generated": 1000
+   },
+   "layer3_answer_status": {
+    "correct": 634,
+    "wrong": 362,
+    "conflicting_final_answers": 4
+   },
+   "layer4_step_status": {
+    "all_steps_checked": 189,
+    "wrong_step": 16,
+    "partly_or_fully_unchecked": 272,
+    "no_reasoning_answer_only": 523
+   },
+   "layer6_flags": {
+    "rows_with_wrong_equation": 16,
+    "wrong_or_unverified_teacher_rows": 366,
+    "train_eval_near_overlap_rows": 336,
+    "near_duplicate_question_rows": 27,
+    "rows_with_conflicting_final_answers": 4
+   },
+   "layer6_distinct_question_templates": 10,
+   "layer6_top_templates": [
+    {
+     "template": "W has N W. W gives W N more W. how many W does W W now?",
+     "rows": 200
+    },
+    {
+     "template": "there are N W and each box holds N W. how many W are there in total?",
+     "rows": 200
+    },
+    {
+     "template": "W is taller than W. W is taller than W. who is the shortest?",
+     "rows": 109
+    }
+   ],
+   "highest_quality_pool_rows": 189,
+   "historical_verification_vs_new_grade": {
+    "correct -> B": 7,
+    "correct -> D": 1,
+    "correct -> S": 2,
+    "no_answer_line -> B": 438,
+    "no_answer_line -> D": 2,
+    "no_answer_line -> F": 356,
+    "no_answer_line -> S": 187,
+    "wrong -> F": 7
+   }
+  },
+  "teacher_smollm2_360m_train": {
+   "path": "genesis-core-selection/round2/experiments/teachers/teacher2_smollm2_360m.train.jsonl",
+   "sha256": "670ed018b4156a5d5f99657f11bf6105a795cc777cc4b0b60cbd7940bd6b169d",
+   "rows": 1000,
+   "questions": 1000,
+   "grades": {
+    "S": 154,
+    "A": 0,
+    "B": 267,
+    "C": 26,
+    "D": 47,
+    "F": 506
+   },
+   "grades_by_task": {
+    "code_output": {
+     "S": 0,
+     "A": 0,
+     "B": 69,
+     "C": 24,
+     "D": 47,
+     "F": 60
+    },
+    "instruction_format": {
+     "S": 0,
+     "A": 0,
+     "B": 50,
+     "C": 0,
+     "D": 0,
+     "F": 150
+    },
+    "logic_ordering": {
+     "S": 1,
+     "A": 0,
+     "B": 78,
+     "C": 0,
+     "D": 0,
+     "F": 121
+    },
+    "math_word_add": {
+     "S": 35,
+     "A": 0,
+     "B": 19,
+     "C": 0,
+     "D": 0,
+     "F": 146
+    },
+    "math_word_mul": {
+     "S": 118,
+     "A": 0,
+     "B": 51,
+     "C": 2,
+     "D": 0,
+     "F": 29
+    }
+   },
+   "grades_by_source": {
+    "HuggingFaceTB/SmolLM2-360M-Instruct": {
+     "S": 154,
+     "A": 0,
+     "B": 267,
+     "C": 26,
+     "D": 47,
+     "F": 506
+    }
+   },
+   "layer1_source_classes": {
+    "model_generated": 1000
+   },
+   "layer3_answer_status": {
+    "wrong": 505,
+    "correct": 422,
+    "no_answer_found": 73
+   },
+   "layer4_step_status": {
+    "no_reasoning_answer_only": 480,
+    "contradicts_verified_result": 25,
+    "all_steps_checked": 165,
+    "partly_or_fully_unchecked": 284,
+    "wrong_step": 46
+   },
+   "layer6_flags": {
+    "wrong_or_unverified_teacher_rows": 578,
+    "rows_with_wrong_equation": 46,
+    "train_eval_near_overlap_rows": 336,
+    "rows_wrong_equation_but_correct_final_answer": 1,
+    "near_duplicate_question_rows": 27
+   },
+   "layer6_distinct_question_templates": 10,
+   "layer6_top_templates": [
+    {
+     "template": "W has N W. W gives W N more W. how many W does W W now?",
+     "rows": 200
+    },
+    {
+     "template": "there are N W and each box holds N W. how many W are there in total?",
+     "rows": 200
+    },
+    {
+     "template": "W is taller than W. W is taller than W. who is the shortest?",
+     "rows": 109
+    }
+   ],
+   "highest_quality_pool_rows": 154,
+   "historical_verification_vs_new_grade": {
+    "correct -> B": 11,
+    "correct -> S": 62,
+    "no_answer_line -> B": 256,
+    "no_answer_line -> C": 26,
+    "no_answer_line -> D": 47,
+    "no_answer_line -> F": 491,
+    "no_answer_line -> S": 92,
+    "wrong -> F": 15
+   }
+  }
+ },
+ "round4_factor_split": {
+  "A0": {
+   "rows": 1000,
+   "sha256": "eecd727ae5084fd33758eb3fd7104acfcf12c30b3341f150d1a41a03ebd04252",
+   "identical_to": "round2_group_A"
+  },
+  "B1": {
+   "rows": 1000,
+   "sha256": "be99a3db3cbc5a61466f1eb84905a336847f2f37ead0c2966daf16bc2a4740af",
+   "identical_to": "round2_group_B"
+  },
+  "E1": {
+   "rows": 1387,
+   "sha256": "66243a17caa2a04443c6feffdb798d2c22cbe42e0fcba7f5adaedc62d7619ec4",
+   "identical_to": "round2_group_E"
+  },
+  "Ev": {
+   "rows": 843,
+   "sha256": "18a490e5c40d158501b0316c9ca45809fadb22d3934e79e680231d5376e61dd7",
+   "rows_found_in_group_E": 843,
+   "grades_from_group_E": {
+    "S": 218,
+    "A": 0,
+    "B": 625,
+    "C": 0,
+    "D": 0,
+    "F": 0
+   }
+  },
+  "F1": {
+   "rows": 1000,
+   "sha256": "32c8d595395a7bc37d92f1d8f183df7b43709a4b8e6533fcf5a871bf74551b8c",
+   "identical_to": "round2_group_F"
+  }
+ },
+ "layer7_value_check_bookkeeping": {
+  "status": "design only; no training launched; no results exist",
+  "arms": {
+   "standard_data": {
+    "definition": "round-2 group A: program reference answer only",
+    "rows": 1000,
+    "grade_mix": {
+     "B": 1000
+    }
+   },
+   "S_grade": {
+    "definition": "rows graded S across round-2 groups A-F (answer and key steps verified)",
+    "rows": 2175,
+    "by_group": {
+     "round2_group_A": 0,
+     "round2_group_B": 167,
+     "round2_group_C": 210,
+     "round2_group_D": 399,
+     "round2_group_E": 399,
+     "round2_group_F": 1000
+    }
+   },
+   "S_plus_A": {
+    "definition": "rows graded S or A; A requires professional review, none recorded yet",
+    "rows": 2175
+   },
+   "multi_teacher_distillation": {
+    "definition": "round-2 group E: verified multi-teacher outputs (historical filter)",
+    "rows": 1387,
+    "grade_mix": {
+     "S": 399,
+     "B": 984,
+     "D": 3,
+     "F": 1
+    }
+   },
+   "program_explanations": {
+    "definition": "round-2 group F: program explanation + reference answer",
+    "rows": 1000,
+    "grade_mix": {
+     "S": 1000
+    }
+   }
+  },
+  "plan": "see LAYER7_VALUE_CHECK_PLAN.md"
+ }
+}
