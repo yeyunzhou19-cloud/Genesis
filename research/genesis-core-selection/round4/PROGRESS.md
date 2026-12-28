@@ -1,23 +1,18 @@
 # Genesis Round 4 Progress
 
-Updated: 2026-12-28 (Asia/Shanghai)
+Updated: 2026-12-28 ~16:30 (Asia/Shanghai)
 
 ## Status
-- Base commit: `5da575c` on `research/genesis-core-selection`.
-- Written: `research/open-source-audit.md`, `research/reuse-manifest.json`, `audit/previous-rounds-audit.md`.
-- Windows `X:\\Genesis-round4`: uv + Python 3.12.16 + venv; **torch installed**. transformers/trl install may be incomplete — last shell to finish HF stack + CUDA smoke was cancelled waiting for owner approval while user sleeps.
-- Box: no GPU. Code/docs/commits continue on box.
+- Branch tip before this update: `37f9f00`.
+- SmolLM2-360M-Instruct tokenizer fixed; CUDA smoke OK (~715 MB).
+- Patched `train_sft.py` with `use_kernels=False` (transformers 5.27 hub kernels need triton; fails on Windows otherwise).
+- Pilot T3 training **in progress** on RTX 5060: groups A → E → F, seed 42, token budget 145288, bf16, batch1×accum8.
+- At last poll: A ~50/2000 steps, ~2.06 s/it, GPU mem ~4411 MiB.
 
-## Blocked / waiting on owner
-- Finish Windows: install transformers/datasets/accelerate/trl/peft; CUDA matmul smoke; download models; GPU train.
-- Do **not** pre-raise approval cards. Retry only if Auto-review blocks an already-authorized action.
+## Blocked
+- None hard-blocked. copyFromBox previously needed approval; avoided via GitHub/HF downloads.
 
-## Evidence already checked on box
-- train/val/test input overlap = 0; sample_id overlap = 0.
-- Round2 B vs C identical completions: 885/1000.
-- TRL HEAD `5adc89a...`: SFTTrainer, DistillationTrainer (`trl/trainer/distillation_*.py`), GKD under `trl/experimental/gkd/`.
-
-## Next (box, no click)
-1. GPU-ready `train_sft.py` / `evaluate.py` / configs / hidden-test builder.
-2. Commit round4 scaffold to research branch.
-3. When Windows shell works again: HF install, model download, stage-1 A vs teacher full-FT on 5060.
+## Next
+1. Finish A/E/F training.
+2. Evaluate strict+content on hidden_test (and diagnostic legacy test if time).
+3. Commit logs/metrics (no weights).

@@ -98,7 +98,8 @@ def main():
     dtype = pick_dtype(args.dtype if args.device == "cuda" else "fp32")
     model = AutoModelForCausalLM.from_pretrained(
         args.model,
-        torch_dtype=dtype,
+        dtype=dtype,
+        use_kernels=False,
         trust_remote_code=True,
     )
     if args.grad_checkpoint:
@@ -173,7 +174,8 @@ def main():
     # Reload clean model for actual train (probe may have wrapped it).
     model = AutoModelForCausalLM.from_pretrained(
         args.model,
-        torch_dtype=dtype,
+        dtype=dtype,
+        use_kernels=False,
         trust_remote_code=True,
     )
     if args.grad_checkpoint:
