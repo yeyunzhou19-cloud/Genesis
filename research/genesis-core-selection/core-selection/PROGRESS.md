@@ -2,6 +2,8 @@
 
 更新：2026-12-29 Asia/Shanghai
 
+远端分支 HEAD：`463a90384a74a7aa1a6d6ba3c059fd5cc281be98`
+
 ## 已完成（阶段0 + 阶段1 骨架）
 
 - [x] worktree 分支 `research/genesis-core-benchmark-v1`（base be8fdbd）
@@ -18,7 +20,7 @@
 - [x] Agent 沙箱 12 工具 + A–E 说明与种子脚本 + 验证器
 - [x] 成本模型脚本
 - [x] 部署 dry-run 脚本
-- [x] CPU 单元测试
+- [x] CPU 单元测试（7 OK）与 smoke 日志已提交 `experiments/cpu-smoke/`
 
 ## 进行中 / 未做
 
