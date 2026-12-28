@@ -1,0 +1,41 @@
+{
+  "note": "Seed 43 A/E/F finished full-parameter training. Not evaluated yet. Train logs copied from the cafe PC so the records are saved on GitHub. No weights.",
+  "runs": [
+    {
+      "group": "A",
+      "seed": 43,
+      "train_mode": "T3_full",
+      "global_step": 2000,
+      "nonpad_tokens_seen_est": 145288,
+      "train_seconds": 4371.3,
+      "train_loss": 0.013627117043593899,
+      "peak_vram_mb": 3097.0,
+      "n_trainable": 361821120,
+      "evaluated": false
+    },
+    {
+      "group": "E",
+      "seed": 43,
+      "train_mode": "T3_full",
+      "global_step": 1700,
+      "nonpad_tokens_seen_est": 145278,
+      "train_seconds": 3530.6,
+      "train_loss": 0.11209230759564567,
+      "peak_vram_mb": 3210.2,
+      "n_trainable": 361821120,
+      "evaluated": false
+    },
+    {
+      "group": "F",
+      "seed": 43,
+      "train_mode": "T3_full",
+      "global_step": 1587,
+      "nonpad_tokens_seen_est": 145296,
+      "train_seconds": 3268.8,
+      "train_loss": 0.01137179538881067,
+      "peak_vram_mb": 3117.9,
+      "n_trainable": 361821120,
+      "evaluated": false
+    }
+  ]
+}
