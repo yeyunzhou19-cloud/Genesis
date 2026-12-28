@@ -1,0 +1,69 @@
+{
+ "experiment": "round4-360m-AEF-seed43-replication",
+ "label": "trained_not_yet_evaluated",
+ "student": "HuggingFaceTB/SmolLM2-360M-Instruct",
+ "train_mode": "T3_full",
+ "seed": 43,
+ "device": "NVIDIA GeForce RTX 5060",
+ "token_budget_target": 145288,
+ "note": "Training finished for A/E/F seed 43. Hidden and legacy evaluation has not run yet. Scores are not included. Weights are not committed.",
+ "groups": {
+  "A": {
+   "train_mode": "T3_full",
+   "rows": 1000,
+   "unique_questions": 1000,
+   "global_step": 2000,
+   "epochs_completed_equiv": 2.0,
+   "nonpad_tokens_seen_est": 145288,
+   "completion_tokens_seen_est": 15438,
+   "train_seconds": 4371.3,
+   "peak_vram_mb": 3097.0,
+   "train_loss": 0.013627117043593899,
+   "n_params": 361821120,
+   "n_trainable": 361821120,
+   "data_sha256": "eecd727ae5084fd33758eb3fd7104acfcf12c30b3341f150d1a41a03ebd04252",
+   "final_weight_sha256": {
+    "model.safetensors": "53c735a267f0d7cd23418d6a2cbbe2c4f41180089c15986e393e4a7123a66c74"
+   },
+   "evaluated": false
+  },
+  "E": {
+   "train_mode": "T3_full",
+   "rows": 1387,
+   "unique_questions": 843,
+   "global_step": 1700,
+   "epochs_completed_equiv": 1.2257,
+   "nonpad_tokens_seen_est": 145278,
+   "completion_tokens_seen_est": 36584,
+   "train_seconds": 3530.6,
+   "peak_vram_mb": 3210.2,
+   "train_loss": 0.11209230759564567,
+   "n_params": 361821120,
+   "n_trainable": 361821120,
+   "data_sha256": "66243a17caa2a04443c6feffdb798d2c22cbe42e0fcba7f5adaedc62d7619ec4",
+   "final_weight_sha256": {
+    "model.safetensors": "0e88a4cf7a774e9e57e6574abf577217971ee2c90ecdcad2721cca88b57ce818"
+   },
+   "evaluated": false
+  },
+  "F": {
+   "train_mode": "T3_full",
+   "rows": 1000,
+   "unique_questions": 1000,
+   "global_step": 1587,
+   "epochs_completed_equiv": 1.587,
+   "nonpad_tokens_seen_est": 145296,
+   "completion_tokens_seen_est": 42260,
+   "train_seconds": 3268.8,
+   "peak_vram_mb": 3117.9,
+   "train_loss": 0.01137179538881067,
+   "n_params": 361821120,
+   "n_trainable": 361821120,
+   "data_sha256": "32c8d595395a7bc37d92f1d8f183df7b43709a4b8e6533fcf5a871bf74551b8c",
+   "final_weight_sha256": {
+    "model.safetensors": "bdd0d4c12f36fa8f8eabde64f700d88c1b170618fd21c40cefcffafb02bab629"
+   },
+   "evaluated": false
+  }
+ }
+}
