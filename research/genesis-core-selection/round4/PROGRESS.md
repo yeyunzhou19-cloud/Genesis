@@ -1,18 +1,17 @@
 # Genesis Round 4 Progress
 
-Updated: 2026-12-28 ~16:30 (Asia/Shanghai)
+Updated: 2026-12-28 (Asia/Shanghai)
 
-## Status
-- Branch tip before this update: `37f9f00`.
-- SmolLM2-360M-Instruct tokenizer fixed; CUDA smoke OK (~715 MB).
-- Patched `train_sft.py` with `use_kernels=False` (transformers 5.27 hub kernels need triton; fails on Windows otherwise).
-- Pilot T3 training **in progress** on RTX 5060: groups A → E → F, seed 42, token budget 145288, bf16, batch1×accum8.
-- At last poll: A ~50/2000 steps, ~2.06 s/it, GPU mem ~4411 MiB.
+## Now
+- A seed42 T3 training on RTX 5060 (do not kill). Health at last light check: ~4.3 GB VRAM, python running, finals not written yet.
+- Background job intended path: A → E → F.
+- Prepared idempotent `scripts/continue_pilot_and_eval.ps1` for remaining train+eval if needed.
+- Data confirmed: A 1000, E 1387/843, F 1000, hidden 600.
 
-## Blocked
-- None hard-blocked. copyFromBox previously needed approval; avoided via GitHub/HF downloads.
+## After A/E/F + eval
+- Commit metrics JSON only (no weights).
+- Fill Chinese report.
+- Start round5 from real numbers (multi-seed / capacity).
 
-## Next
-1. Finish A/E/F training.
-2. Evaluate strict+content on hidden_test (and diagnostic legacy test if time).
-3. Commit logs/metrics (no weights).
+## Constraints
+No paid GPU/API; no main; no weight upload; no invented results.

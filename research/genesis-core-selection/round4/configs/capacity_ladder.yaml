@@ -1,0 +1,32 @@
+# Student capacity ladder (T3 full FT) — run after stage1 pilot if VRAM allows
+# Prefer same family across sizes. 5060 8GB: measure before claiming.
+
+device: cuda
+dtype: bf16
+train_mode: T3
+budget_mode: tokens
+token_budget: 145288
+seed_pilot: 42
+seeds_formal: [42, 43, 44, 45, 46]
+batch: 1
+grad_accum: 8
+max_length: 512
+lr: 5.0e-5
+grad_checkpoint: true
+use_kernels: false
+
+students:
+  - id: S0
+    name: HuggingFaceTB/SmolLM2-135M-Instruct
+    note: continuity with round2 student family
+  - id: S1
+    name: HuggingFaceTB/SmolLM2-360M-Instruct
+    note: current pilot student
+  - id: S2
+    name: Qwen/Qwen2.5-0.5B-Instruct
+    note: different family — do not attribute gap to size alone
+  - id: S3
+    name: Qwen/Qwen3-0.6B
+    note: same-family teacher/student soft KD candidate later
+
+groups_first: [A, E, F]

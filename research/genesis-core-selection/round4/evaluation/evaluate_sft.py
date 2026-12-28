@@ -39,7 +39,7 @@ def main():
     if tok.pad_token is None:
         tok.pad_token = tok.eos_token
     model = AutoModelForCausalLM.from_pretrained(
-        args.model, torch_dtype=dtype, trust_remote_code=True
+        args.model, dtype=dtype, use_kernels=False, trust_remote_code=True
     )
     if args.device == "cuda":
         model.to("cuda")
