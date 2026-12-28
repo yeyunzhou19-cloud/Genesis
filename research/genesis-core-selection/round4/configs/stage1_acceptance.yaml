@@ -1,0 +1,21 @@
+# Stage-1 acceptance: fair A vs teacher text-distill vs (optional) F
+# Student: start SmolLM2-360M-Instruct or SmolLM2-135M-Instruct if VRAM tight
+# Teacher data: reuse round2 group_A / group_E (verified) / group_F for pilot comparability
+# New hidden test for final claims; legacy test only diagnostic
+
+student: HuggingFaceTB/SmolLM2-360M-Instruct
+train_mode: T3
+device: cuda
+dtype: bf16
+batch: 1
+grad_accum: 8
+max_length: 512
+lr: 5.0e-5
+budget_mode: tokens
+token_budget: 145288
+seeds_pilot: [42]
+seeds_formal: [42, 43, 44, 45, 46]
+groups:
+  - { id: A, data: round2/datasets/groups/group_A.jsonl, desc: reference answers }
+  - { id: E, data: round2/datasets/groups/group_E.jsonl, desc: multi-teacher verified (text distill) }
+  - { id: F, data: round2/datasets/groups/group_F.jsonl, desc: reference + program explanation }

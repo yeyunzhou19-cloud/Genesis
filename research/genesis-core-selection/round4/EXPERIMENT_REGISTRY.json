@@ -1,0 +1,35 @@
+{
+  "round": 4,
+  "updated_at": "2026-12-28T15:25:00+08:00",
+  "hardware": {
+    "box": {
+      "gpu": false
+    },
+    "desktop_4008": {
+      "gpu": "RTX 5060 8151MiB",
+      "machineId": "adb94d83-07c9-4064-be6c-4c9181c027a9"
+    }
+  },
+  "planned_priority": [
+    "A",
+    "C",
+    "E",
+    "F",
+    "G"
+  ],
+  "ablations": [
+    "B",
+    "D"
+  ],
+  "second": [
+    "H",
+    "I",
+    "J",
+    "K"
+  ],
+  "third": [
+    "L"
+  ],
+  "runs": [],
+  "notes": "No formal GPU training runs completed yet in round4."
+}

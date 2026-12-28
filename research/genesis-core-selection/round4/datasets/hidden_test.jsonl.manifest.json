@@ -1,0 +1,10 @@
+{
+  "n": 600,
+  "seed": 20261228,
+  "by_subset": {
+    "in_distribution": 400,
+    "unseen_number_range": 100,
+    "unseen_template": 100
+  },
+  "sha256_inputs_only": "2f9d92c2c27eecfba52138cb52639bccfa86e384e13a0fc9e026fb4af28e0819"
+}

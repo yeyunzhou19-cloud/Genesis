@@ -1,0 +1,268 @@
+{
+  "generated_at": "2026-12-28T15:10:00+08:00",
+  "note": "SHAs from git ls-remote / shallow clone at audit time. Re-verify before pinning production.",
+  "items": [
+    {
+      "id": "trl-sft",
+      "repo": "https://github.com/huggingface/trl",
+      "commit_sha": "5adc89a50f2d81368871aa8bf12d0f15a69cd434",
+      "paths": [
+        "trl/trainer/sft_trainer.py",
+        "trl/trainer/sft_config.py"
+      ],
+      "symbols": [
+        "SFTTrainer",
+        "SFTConfig"
+      ],
+      "principle": "Supervised fine-tuning on chat prompt/completion with completion_only_loss masking the prompt.",
+      "reuse": "Primary full-parameter and LoRA text SFT path for groups A–I (sequence-level / text distillation via teacher-written completions).",
+      "modify": "Add token-budget max_steps accounting, GPU dtype/device args, peak VRAM logging; Windows-safe (no resource.ru_maxrss).",
+      "license": "Apache-2.0",
+      "commercial": "Allowed under Apache-2.0 with attribution.",
+      "deps": [
+        "transformers",
+        "accelerate",
+        "datasets",
+        "torch"
+      ],
+      "genesis_compat": "Round2 train_group.py already uses SFTTrainer; Round4 extends for CUDA and fairness logs."
+    },
+    {
+      "id": "trl-gkd",
+      "repo": "https://github.com/huggingface/trl",
+      "commit_sha": "5adc89a50f2d81368871aa8bf12d0f15a69cd434",
+      "paths": [
+        "trl/experimental/gkd/gkd_trainer.py",
+        "trl/experimental/gkd/gkd_config.py"
+      ],
+      "symbols": [
+        "GKDTrainer",
+        "GKDConfig",
+        "GKDTrainer.generalized_jsd_loss",
+        "GKDTrainer.compute_loss"
+      ],
+      "principle": "On-policy / offline distillation with generalized JSD between teacher and student token distributions; requires identical vocab_size.",
+      "reuse": "Candidate for groups J/K/L when student and teacher share tokenizer/vocab (e.g., Qwen student+teacher).",
+      "modify": "Do not use across SmolLM↔Qwen vocab; pin experimental import path; start with lmbda=0 offline soft KD screening.",
+      "license": "Apache-2.0",
+      "commercial": "Allowed under Apache-2.0.",
+      "deps": [
+        "transformers",
+        "accelerate",
+        "datasets",
+        "torch"
+      ],
+      "genesis_compat": "Not used in rounds 2–3. Prefer same-family Qwen pairs. Upstream warns DistillationTrainer may supersede some GKD settings."
+    },
+    {
+      "id": "trl-distillation-trainer-note",
+      "repo": "https://github.com/huggingface/trl",
+      "commit_sha": "5adc89a50f2d81368871aa8bf12d0f15a69cd434",
+      "paths": [
+        "trl/experimental/gkd/gkd_trainer.py"
+      ],
+      "symbols": [
+        "DistillationTrainer",
+        "DistillationConfig"
+      ],
+      "principle": "Mainline soft-target distillation with optional chunked logits and vLLM generation (per GKDTrainer warning at HEAD).",
+      "reuse": "Investigate before building a custom KL loop for J/K.",
+      "modify": "Confirm module path at installed trl version; API may differ from GKD.",
+      "license": "Apache-2.0",
+      "commercial": "Allowed under Apache-2.0.",
+      "deps": [
+        "trl",
+        "transformers",
+        "torch"
+      ],
+      "genesis_compat": "Preferred over hand-rolled KL if available in installed trl."
+    },
+    {
+      "id": "peft-lora",
+      "repo": "https://github.com/huggingface/peft",
+      "commit_sha": "ffbece50fa9bb146853a28e92e5cc4cb9f4a31af",
+      "paths": [
+        "src/peft/tuners/lora/config.py",
+        "src/peft/mapping.py",
+        "src/peft/peft_model.py"
+      ],
+      "symbols": [
+        "LoraConfig",
+        "get_peft_model"
+      ],
+      "principle": "Low-rank adapters on attention/MLP projections; trains small parameter set.",
+      "reuse": "Training mode T2 on 5060 for 1.5B when full FT OOMs.",
+      "modify": "target_modules per architecture (q_proj/v_proj/…); merge for eval optional.",
+      "license": "Apache-2.0",
+      "commercial": "Allowed under Apache-2.0.",
+      "deps": [
+        "torch",
+        "transformers"
+      ],
+      "genesis_compat": "Pass peft_config into SFTTrainer."
+    },
+    {
+      "id": "transformers-core",
+      "repo": "https://github.com/huggingface/transformers",
+      "commit_sha": "a4609052430032ce013f16f13701d49009257660",
+      "paths": [
+        "src/transformers/models/auto/modeling_auto.py",
+        "src/transformers/models/auto/tokenization_auto.py"
+      ],
+      "symbols": [
+        "AutoModelForCausalLM",
+        "AutoTokenizer",
+        "apply_chat_template"
+      ],
+      "principle": "Model/tokenizer loading and chat templating.",
+      "reuse": "All load/infer/train entrypoints.",
+      "modify": "local_files_only after download; revision pins in manifests.",
+      "license": "Apache-2.0",
+      "commercial": "Allowed under Apache-2.0.",
+      "deps": [
+        "torch"
+      ],
+      "genesis_compat": "Already used in rounds 2–3."
+    },
+    {
+      "id": "accelerate",
+      "repo": "https://github.com/huggingface/accelerate",
+      "commit_sha": "b87587b67c9ead3383f2661819544c257075a307",
+      "paths": [
+        "src/accelerate/accelerator.py"
+      ],
+      "symbols": [
+        "Accelerator"
+      ],
+      "principle": "Device placement, mixed precision, prepare_model.",
+      "reuse": "Indirect via Trainer; optional explicit for custom KD loops.",
+      "modify": "bf16/fp16 capability probe on 5060.",
+      "license": "Apache-2.0",
+      "commercial": "Allowed under Apache-2.0.",
+      "deps": [
+        "torch"
+      ],
+      "genesis_compat": "Pulled by TRL/Transformers."
+    },
+    {
+      "id": "lm-eval-harness",
+      "repo": "https://github.com/EleutherAI/lm-evaluation-harness",
+      "commit_sha": "65a25f43a712bceced763bcb2a1e31e16936253f",
+      "paths": [
+        "lm_eval/evaluator.py"
+      ],
+      "symbols": [
+        "simple_evaluate"
+      ],
+      "principle": "Standardized external benchmarks.",
+      "reuse": "Later capability-retention / forgetting checks — not for synthetic Genesis task primary metric.",
+      "modify": "Keep Genesis program-verified tasks as primary; harness as secondary.",
+      "license": "MIT",
+      "commercial": "Allowed under MIT.",
+      "deps": [
+        "transformers",
+        "datasets"
+      ],
+      "genesis_compat": "Optional; do not replace verify2.py for round4 primary scores."
+    },
+    {
+      "id": "genesis-round2-train",
+      "repo": "https://github.com/yeyunzhou19-cloud/Genesis",
+      "commit_sha": "5da575c958685d09b8678054890ca92b795711f3",
+      "paths": [
+        "research/genesis-core-selection/round2/training/train_group.py",
+        "research/genesis-core-selection/round2/evaluation/evaluate2.py",
+        "research/genesis-core-selection/round2/evaluation/verify2.py"
+      ],
+      "symbols": [
+        "main",
+        "verify",
+        "verify_content"
+      ],
+      "principle": "Token-budgeted SFT + dual strict/content scoring on program-verifiable tasks.",
+      "reuse": "Fork into round4/training/train_sft.py and evaluation with CUDA + VRAM metrics.",
+      "modify": "Remove use_cpu=True; Windows peak memory; mode T1/T2/T3; fairness fields.",
+      "license": "Per Genesis repository license",
+      "commercial": "Internal research branch.",
+      "deps": [
+        "trl",
+        "transformers",
+        "torch"
+      ],
+      "genesis_compat": "Primary reuse target."
+    },
+    {
+      "id": "open-instruct",
+      "repo": "https://github.com/allenai/open-instruct",
+      "commit_sha": "438be18dae658a638f3a6976fdf5190bb6d68619",
+      "note": "mlfoundations/open-instruct 404; allenai/open-instruct HEAD used as replacement candidate — re-audit before reuse.",
+      "paths": [
+        "README.md"
+      ],
+      "symbols": [],
+      "principle": "Open instruction-tuning recipes.",
+      "reuse": "Reference only unless a specific distill script is pinned later.",
+      "modify": "Do not vendor whole framework.",
+      "license": "Check repo LICENSE before use",
+      "commercial": "Verify before commercial.",
+      "deps": [],
+      "genesis_compat": "Avoid blind import; prefer TRL."
+    },
+    {
+      "id": "axolotl",
+      "repo": "https://github.com/axolotl-ai-cloud/axolotl",
+      "commit_sha": "d57914cf6cf5f5673faabe150560cfed84775c73",
+      "paths": [
+        "README.md"
+      ],
+      "symbols": [],
+      "principle": "YAML-driven fine-tuning including distill options in some versions.",
+      "reuse": "Not adopted for round4 stage-1 — heavy dependency surface.",
+      "modify": "N/A",
+      "license": "Apache-2.0 (verify)",
+      "commercial": "Verify.",
+      "deps": [
+        "many"
+      ],
+      "genesis_compat": "Deferred; TRL sufficient for 8GB experiments."
+    },
+    {
+      "id": "OpenRLHF",
+      "repo": "https://github.com/OpenRLHF/OpenRLHF",
+      "commit_sha": "69686e5d108af8dfa7f8bcdbd9b5f741b1591a71",
+      "paths": [
+        "README.md"
+      ],
+      "symbols": [],
+      "principle": "RLHF / rejection sampling / distributed trainers.",
+      "reuse": "Deferred until after SFT/KD baselines; useful later for rejection sampling / on-policy.",
+      "modify": "N/A for stage-1.",
+      "license": "Apache-2.0 (verify)",
+      "commercial": "Verify.",
+      "deps": [
+        "ray",
+        "deepspeed",
+        "vllm optional"
+      ],
+      "genesis_compat": "Too heavy for 8GB single-GPU stage-1."
+    },
+    {
+      "id": "verl",
+      "repo": "https://github.com/volcengine/verl",
+      "commit_sha": "414dbe46c2368fe39a4a17266e327047e10067bd",
+      "paths": [
+        "README.md"
+      ],
+      "symbols": [],
+      "principle": "Volcengine RLHF training library.",
+      "reuse": "Deferred.",
+      "modify": "N/A",
+      "license": "Apache-2.0 (verify)",
+      "commercial": "Verify.",
+      "deps": [
+        "heavy"
+      ],
+      "genesis_compat": "Deferred."
+    }
+  ]
+}
