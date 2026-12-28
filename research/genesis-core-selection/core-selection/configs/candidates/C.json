@@ -1,0 +1,21 @@
+{
+  "candidate_id": "C",
+  "model_id": "openai/gpt-oss-120b",
+  "revision": "b5c939de8f754692c1647ca79fbf85e8c1e70f8a",
+  "base_or_instruct": "instruct_only_no_base",
+  "license": "Apache-2.0",
+  "protocol": "harmony",
+  "tool_format": "harmony_function_calling",
+  "trust_remote_code": false,
+  "tokenizer_source": "official",
+  "chat_template_source": "openai/harmony",
+  "default_sampling": {
+    "temperature": 0.7,
+    "top_p": 0.95,
+    "max_tokens": 2048,
+    "stop": []
+  },
+  "openai_compatible_base_url": null,
+  "notes": "必须使用 Harmony 消息协议；MXFP4 权重",
+  "evidence_label": "厂商公开数据"
+}

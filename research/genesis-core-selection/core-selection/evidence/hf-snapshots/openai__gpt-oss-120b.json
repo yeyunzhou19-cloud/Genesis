@@ -1,0 +1,276 @@
+{
+  "id": "openai/gpt-oss-120b",
+  "fetched_at": "2026-12-28T19:01:41.741Z",
+  "sha": "b5c939de8f754692c1647ca79fbf85e8c1e70f8a",
+  "lastModified": "2025-08-26T17:25:03.000Z",
+  "gated": false,
+  "private": false,
+  "downloads": 1332389,
+  "likes": 5552,
+  "pipeline_tag": "text-generation",
+  "library_name": "transformers",
+  "tags": [
+    "transformers",
+    "safetensors",
+    "gpt_oss",
+    "text-generation",
+    "vllm",
+    "conversational",
+    "arxiv:2508.10925",
+    "license:apache-2.0",
+    "eval-results",
+    "endpoints_compatible",
+    "8-bit",
+    "mxfp4",
+    "deploy:sagemaker",
+    "deploy:azure",
+    "region:us"
+  ],
+  "cardData": {
+    "license": "apache-2.0",
+    "pipeline_tag": "text-generation",
+    "library_name": "transformers",
+    "tags": [
+      "vllm"
+    ]
+  },
+  "siblings_top": [
+    ".gitattributes",
+    "LICENSE",
+    "README.md",
+    "USAGE_POLICY",
+    "chat_template.jinja"
+  ],
+  "file_count": 39,
+  "weight_files": [
+    {
+      "path": "metal/model.bin",
+      "size": 65238253568,
+      "lfs_oid": "0f3d5b8a213f146ec29296dad5c3370844d95ba9d21e8dc49f7e61e6e9ee9042"
+    },
+    {
+      "path": "model-00000-of-00014.safetensors",
+      "size": 4625017896,
+      "lfs_oid": "695218884684c611fe08a74751ee443f971e9bd9bc062edba822da3fe45969b7"
+    },
+    {
+      "path": "model-00001-of-00014.safetensors",
+      "size": 4115586736,
+      "lfs_oid": "a881aa5f561b26a22b14a8262aa61849ace349ffd73d74769e030ac90a1fcf8a"
+    },
+    {
+      "path": "model-00002-of-00014.safetensors",
+      "size": 4625017888,
+      "lfs_oid": "022478dd04398c5bdb545a5be0a6437ecc2eb53d1dbd29edafcfff4b3ddf0a41"
+    },
+    {
+      "path": "model-00003-of-00014.safetensors",
+      "size": 4115586752,
+      "lfs_oid": "47aee9e7b9d5bedb215042c01ccededd9bd9c30b0dddea862dc2506b9d6c74de"
+    },
+    {
+      "path": "model-00004-of-00014.safetensors",
+      "size": 4625017896,
+      "lfs_oid": "f6c2752acda607b1d5ca52df9e75c1b9b2761e6875ff10c9bd6ddac473c0262e"
+    },
+    {
+      "path": "model-00005-of-00014.safetensors",
+      "size": 4115586696,
+      "lfs_oid": "0c8dd401544c31cb93b8459eee7da20ea2a07626a59455d7d92b85257df9b46c"
+    },
+    {
+      "path": "model-00006-of-00014.safetensors",
+      "size": 4625017856,
+      "lfs_oid": "28d839f2e027985a8b14e45f2323798862eddb7770ee9800ea6b7c803abee489"
+    },
+    {
+      "path": "model-00007-of-00014.safetensors",
+      "size": 4060267176,
+      "lfs_oid": "c8958c5f183c04f6ea959cfd90562b5128124154b2bbf979b8a22b9405b30ed8"
+    },
+    {
+      "path": "model-00008-of-00014.safetensors",
+      "size": 4625017896,
+      "lfs_oid": "bf1f2a88868ffc37d520dcf77d26f0e823710b5e682d473ff10f6974fa3b7517"
+    },
+    {
+      "path": "model-00009-of-00014.safetensors",
+      "size": 4170906304,
+      "lfs_oid": "f72d34a4004241b45c332b61f8ffa124e9a913bc1ab442b66e717d3e94e741ce"
+    },
+    {
+      "path": "model-00010-of-00014.safetensors",
+      "size": 4625017896,
+      "lfs_oid": "f48c867c2cb0a44bfc2f8768cb98e4aec9a350946fceacfebdcad5d32ad4a471"
+    },
+    {
+      "path": "model-00011-of-00014.safetensors",
+      "size": 4115586752,
+      "lfs_oid": "a06851b2cfd35f48722f823bc1ab8f7bcb4a878a5b8e975f4d3544f230454eeb"
+    },
+    {
+      "path": "model-00012-of-00014.safetensors",
+      "size": 4064660808,
+      "lfs_oid": "3af33667c307e20ae2a7648ea52653de46dd0171601ec5c696e47a2f5d5bf1e4"
+    },
+    {
+      "path": "model-00013-of-00014.safetensors",
+      "size": 4625017896,
+      "lfs_oid": "bcbcb74b043e071d1e05471d500d74dcf661175e00878ed302ccdf1801a75aef"
+    },
+    {
+      "path": "model-00014-of-00014.safetensors",
+      "size": 4115586736,
+      "lfs_oid": "54b1be1609696c307cc5ca117b1fa54feaddebffa04e9c2db117652a01964230"
+    },
+    {
+      "path": "original/model--00001-of-00007.safetensors",
+      "size": 10544040680,
+      "lfs_oid": "68a8dc1f8e2e5996cb702f14332a25ddf3463daeab2df68e21ca09ef181203c3"
+    },
+    {
+      "path": "original/model--00002-of-00007.safetensors",
+      "size": 10488721680,
+      "lfs_oid": "19b8f0d5c7dc3195c61a711d08384a1f85624f018186da541585c0f97ac61020"
+    },
+    {
+      "path": "original/model--00003-of-00007.safetensors",
+      "size": 10488721688,
+      "lfs_oid": "0dbccd746d50e9543e8016d0a43ab4487c7f86d72349b1ef17abdfec509d0701"
+    },
+    {
+      "path": "original/model--00004-of-00007.safetensors",
+      "size": 10488721672,
+      "lfs_oid": "bcc73cf6d18f96a2e62428758463157cc12768f410873152a50d3929a64cd049"
+    },
+    {
+      "path": "original/model--00005-of-00007.safetensors",
+      "size": 10488721680,
+      "lfs_oid": "15fd69843e9cc6fdf2db0efe0cf0979b49a6ba84b3a38169b2fabc5479d04a7d"
+    },
+    {
+      "path": "original/model--00006-of-00007.safetensors",
+      "size": 10433402600,
+      "lfs_oid": "3aedef2ee0a5a78a003b3f74fd6883033946b80097bf41e4f4715d95066f0588"
+    },
+    {
+      "path": "original/model--00007-of-00007.safetensors",
+      "size": 2316539800,
+      "lfs_oid": "20d5dfcad1ed6c50aa3c0da7d3f08828dba72b5f58686a987bf3a8f01659cda6"
+    }
+  ],
+  "weight_bytes": 195736016552,
+  "weight_gb": 195.736,
+  "config": {
+    "architectures": [
+      "GptOssForCausalLM"
+    ],
+    "attention_bias": true,
+    "attention_dropout": 0,
+    "eos_token_id": 200002,
+    "experts_per_token": 4,
+    "head_dim": 64,
+    "hidden_act": "silu",
+    "hidden_size": 2880,
+    "initial_context_length": 4096,
+    "initializer_range": 0.02,
+    "intermediate_size": 2880,
+    "layer_types": [
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "full_attention"
+    ],
+    "max_position_embeddings": 131072,
+    "model_type": "gpt_oss",
+    "num_attention_heads": 64,
+    "num_experts_per_tok": 4,
+    "num_hidden_layers": 36,
+    "num_key_value_heads": 8,
+    "num_local_experts": 128,
+    "output_router_logits": false,
+    "pad_token_id": 199999,
+    "quantization_config": {
+      "modules_to_not_convert": [
+        "model.layers.*.self_attn",
+        "model.layers.*.mlp.router",
+        "model.embed_tokens",
+        "lm_head"
+      ],
+      "quant_method": "mxfp4"
+    },
+    "rms_norm_eps": 0.00001,
+    "rope_scaling": {
+      "beta_fast": 32,
+      "beta_slow": 1,
+      "factor": 32,
+      "original_max_position_embeddings": 4096,
+      "rope_type": "yarn",
+      "truncate": false
+    },
+    "rope_theta": 150000,
+    "router_aux_loss_coef": 0.9,
+    "sliding_window": 128,
+    "swiglu_limit": 7,
+    "tie_word_embeddings": false,
+    "transformers_version": "4.55.0.dev0",
+    "use_cache": true,
+    "vocab_size": 201088
+  },
+  "tokenizer_config_keys": [
+    "added_tokens_decoder",
+    "bos_token",
+    "clean_up_tokenization_spaces",
+    "eos_token",
+    "extra_special_tokens",
+    "model_input_names",
+    "model_max_length",
+    "pad_token",
+    "tokenizer_class"
+  ],
+  "has_chat_template": false,
+  "tokenizer_class": "PreTrainedTokenizerFast",
+  "generation_config": {
+    "bos_token_id": 199998,
+    "do_sample": true,
+    "eos_token_id": [
+      200002,
+      199999,
+      200012
+    ],
+    "pad_token_id": 199999,
+    "transformers_version": "4.55.0.dev0"
+  }
+}

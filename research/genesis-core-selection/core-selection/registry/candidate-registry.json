@@ -1,0 +1,618 @@
+{
+  "meta": {
+    "project": "Genesis Core",
+    "route": "Genesis Core（非 Research 蒸馏路线）",
+    "audit_date": "2026-12-29",
+    "timezone": "Asia/Shanghai",
+    "base_branch": "research/genesis-core-selection",
+    "base_sha": "be8fdbd243c5708d6b9f0949712ee501798054da",
+    "working_branch": "research/genesis-core-benchmark-v1",
+    "evidence_labels": [
+      "已实际执行",
+      "模拟验证",
+      "静态代码审计",
+      "厂商公开数据",
+      "理论估算",
+      "尚未验证"
+    ],
+    "note": "SmolLM2-360M/135M 仅为训练方法验证模型，不是核心候选。",
+    "formal_candidate_limit": 5,
+    "max_new_additions": 2
+  },
+  "formal_candidates": [
+    {
+      "candidate_id": "A",
+      "model_id": "google/gemma-4-12B-it",
+      "paired_base": "google/gemma-4-12B",
+      "organization": "Google",
+      "revision_it": "43c9d014b231474fa7212dbb48a762566c2b255d",
+      "revision_base": "1a2c7729392586f5ecddae8807ee2ef741eabb9a",
+      "release_date": "2026-05-23",
+      "last_modified_it": "2026-10-30T15:47:58.000Z",
+      "architecture": "Gemma4UnifiedForConditionalGeneration（稠密，局部/全局混合注意力，统一多模态）",
+      "total_parameters": "约 11.95B（厂商/既有档案）",
+      "active_parameters": "约 11.95B（稠密）",
+      "weight_size_bytes": 23919549408,
+      "weight_size_gb": 23.92,
+      "weight_dtype": "bfloat16",
+      "weight_files": [
+        {
+          "path": "model.safetensors",
+          "size": 23919549408,
+          "lfs_oid": "5a84cb313260ac447237b890387116dfa8682e49a6b44bc585ae8353abbff18d"
+        }
+      ],
+      "context_length": "256K（既有档案；config 文本侧需实测确认）",
+      "tokenizer": "Gemma 4 词表约 262K",
+      "chat_template": "需从 processor/tokenizer 模板加载；本次 tokenizer_config 未直接含 chat_template 字段",
+      "base_or_instruct": "instruct（另有 base）",
+      "license": "Apache-2.0",
+      "license_link": "https://ai.google.dev/gemma/docs/gemma_4_license",
+      "commercial_use": true,
+      "fine_tuning_permission": true,
+      "distillation_permission": true,
+      "redistribution_permission": true,
+      "derivative_model_requirements": "保留 Apache 声明与 NOTICE",
+      "branding_requirements": "无 Llama 式强制命名；遵循 Apache 署名",
+      "attribution_requirements": "保留版权与许可声明",
+      "acceptable_use_policy": "见 Gemma 文档站；本次未全文复述",
+      "download_access": "开放，gated=false",
+      "framework_support": [
+        "transformers",
+        "vLLM",
+        "SGLang",
+        "Axolotl（既有档案）"
+      ],
+      "gated": false,
+      "auto_map_trust_remote_code": false,
+      "multimodal": [
+        "text",
+        "image",
+        "audio",
+        "video"
+      ],
+      "evidence_label": "厂商公开数据",
+      "verification_today": "已实际执行（HF API + config + 权重清单，2026-12-29）",
+      "permissions_14": {
+        "1_legal_download": {
+          "answer": "是",
+          "note": "gated=false，本机可访问元数据"
+        },
+        "2_self_host_deploy": {
+          "answer": "是",
+          "note": "开放权重"
+        },
+        "3_commercial_inference": {
+          "answer": "是",
+          "note": "Apache-2.0"
+        },
+        "4_continued_pretrain": {
+          "answer": "是",
+          "note": "Apache-2.0"
+        },
+        "5_sft": {
+          "answer": "是",
+          "note": "Apache-2.0"
+        },
+        "6_as_teacher": {
+          "answer": "是",
+          "note": "允许输出用于训练"
+        },
+        "7_as_student": {
+          "answer": "是",
+          "note": "有 base 与 it"
+        },
+        "8_synthetic_data": {
+          "answer": "是",
+          "note": "Apache-2.0"
+        },
+        "9_publish_modified": {
+          "answer": "是",
+          "note": "需保留许可声明"
+        },
+        "10_name_product_genesis": {
+          "answer": "是（暂定）",
+          "note": "Apache 无强制品牌前缀；最终需法务确认"
+        },
+        "11_required_attribution": {
+          "answer": "是，需保留",
+          "note": "版权与 LICENSE/NOTICE"
+        },
+        "12_user_scale_limits": {
+          "answer": "未发现",
+          "note": "厂商公开数据未见 MAU 门槛"
+        },
+        "13_geo_or_use_limits": {
+          "answer": "未见下载地区封锁",
+          "note": "与 Muse 不同；AUP 细节未全文审计"
+        },
+        "14_external_commercial_api": {
+          "answer": "否",
+          "note": "不依赖外部推理 API"
+        }
+      },
+      "openness": {
+        "open_weights": true,
+        "open_source_code": "部分（transformers 实现；训练代码非完整开放数据集）",
+        "open_training_code": false,
+        "open_training_data": false,
+        "commercial_use_allowed": true,
+        "modify_redistribute_allowed": true,
+        "fully_independent_train_from_scratch": false
+      }
+    },
+    {
+      "candidate_id": "B",
+      "model_id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "paired_base": "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-Base-BF16",
+      "organization": "NVIDIA",
+      "revision": "382ac0c782af4bf77e1648df08cbfd219b99dcf1",
+      "release_date": "2026-12-18",
+      "last_modified": "2026-12-23T22:19:24.000Z",
+      "architecture": "NemotronH 混合：Mamba + MoE + Attention（hybrid_override_pattern；52 层；n_routed_experts=128，num_experts_per_tok=6）",
+      "total_parameters": "约 31.58B",
+      "active_parameters": "约 3B（厂商/既有档案；激活≠显存）",
+      "weight_size_bytes": 63157000000,
+      "weight_size_gb": 63.16,
+      "weight_dtype": "bfloat16",
+      "weight_files_count": 13,
+      "context_length": 1048576,
+      "tokenizer": "词表 131072",
+      "chat_template": "模型卡示例使用 qwen3_coder 解析器；模板需按官方加载",
+      "base_or_instruct": "instruct/后训练；存在同源 base",
+      "license": "OpenMDW-1.1",
+      "license_link": "https://openmdw.ai/license/1-1/",
+      "commercial_use": true,
+      "fine_tuning_permission": true,
+      "distillation_permission": true,
+      "redistribution_permission": true,
+      "derivative_model_requirements": "分发时保留协议副本与来源声明；专利诉讼可终止授权",
+      "branding_requirements": "未见强制产品名前缀",
+      "attribution_requirements": "保留版权与来源通知",
+      "acceptable_use_policy": "见 OpenMDW；输出使用不施加额外限制（协议原文）",
+      "download_access": "开放，gated=false",
+      "framework_support": [
+        "transformers（nemotron_h，auto_map/trust_remote_code）",
+        "vLLM（模型卡示例）"
+      ],
+      "gated": false,
+      "auto_map_trust_remote_code": true,
+      "multimodal": [
+        "text"
+      ],
+      "special_ops": [
+        "use_mamba_kernels",
+        "MoE 路由"
+      ],
+      "evidence_label": "厂商公开数据",
+      "verification_today": "已实际执行（HF API + config + 13 分片清单，2026-12-29）",
+      "permissions_14": {
+        "1_legal_download": {
+          "answer": "是",
+          "note": "gated=false"
+        },
+        "2_self_host_deploy": {
+          "answer": "是",
+          "note": "开放权重"
+        },
+        "3_commercial_inference": {
+          "answer": "是",
+          "note": "OpenMDW-1.1"
+        },
+        "4_continued_pretrain": {
+          "answer": "是",
+          "note": "协议允许 deal without restriction（需合规分发）"
+        },
+        "5_sft": {
+          "answer": "是",
+          "note": "同左；工程上依赖专用内核（尚未验证）"
+        },
+        "6_as_teacher": {
+          "answer": "是",
+          "note": "对输出不施加限制（协议原文）"
+        },
+        "7_as_student": {
+          "answer": "是",
+          "note": "有同源 base"
+        },
+        "8_synthetic_data": {
+          "answer": "是",
+          "note": "输出无额外限制"
+        },
+        "9_publish_modified": {
+          "answer": "是",
+          "note": "需保留协议与通知"
+        },
+        "10_name_product_genesis": {
+          "answer": "是（暂定）",
+          "note": "未见强制 NVIDIA/Nemotron 产品名前缀"
+        },
+        "11_required_attribution": {
+          "answer": "是",
+          "note": "保留协议与来源声明"
+        },
+        "12_user_scale_limits": {
+          "answer": "未发现",
+          "note": ""
+        },
+        "13_geo_or_use_limits": {
+          "answer": "未见",
+          "note": "专利诉讼终止条款需注意"
+        },
+        "14_external_commercial_api": {
+          "answer": "否",
+          "note": ""
+        }
+      },
+      "openness": {
+        "open_weights": true,
+        "open_source_code": "部分（transformers auto_map）",
+        "open_training_code": false,
+        "open_training_data": false,
+        "commercial_use_allowed": true,
+        "modify_redistribute_allowed": true,
+        "fully_independent_train_from_scratch": false
+      }
+    },
+    {
+      "candidate_id": "C",
+      "model_id": "openai/gpt-oss-120b",
+      "paired_base": null,
+      "organization": "OpenAI",
+      "revision": "b5c939de8f754692c1647ca79fbf85e8c1e70f8a",
+      "release_date": "2025-08-04",
+      "last_modified": "2025-08-26T17:25:03.000Z",
+      "architecture": "GptOssForCausalLM，MoE（128 专家取 4），MXFP4 权重",
+      "total_parameters": "约 117B",
+      "active_parameters": "约 5.1B（模型卡/既有档案）",
+      "weight_size_hf_root_gb": 65.25,
+      "weight_size_note": "仓库含 root HF 分片约 65GB + original/ + metal/ 副本；部署以 HF MXFP4 分片计约 65GB，不是 195GB 全仓求和",
+      "weight_dtype": "mxfp4（MoE 权重）；注意力/路由/嵌入等未量化模块除外",
+      "weight_files_count_root": 15,
+      "context_length": 131072,
+      "tokenizer": "词表 201088，Harmony 消息协议",
+      "chat_template": "Harmony 协议（openai/harmony）",
+      "base_or_instruct": "仅后训练版；未找到 base",
+      "license": "Apache-2.0",
+      "commercial_use": true,
+      "fine_tuning_permission": true,
+      "distillation_permission": true,
+      "redistribution_permission": true,
+      "derivative_model_requirements": "保留 Apache 声明",
+      "branding_requirements": "无强制品牌前缀",
+      "attribution_requirements": "保留版权与许可",
+      "acceptable_use_policy": "见模型卡",
+      "download_access": "开放，gated=false",
+      "framework_support": [
+        "transformers",
+        "vLLM",
+        "TRL",
+        "verl（既有档案）"
+      ],
+      "gated": false,
+      "auto_map_trust_remote_code": false,
+      "multimodal": [
+        "text"
+      ],
+      "evidence_label": "厂商公开数据",
+      "verification_today": "已实际执行（HF API + config + 权重分目录统计，2026-12-29）",
+      "permissions_14": {
+        "1_legal_download": {
+          "answer": "是",
+          "note": "gated=false"
+        },
+        "2_self_host_deploy": {
+          "answer": "是",
+          "note": ""
+        },
+        "3_commercial_inference": {
+          "answer": "是",
+          "note": "Apache-2.0"
+        },
+        "4_continued_pretrain": {
+          "answer": "是（法律）/工程受限",
+          "note": "无 base；继续预训练可行性尚未验证"
+        },
+        "5_sft": {
+          "answer": "是",
+          "note": "模型卡称可在单 H100 节点微调（厂商公开数据）"
+        },
+        "6_as_teacher": {
+          "answer": "是",
+          "note": ""
+        },
+        "7_as_student": {
+          "answer": "是（SFT）",
+          "note": "无 base 限制完全预训练路径"
+        },
+        "8_synthetic_data": {
+          "answer": "是",
+          "note": ""
+        },
+        "9_publish_modified": {
+          "answer": "是",
+          "note": "保留 Apache 声明"
+        },
+        "10_name_product_genesis": {
+          "answer": "是（暂定）",
+          "note": ""
+        },
+        "11_required_attribution": {
+          "answer": "是",
+          "note": ""
+        },
+        "12_user_scale_limits": {
+          "answer": "未发现",
+          "note": ""
+        },
+        "13_geo_or_use_limits": {
+          "answer": "未见下载封锁",
+          "note": ""
+        },
+        "14_external_commercial_api": {
+          "answer": "否",
+          "note": "开放权重本地部署"
+        }
+      },
+      "openness": {
+        "open_weights": true,
+        "open_source_code": "部分（openai/gpt-oss、harmony）",
+        "open_training_code": false,
+        "open_training_data": false,
+        "commercial_use_allowed": true,
+        "modify_redistribute_allowed": true,
+        "fully_independent_train_from_scratch": false
+      }
+    },
+    {
+      "candidate_id": "D",
+      "model_id": "Qwen/Qwen4-35B-A3B",
+      "paired_base": null,
+      "organization": "Alibaba / Qwen",
+      "revision": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+      "last_modified": "2026-12-08T06:25:25.000Z",
+      "architecture": "Qwen4MoeForConditionalGeneration（256 专家取 8）",
+      "total_parameters": "约 35B（名称）",
+      "active_parameters": "约 3B（名称 A3B；激活≠显存）",
+      "weight_size_gb": 113.65,
+      "weight_dtype": "未在顶层 config 明确；按文件体积符合 BF16 量级（理论估算）",
+      "context_length": 1048576,
+      "tokenizer": "词表 248320",
+      "chat_template": "需按 Qwen4 官方模板",
+      "base_or_instruct": "条件生成/指令向（pipeline image-text-to-text）",
+      "license": "Apache-2.0",
+      "commercial_use": true,
+      "fine_tuning_permission": true,
+      "distillation_permission": true,
+      "redistribution_permission": true,
+      "derivative_model_requirements": "保留 Apache 声明",
+      "branding_requirements": "未见强制 Qwen 产品名前缀（暂定）",
+      "attribution_requirements": "保留版权与许可",
+      "download_access": "开放，gated=false",
+      "framework_support": [
+        "transformers"
+      ],
+      "gated": false,
+      "multimodal": [
+        "image-text-to-text"
+      ],
+      "added_reason": "明确优势：中文生态与厂商背景、Apache-2.0、MoE 低激活、长上下文；用于对照中文与成本，不因出现新模型推迟原三候选。",
+      "evidence_label": "厂商公开数据",
+      "verification_today": "已实际执行（HF API + config + 权重体积，2026-12-29）",
+      "permissions_14": {
+        "1_legal_download": {
+          "answer": "是",
+          "note": ""
+        },
+        "2_self_host_deploy": {
+          "answer": "是",
+          "note": ""
+        },
+        "3_commercial_inference": {
+          "answer": "是",
+          "note": "Apache-2.0"
+        },
+        "4_continued_pretrain": {
+          "answer": "是",
+          "note": "是否有独立 base 未在本次完全核对"
+        },
+        "5_sft": {
+          "answer": "是",
+          "note": ""
+        },
+        "6_as_teacher": {
+          "answer": "是",
+          "note": ""
+        },
+        "7_as_student": {
+          "answer": "是",
+          "note": ""
+        },
+        "8_synthetic_data": {
+          "answer": "是",
+          "note": ""
+        },
+        "9_publish_modified": {
+          "answer": "是",
+          "note": ""
+        },
+        "10_name_product_genesis": {
+          "answer": "是（暂定）",
+          "note": ""
+        },
+        "11_required_attribution": {
+          "answer": "是",
+          "note": ""
+        },
+        "12_user_scale_limits": {
+          "answer": "未发现",
+          "note": ""
+        },
+        "13_geo_or_use_limits": {
+          "answer": "未见",
+          "note": ""
+        },
+        "14_external_commercial_api": {
+          "answer": "否",
+          "note": ""
+        }
+      },
+      "openness": {
+        "open_weights": true,
+        "open_source_code": "部分",
+        "open_training_code": false,
+        "open_training_data": false,
+        "commercial_use_allowed": true,
+        "modify_redistribute_allowed": true,
+        "fully_independent_train_from_scratch": false
+      }
+    },
+    {
+      "candidate_id": "E",
+      "model_id": "google/gemma-4-E2B-it",
+      "paired_base": null,
+      "organization": "Google",
+      "revision": "4adf15748de9e1a0097b6274cee9c15836c41c37",
+      "last_modified": "2026-11-03T16:10:29.000Z",
+      "architecture": "Gemma4ForConditionalGeneration（小规格）",
+      "total_parameters": "约 5.12B（含嵌入，既有档案）",
+      "active_parameters": "稠密小规格",
+      "weight_size_gb": 10.25,
+      "weight_dtype": "bfloat16",
+      "context_length": 131072,
+      "tokenizer": "词表 262144",
+      "base_or_instruct": "instruct",
+      "license": "Apache-2.0",
+      "license_link": "https://ai.google.dev/gemma/docs/gemma_4_license",
+      "commercial_use": true,
+      "fine_tuning_permission": true,
+      "distillation_permission": true,
+      "redistribution_permission": true,
+      "download_access": "开放，gated=false",
+      "framework_support": [
+        "transformers"
+      ],
+      "gated": false,
+      "added_reason": "明确成本与工程优势：约 10GB 权重，适合作为 Genesis Lite / 低成本备用与后训练冒烟对照；不替代 12B 作为主 Core 假设。",
+      "role_hint": "Lite / Backup 对照",
+      "evidence_label": "厂商公开数据",
+      "verification_today": "已实际执行（HF API + 权重体积，2026-12-29）",
+      "permissions_14": {
+        "1_legal_download": {
+          "answer": "是",
+          "note": ""
+        },
+        "2_self_host_deploy": {
+          "answer": "是",
+          "note": ""
+        },
+        "3_commercial_inference": {
+          "answer": "是",
+          "note": ""
+        },
+        "4_continued_pretrain": {
+          "answer": "是",
+          "note": ""
+        },
+        "5_sft": {
+          "answer": "是",
+          "note": ""
+        },
+        "6_as_teacher": {
+          "answer": "有限",
+          "note": "能力上限可能不足以当主教师"
+        },
+        "7_as_student": {
+          "answer": "是",
+          "note": ""
+        },
+        "8_synthetic_data": {
+          "answer": "是",
+          "note": ""
+        },
+        "9_publish_modified": {
+          "answer": "是",
+          "note": ""
+        },
+        "10_name_product_genesis": {
+          "answer": "是（暂定）",
+          "note": ""
+        },
+        "11_required_attribution": {
+          "answer": "是",
+          "note": ""
+        },
+        "12_user_scale_limits": {
+          "answer": "未发现",
+          "note": ""
+        },
+        "13_geo_or_use_limits": {
+          "answer": "未见",
+          "note": ""
+        },
+        "14_external_commercial_api": {
+          "answer": "否",
+          "note": ""
+        }
+      },
+      "openness": {
+        "open_weights": true,
+        "open_source_code": "部分",
+        "open_training_code": false,
+        "open_training_data": false,
+        "commercial_use_allowed": true,
+        "modify_redistribute_allowed": true,
+        "fully_independent_train_from_scratch": false
+      }
+    }
+  ],
+  "surveyed_not_formal": [
+    {
+      "model_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "license": "MIT",
+      "weight_gb": 510.3,
+      "reason_rejected": "MIT 许可优，但权重约 510GB，超出当前 100–1000 元选型租赁预算的首轮可测范围；不推迟三候选测试。"
+    },
+    {
+      "model_id": "zai-org/GLM-5.3-Flash",
+      "license": "MIT",
+      "weight_gb": 328.34,
+      "reason_rejected": "MIT 优，体积过大，首轮不纳入正式对照。"
+    },
+    {
+      "model_id": "zai-org/GLM-5.4",
+      "license": "other",
+      "reason_rejected": "自定义许可，需额外合规；且非明确优于现有 Apache 候选。"
+    },
+    {
+      "model_id": "moonshotai/Kimi-K3.1-Pro",
+      "license": "other (kimi)",
+      "reason_rejected": "自定义许可含 MaaS/收入门槛（既有审查）。"
+    },
+    {
+      "model_id": "MiniMaxAI/MiniMax-M3.1-Flash",
+      "license": "minimax-community",
+      "reason_rejected": "商业条款更紧（既有审查）。"
+    },
+    {
+      "model_id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "license": "mistral-5-ecosystem",
+      "reason_rejected": "Preview + 自定义许可 + 非标准 transformers 格式。"
+    },
+    {
+      "model_id": "meta-models/Muse-Glimmer-1.5-30B",
+      "license": "Apache-2.0",
+      "reason_rejected": "本地区下载 403（既有探针）；USAGE_POLICY 未读到。"
+    },
+    {
+      "model_id": "Qwen/Qwen3.8-27B",
+      "license": "Apache-2.0",
+      "weight_gb": 55.56,
+      "reason_rejected": "有价值，但已加入 Qwen4-35B-A3B；正式候选名额用满前优先 MoE 成本对照，Qwen3.8 留作后续补充而非本轮正式 5。"
+    },
+    {
+      "model_id": "HuggingFaceTB/SmolLM2-360M",
+      "reason_rejected": "训练方法验证模型，明确排除出 Core 候选。"
+    }
+  ]
+}

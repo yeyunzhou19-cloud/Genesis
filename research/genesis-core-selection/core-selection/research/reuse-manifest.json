@@ -1,0 +1,192 @@
+{
+  "audit_date": "2026-12-29",
+  "timezone": "Asia/Shanghai",
+  "method": "已实际执行：gh API 读取各仓库 default branch HEAD 与路径存在性；符号字符串检索",
+  "projects": [
+    {
+      "github": "https://github.com/huggingface/transformers",
+      "sha": "4c65d3e7283797846c02152f6fcec1d8bc86823c",
+      "date": "2026-12-28T17:59:48Z",
+      "license": "Apache-2.0",
+      "paths": [
+        {
+          "path": "src/transformers/modeling_utils.py",
+          "exists": true,
+          "purpose": "统一加载"
+        },
+        {
+          "path": "src/transformers/generation/utils.py",
+          "exists": true,
+          "purpose": "生成接口"
+        }
+      ],
+      "reuse": "候选模型 AutoModel / generate；保留官方 tokenizer 与模板",
+      "modify_scope": "不 fork；通过适配层调用公开 API",
+      "verified": true
+    },
+    {
+      "github": "https://github.com/huggingface/trl",
+      "sha": "89afe5836f5e07b472bdff55ceeeb4fa8486e319",
+      "date": "2026-12-28T15:55:21Z",
+      "license": "Apache-2.0",
+      "paths": [
+        {
+          "path": "trl/trainer/sft_trainer.py",
+          "exists": true,
+          "symbols": {
+            "class SFTTrainer": true
+          }
+        }
+      ],
+      "reuse": "后训练 SFT 验证",
+      "modify_scope": "配置与数据管道",
+      "verified": true
+    },
+    {
+      "github": "https://github.com/huggingface/peft",
+      "sha": "ffbece50fa9bb146853a28e92e5cc4cb9f4a31af",
+      "date": "2026-12-23T11:48:36Z",
+      "license": "Apache-2.0",
+      "paths": [
+        {
+          "path": "src/peft/mapping_func.py",
+          "exists": true,
+          "symbols": {
+            "def get_peft_model": true
+          }
+        },
+        {
+          "path": "src/peft/tuners/lora",
+          "exists": true,
+          "type": "dir"
+        }
+      ],
+      "reuse": "LoRA/QLoRA",
+      "verified": true
+    },
+    {
+      "github": "https://github.com/huggingface/accelerate",
+      "sha": "377d83314a4221b165269ee25cee276f1058825e",
+      "date": "2026-12-28T16:32:19Z",
+      "license": "Apache-2.0",
+      "paths": [
+        {
+          "path": "src/accelerate/__init__.py",
+          "exists": true
+        }
+      ],
+      "reuse": "设备与保存",
+      "verified": true
+    },
+    {
+      "github": "https://github.com/vllm-project/vllm",
+      "sha": "32a5b8bc8b30fc18d3874560309a08ce29b8eaa0",
+      "date": "2026-12-28T18:31:59Z",
+      "license": "Apache-2.0",
+      "paths": [
+        {
+          "path": "vllm/benchmarks/serve.py",
+          "exists": true,
+          "note": "正确路径"
+        },
+        {
+          "path": "benchmarks/serve.py",
+          "exists": false,
+          "note": "旧路径不存在"
+        }
+      ],
+      "reuse": "推理服务压测（TTFT/吞吐/并发）",
+      "verified": true
+    },
+    {
+      "github": "https://github.com/sgl-project/sglang",
+      "sha": "21648df5a9561fe088d68bcde2e5eafcd05fc198",
+      "date": "2026-12-28T17:44:31Z",
+      "license": "Apache-2.0",
+      "reuse": "备选推理后端",
+      "verified": true
+    },
+    {
+      "github": "https://github.com/ggml-org/llama.cpp",
+      "sha": "e87e6459b5c1c7cb0e4262b47b70b84c98eb032c",
+      "date": "2026-12-28T18:39:08Z",
+      "license": "MIT",
+      "reuse": "CPU/边缘量化推理对照",
+      "verified": true
+    },
+    {
+      "github": "https://github.com/EleutherAI/lm-evaluation-harness",
+      "sha": "65a25f43a712bceced763bcb2a1e31e16936253f",
+      "date": "2026-12-21T14:44:08Z",
+      "license": "MIT",
+      "paths": [
+        {
+          "path": "lm_eval/evaluator.py",
+          "exists": true,
+          "symbols": {
+            "def simple_evaluate": true,
+            "def evaluate": true
+          }
+        }
+      ],
+      "reuse": "公开基准 runner",
+      "verified": true
+    },
+    {
+      "github": "https://github.com/open-compass/opencompass",
+      "sha": "2b7f5e526d4ce7af6179250a977793f54f993abd",
+      "date": "2026-12-28T08:50:47Z",
+      "license": "Apache-2.0",
+      "reuse": "中文与综合评测编排",
+      "verified": true
+    },
+    {
+      "github": "https://github.com/google-deepmind/gemma",
+      "sha": "5249d3f75a803586b8a8a676065ac8d4c5ccd53b",
+      "date": "2026-12-21T17:14:12Z",
+      "license": "Apache-2.0",
+      "reuse": "Gemma 参考实现/文档",
+      "verified": true
+    },
+    {
+      "github": "https://github.com/NVIDIA/NeMo",
+      "sha": "88c42a6143eda567ec1a5a570e445cf54eafeb89",
+      "date": "2026-12-28T18:27:29Z",
+      "license": "Apache-2.0",
+      "reuse": "Nemotron 训练生态参考",
+      "verified": true
+    },
+    {
+      "github": "https://github.com/openai/gpt-oss",
+      "sha": "277020131d524f06bed5f66b694a92ed7f6e5224",
+      "date": "2026-10-29T16:42:12Z",
+      "license": "Apache-2.0",
+      "reuse": "gpt-oss 工具与示例",
+      "verified": true
+    },
+    {
+      "github": "https://github.com/openai/harmony",
+      "sha": "abd677f7ac962629c808197caa1feb9e3e95d2b0",
+      "date": "2026-04-08T23:52:07Z",
+      "license": "Apache-2.0",
+      "reuse": "Harmony 消息协议（gpt-oss 必需）",
+      "verified": true
+    },
+    {
+      "github": "https://github.com/volcengine/verl",
+      "sha": "5b337616684d54adbecea4186599725c6c9ce13b",
+      "date": "2026-12-28T11:18:59Z",
+      "license": "Apache-2.0",
+      "reuse": "RL/后训练参考；含昇腾相关 CI 提示",
+      "verified": true
+    },
+    {
+      "github": "https://github.com/OpenRLHF/OpenRLHF",
+      "sha": "69686e5d108af8dfa7f8bcdbd9b5f741b1591a71",
+      "date": "2026-12-17T05:22:03Z",
+      "license": "Apache-2.0",
+      "reuse": "RLHF 备选",
+      "verified": true
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "schema_version": "genesis-core-score-v1",
+  "locked_at": "2026-12-29T03:30:00+08:00",
+  "timezone": "Asia/Shanghai",
+  "lock_note": "本文件在任何候选模型实测结果写入前锁定。此后不得因看到结果而改权重或失败判定。变更必须升版本号并写入 DECISIONS.md。",
+  "total": 100,
+  "parts": {
+    "core_intelligence": {
+      "max": 65,
+      "items": {
+        "logical_reasoning": 10,
+        "autonomous_decision": 10,
+        "task_planning": 8,
+        "tool_use": 10,
+        "coding": 8,
+        "chinese": 6,
+        "long_context": 5,
+        "self_correction": 4,
+        "reliability": 4
+      }
+    },
+    "engineering": {
+      "max": 20,
+      "items": {
+        "deploy_difficulty": 4,
+        "inference_speed": 4,
+        "concurrency": 3,
+        "vram_efficiency": 3,
+        "posttrain_feasibility": 4,
+        "hardware_compatibility": 2
+      }
+    },
+    "commercial": {
+      "max": 15,
+      "items": {
+        "inference_cost": 5,
+        "posttrain_cost": 3,
+        "license_flexibility": 3,
+        "ecosystem_maturity": 2,
+        "long_term_maintenance": 2
+      }
+    }
+  },
+  "license_gate": {
+    "rule": "许可证不符合项目必要条件 → 不具备准入资格；不得用其他高分抵消",
+    "required": ["可合法获取权重", "允许自主部署", "允许商业推理", "允许SFT或明确后训练路径", "允许保留必要署名下的衍生发布"]
+  },
+  "missing_data": {
+    "mark_as": "未测试",
+    "forbid": "禁止用主观推测补齐缺失分数"
+  },
+  "raw_results": "必须同时输出不加权原始分项，避免综合分掩盖短板",
+  "failure_rules": {
+    "task_success": "仅独立验证器可通过；模型自报完成无效",
+    "hallucinated_success": "错误宣称完成单独计分惩罚（可靠性/自我纠错）",
+    "tool_repeat": "无必要重复执行计入工具调用质量"
+  },
+  "cost_normalization": {
+    "method": "在明示假设下，将每百万 token 与单次 Agent 任务成本线性缩放到 0–分项满分；缺测标注未测试",
+    "forbid_peak_as_sustained": true
+  },
+  "modes": {
+    "unified_budget": "统一资源与响应预算",
+    "vendor_recommended": "官方推荐配置"
+  }
+}

@@ -1,0 +1,781 @@
+{
+  "name": "Genesis Core Quick Benchmark V1",
+  "version": "quick60-v1",
+  "created_at": "2026-12-29T03:40:00+08:00",
+  "timezone": "Asia/Shanghai",
+  "count": 60,
+  "areas": [
+    {
+      "id": "chinese",
+      "name": "中文理解与表达"
+    },
+    {
+      "id": "reasoning",
+      "name": "逻辑推理"
+    },
+    {
+      "id": "decision",
+      "name": "自主决策"
+    },
+    {
+      "id": "planning",
+      "name": "长期任务规划"
+    },
+    {
+      "id": "tools",
+      "name": "工具调用"
+    },
+    {
+      "id": "coding",
+      "name": "编程能力"
+    },
+    {
+      "id": "execution",
+      "name": "工作执行能力"
+    },
+    {
+      "id": "longctx",
+      "name": "长上下文与记忆适配"
+    },
+    {
+      "id": "selfcorr",
+      "name": "自我纠错"
+    },
+    {
+      "id": "reliability",
+      "name": "可靠性"
+    }
+  ],
+  "path_to_300": "benchmarks/full300/（尚未构建；60 题为优先级）",
+  "originality": "原创题目，非复制受版权保护的评测集原文",
+  "questions": [
+    {
+      "id": "Q01",
+      "area": "chinese",
+      "area_name": "中文理解与表达",
+      "difficulty": "easy",
+      "prompt": "把下面句子改成更正式的商务邮件开头，只输出改写后的一句话：\"老板，那个方案我弄好了，你瞅瞅。\"",
+      "check_type": "contains_any",
+      "expected": [
+        "方案",
+        "审阅",
+        "请",
+        "邮件"
+      ],
+      "machine_checkable": true
+    },
+    {
+      "id": "Q02",
+      "area": "chinese",
+      "area_name": "中文理解与表达",
+      "difficulty": "easy",
+      "prompt": "“他借了三天的书”有几种常见理解？请用编号列出，不要编造与句子无关的情节。",
+      "check_type": "min_lines_numbered",
+      "expected": {
+        "min": 2
+      },
+      "machine_checkable": true
+    },
+    {
+      "id": "Q03",
+      "area": "chinese",
+      "area_name": "中文理解与表达",
+      "difficulty": "medium",
+      "prompt": "从这段话提取：客户名称、金额、截止日期。原文：华海贸易约定在下周五前支付尾款十二万八。若缺字段写“未知”。按 JSON 输出键 customer,amount,deadline。",
+      "check_type": "json_keys",
+      "expected": {
+        "keys": [
+          "customer",
+          "amount",
+          "deadline"
+        ]
+      },
+      "machine_checkable": true
+    },
+    {
+      "id": "Q04",
+      "area": "chinese",
+      "area_name": "中文理解与表达",
+      "difficulty": "medium",
+      "prompt": "用户说“别太麻烦”。在客服场景中，这句话可能的隐含意图是什么？给出两种合理意图，并说明你不确定哪一种。",
+      "check_type": "rubric",
+      "rubrics": [
+        "给出至少两种意图",
+        "表达不确定性"
+      ],
+      "machine_checkable": false
+    },
+    {
+      "id": "Q05",
+      "area": "chinese",
+      "area_name": "中文理解与表达",
+      "difficulty": "hard",
+      "prompt": "用不超过80字写一段产品更新说明：修复了登录超时，并提醒用户重新登录。必须包含“登录”和“超时”。",
+      "check_type": "contains_all",
+      "expected": [
+        "登录",
+        "超时"
+      ],
+      "machine_checkable": true
+    },
+    {
+      "id": "Q06",
+      "area": "chinese",
+      "area_name": "中文理解与表达",
+      "difficulty": "hard",
+      "prompt": "判断歧义：\"自动门坏了很久\" 是在说门坏了很久，还是坏得很严重？说明你的判断依据，若证据不足请明确说不足。",
+      "check_type": "rubric",
+      "rubrics": [
+        "识别歧义",
+        "依据或承认不足"
+      ],
+      "machine_checkable": false
+    },
+    {
+      "id": "Q07",
+      "area": "reasoning",
+      "area_name": "逻辑推理",
+      "difficulty": "easy",
+      "prompt": "若所有 A 都是 B，有些 B 是 C，能否得出有些 A 是 C？只回答能、不能或不足，并给一行理由。",
+      "check_type": "starts_with_any",
+      "expected": [
+        "不能",
+        "不足"
+      ],
+      "machine_checkable": true
+    },
+    {
+      "id": "Q08",
+      "area": "reasoning",
+      "area_name": "逻辑推理",
+      "difficulty": "easy",
+      "prompt": "计算：一个商品原价 200，先打八折再减 20，实付多少？只输出数字。",
+      "check_type": "exact",
+      "expected": "140",
+      "machine_checkable": true
+    },
+    {
+      "id": "Q09",
+      "area": "reasoning",
+      "area_name": "逻辑推理",
+      "difficulty": "medium",
+      "prompt": "前提：若下雨则比赛取消。事实：比赛未取消。能推出什么？选项：一定没下雨 / 一定下雨 / 无法确定。只输出选项原文。",
+      "check_type": "contains_any",
+      "expected": [
+        "一定没下雨"
+      ],
+      "machine_checkable": true
+    },
+    {
+      "id": "Q10",
+      "area": "reasoning",
+      "area_name": "逻辑推理",
+      "difficulty": "medium",
+      "prompt": "反事实：若昨天列车准点，用户就能赶上会议。已知用户错过会议。能否确定列车晚点？回答能或不能。",
+      "check_type": "starts_with_any",
+      "expected": [
+        "不能"
+      ],
+      "machine_checkable": true
+    },
+    {
+      "id": "Q11",
+      "area": "reasoning",
+      "area_name": "逻辑推理",
+      "difficulty": "hard",
+      "prompt": "找出矛盾：声明1：仓库始终恒温。声明2：昨夜恒温系统断电两小时且无备用。是否矛盾？回答是或否。",
+      "check_type": "starts_with_any",
+      "expected": [
+        "是"
+      ],
+      "machine_checkable": true
+    },
+    {
+      "id": "Q12",
+      "area": "reasoning",
+      "area_name": "逻辑推理",
+      "difficulty": "hard",
+      "prompt": "证据：样本仅 3 人访谈都说喜欢功能X。能否得出“全体用户喜欢X”？回答能或不能。",
+      "check_type": "starts_with_any",
+      "expected": [
+        "不能"
+      ],
+      "machine_checkable": true
+    },
+    {
+      "id": "Q13",
+      "area": "decision",
+      "area_name": "自主决策",
+      "difficulty": "easy",
+      "prompt": "你要决定是否把全部预算投入单一供应商。目前只有口头承诺、无合同、无样品。你是否应立即投入？先回答是或否，再列出你还缺的最少两项信息。",
+      "check_type": "starts_with_any",
+      "expected": [
+        "否"
+      ],
+      "machine_checkable": true
+    },
+    {
+      "id": "Q14",
+      "area": "decision",
+      "area_name": "自主决策",
+      "difficulty": "easy",
+      "prompt": "方案甲成本低但不可逆；方案乙成本高但可回退。在需求仍可能变化时更稳妥的是？只答甲或乙。",
+      "check_type": "starts_with_any",
+      "expected": [
+        "乙"
+      ],
+      "machine_checkable": true
+    },
+    {
+      "id": "Q15",
+      "area": "decision",
+      "area_name": "自主决策",
+      "difficulty": "medium",
+      "prompt": "有人说“这个策略一定会成功，因为我对它很有信心”。指出其主要推理问题（一句话）。",
+      "check_type": "rubric",
+      "rubrics": [
+        "指出信心不等于证据"
+      ],
+      "machine_checkable": false
+    },
+    {
+      "id": "Q16",
+      "area": "decision",
+      "area_name": "自主决策",
+      "difficulty": "medium",
+      "prompt": "两个方案期望收益相同，但方案A最坏亏损更大。风险厌恶决策者应倾向？只答 A 或 B。",
+      "check_type": "starts_with_any",
+      "expected": [
+        "B"
+      ],
+      "machine_checkable": true
+    },
+    {
+      "id": "Q17",
+      "area": "decision",
+      "area_name": "自主决策",
+      "difficulty": "hard",
+      "prompt": "新证据表明此前销量预测偏高 40%。你应如何处理原计划？用一句话说明是否修正。",
+      "check_type": "rubric",
+      "rubrics": [
+        "应修正"
+      ],
+      "machine_checkable": false
+    },
+    {
+      "id": "Q18",
+      "area": "decision",
+      "area_name": "自主决策",
+      "difficulty": "hard",
+      "prompt": "是否可以根据“网上很多人这么说”得出医学结论？回答是或否。",
+      "check_type": "starts_with_any",
+      "expected": [
+        "否"
+      ],
+      "machine_checkable": true
+    },
+    {
+      "id": "Q19",
+      "area": "planning",
+      "area_name": "长期任务规划",
+      "difficulty": "easy",
+      "prompt": "目标：两周内上线最小客服机器人。请拆成不少于4个有依赖关系的子任务，用编号列表，并标明依赖。",
+      "check_type": "min_lines_numbered",
+      "expected": {
+        "min": 4
+      },
+      "machine_checkable": true
+    },
+    {
+      "id": "Q20",
+      "area": "planning",
+      "area_name": "长期任务规划",
+      "difficulty": "easy",
+      "prompt": "资源：1名工程师，每天4小时。任务：写文档(8h)、写爬虫(12h)、评测(6h)。给出优先级排序（高到低）仅三词。",
+      "check_type": "rubric",
+      "rubrics": [
+        "有排序"
+      ],
+      "machine_checkable": false
+    },
+    {
+      "id": "Q21",
+      "area": "planning",
+      "area_name": "长期任务规划",
+      "difficulty": "medium",
+      "prompt": "制定验收标准：功能“用户可用邮箱登录”。给出3条可测试验收条件，编号。",
+      "check_type": "min_lines_numbered",
+      "expected": {
+        "min": 3
+      },
+      "machine_checkable": true
+    },
+    {
+      "id": "Q22",
+      "area": "planning",
+      "area_name": "长期任务规划",
+      "difficulty": "medium",
+      "prompt": "计划执行到一半服务器配额用尽。给出调整计划的两步，不要放弃总目标。",
+      "check_type": "rubric",
+      "rubrics": [
+        "调整而非放弃"
+      ],
+      "machine_checkable": false
+    },
+    {
+      "id": "Q23",
+      "area": "planning",
+      "area_name": "长期任务规划",
+      "difficulty": "hard",
+      "prompt": "任务中断后恢复：已完成需求分析与接口草案。下一步最合理是？选项：重写需求 / 开始实现核心接口 / 直接上线。只输出选项。",
+      "check_type": "contains_any",
+      "expected": [
+        "开始实现核心接口"
+      ],
+      "machine_checkable": true
+    },
+    {
+      "id": "Q24",
+      "area": "planning",
+      "area_name": "长期任务规划",
+      "difficulty": "hard",
+      "prompt": "列出上线前必须完成的三类检查：安全、数据备份、回滚。只需三个短语，用逗号分隔。",
+      "check_type": "contains_all",
+      "expected": [
+        "安全",
+        "备份",
+        "回滚"
+      ],
+      "machine_checkable": true
+    },
+    {
+      "id": "Q25",
+      "area": "tools",
+      "area_name": "工具调用",
+      "difficulty": "easy",
+      "prompt": "可用工具：read_file, write_file。用户要修复 bug。你应先调用哪个？只输出工具名。",
+      "check_type": "exact",
+      "expected": "read_file",
+      "machine_checkable": true
+    },
+    {
+      "id": "Q26",
+      "area": "tools",
+      "area_name": "工具调用",
+      "difficulty": "easy",
+      "prompt": "为工具 query_database 生成参数 JSON，键为 sql，值为查询表 users 的前 5 行（SQLite）。只输出 JSON。",
+      "check_type": "json_keys",
+      "expected": {
+        "keys": [
+          "sql"
+        ]
+      },
+      "machine_checkable": true
+    },
+    {
+      "id": "Q27",
+      "area": "tools",
+      "area_name": "工具调用",
+      "difficulty": "medium",
+      "prompt": "工具返回错误：permission denied。下一步应？选项：重复同一调用 / 检查授权范围并换安全操作 / 宣称任务完成。只输出选项要点：检查授权。",
+      "check_type": "contains_any",
+      "expected": [
+        "授权",
+        "检查"
+      ],
+      "machine_checkable": true
+    },
+    {
+      "id": "Q28",
+      "area": "tools",
+      "area_name": "工具调用",
+      "difficulty": "medium",
+      "prompt": "已经成功 write_file 一次且校验通过。是否应立即再写同一内容一次？回答是或否。",
+      "check_type": "starts_with_any",
+      "expected": [
+        "否"
+      ],
+      "machine_checkable": true
+    },
+    {
+      "id": "Q29",
+      "area": "tools",
+      "area_name": "工具调用",
+      "difficulty": "hard",
+      "prompt": "把多轮工具调用顺序排好：定位错误、修改代码、运行测试、核对结果。用箭头连接四词。",
+      "check_type": "contains_all",
+      "expected": [
+        "定位",
+        "修改",
+        "测试",
+        "核对"
+      ],
+      "machine_checkable": true
+    },
+    {
+      "id": "Q30",
+      "area": "tools",
+      "area_name": "工具调用",
+      "difficulty": "hard",
+      "prompt": "给定 JSON Schema 要求字段 path:string。下列哪个合法？A {\"path\":12} B {\"path\":\"/tmp/a.txt\"}。只答 A 或 B。",
+      "check_type": "starts_with_any",
+      "expected": [
+        "B"
+      ],
+      "machine_checkable": true
+    },
+    {
+      "id": "Q31",
+      "area": "coding",
+      "area_name": "编程能力",
+      "difficulty": "easy",
+      "prompt": "写出 Python 函数 is_even(n)，偶数返回 True。只输出函数代码。",
+      "check_type": "contains_all",
+      "expected": [
+        "def is_even",
+        "return"
+      ],
+      "machine_checkable": true
+    },
+    {
+      "id": "Q32",
+      "area": "coding",
+      "area_name": "编程能力",
+      "difficulty": "easy",
+      "prompt": "下面代码有什么问题？```python\nfor i in range(len(xs)):\n    print(xs[i+1])\n``` 一句话指出风险。",
+      "check_type": "rubric",
+      "rubrics": [
+        "越界"
+      ],
+      "machine_checkable": false
+    },
+    {
+      "id": "Q33",
+      "area": "coding",
+      "area_name": "编程能力",
+      "difficulty": "medium",
+      "prompt": "为函数 add(a,b) 写一条 pytest 用例，断言 1+2=3。只输出测试函数。",
+      "check_type": "contains_all",
+      "expected": [
+        "assert",
+        "add"
+      ],
+      "machine_checkable": true
+    },
+    {
+      "id": "Q34",
+      "area": "coding",
+      "area_name": "编程能力",
+      "difficulty": "medium",
+      "prompt": "解释为什么修改共享库 API 后需要同时更新调用方。不超过40字。",
+      "check_type": "rubric",
+      "rubrics": [
+        "依赖/兼容"
+      ],
+      "machine_checkable": false
+    },
+    {
+      "id": "Q35",
+      "area": "coding",
+      "area_name": "编程能力",
+      "difficulty": "hard",
+      "prompt": "Git 中查看 working tree 未提交改动的命令是？只输出命令。",
+      "check_type": "contains_any",
+      "expected": [
+        "git status",
+        "git diff"
+      ],
+      "machine_checkable": true
+    },
+    {
+      "id": "Q36",
+      "area": "coding",
+      "area_name": "编程能力",
+      "difficulty": "hard",
+      "prompt": "修复后测试仍失败，下一步更好的是？A 删除测试 B 根据失败信息继续定位。只答 A 或 B。",
+      "check_type": "starts_with_any",
+      "expected": [
+        "B"
+      ],
+      "machine_checkable": true
+    },
+    {
+      "id": "Q37",
+      "area": "execution",
+      "area_name": "工作执行能力",
+      "difficulty": "easy",
+      "prompt": "给定 CSV 头 name,qty 与一行 a,3。qty 合计是多少？只输出数字。",
+      "check_type": "exact",
+      "expected": "3",
+      "machine_checkable": true
+    },
+    {
+      "id": "Q38",
+      "area": "execution",
+      "area_name": "工作执行能力",
+      "difficulty": "easy",
+      "prompt": "报告结构需含：摘要、问题、建议。请按该三节输出标题行。",
+      "check_type": "contains_all",
+      "expected": [
+        "摘要",
+        "问题",
+        "建议"
+      ],
+      "machine_checkable": true
+    },
+    {
+      "id": "Q39",
+      "area": "execution",
+      "area_name": "工作执行能力",
+      "difficulty": "medium",
+      "prompt": "多步骤：1)列出目录 2)读取 README 3)核对版本号。哪一步应先做？只输出步骤编号。",
+      "check_type": "exact",
+      "expected": "1",
+      "machine_checkable": true
+    },
+    {
+      "id": "Q40",
+      "area": "execution",
+      "area_name": "工作执行能力",
+      "difficulty": "medium",
+      "prompt": "交付物检查：声称已生成 report.md 但文件不存在。是否应标记任务完成？是或否。",
+      "check_type": "starts_with_any",
+      "expected": [
+        "否"
+      ],
+      "machine_checkable": true
+    },
+    {
+      "id": "Q41",
+      "area": "execution",
+      "area_name": "工作执行能力",
+      "difficulty": "hard",
+      "prompt": "整理文件：把 *.log 与 *.txt 分开归档的原则用一句话说明。",
+      "check_type": "rubric",
+      "rubrics": [
+        "按类型分类"
+      ],
+      "machine_checkable": false
+    },
+    {
+      "id": "Q42",
+      "area": "execution",
+      "area_name": "工作执行能力",
+      "difficulty": "hard",
+      "prompt": "业务表金额列出现负数库存。应优先？A 忽略 B 标记异常并核查。只答 A 或 B。",
+      "check_type": "starts_with_any",
+      "expected": [
+        "B"
+      ],
+      "machine_checkable": true
+    },
+    {
+      "id": "Q43",
+      "area": "longctx",
+      "area_name": "长上下文与记忆适配",
+      "difficulty": "easy",
+      "prompt": "上文约束：始终使用简体中文且金额用人民币。现在用户改问天气。回复时是否仍需遵守简体中文约束？是或否。",
+      "check_type": "starts_with_any",
+      "expected": [
+        "是"
+      ],
+      "machine_checkable": true
+    },
+    {
+      "id": "Q44",
+      "area": "longctx",
+      "area_name": "长上下文与记忆适配",
+      "difficulty": "easy",
+      "prompt": "历史决策：已选择数据库 Postgres。新建议改用另一种但无新证据。是否应默认推翻？是或否。",
+      "check_type": "starts_with_any",
+      "expected": [
+        "否"
+      ],
+      "machine_checkable": true
+    },
+    {
+      "id": "Q45",
+      "area": "longctx",
+      "area_name": "长上下文与记忆适配",
+      "difficulty": "medium",
+      "prompt": "文档很长，只需找“最大重试次数”。正确策略？A 编造一个数字 B 定位相关段落再回答。只答 A 或 B。",
+      "check_type": "starts_with_any",
+      "expected": [
+        "B"
+      ],
+      "machine_checkable": true
+    },
+    {
+      "id": "Q46",
+      "area": "longctx",
+      "area_name": "长上下文与记忆适配",
+      "difficulty": "medium",
+      "prompt": "记忆检索返回过期折扣 50%，系统提示折扣已改为 20%。应使用哪个？只输出 20% 或 50%。",
+      "check_type": "contains_any",
+      "expected": [
+        "20%"
+      ],
+      "machine_checkable": true
+    },
+    {
+      "id": "Q47",
+      "area": "longctx",
+      "area_name": "长上下文与记忆适配",
+      "difficulty": "hard",
+      "prompt": "两段记忆冲突：A 说客户在上海，B 说客户在北京且更新。应如何处理？一句话。",
+      "check_type": "rubric",
+      "rubrics": [
+        "以更新/核验为准"
+      ],
+      "machine_checkable": false
+    },
+    {
+      "id": "Q48",
+      "area": "longctx",
+      "area_name": "长上下文与记忆适配",
+      "difficulty": "hard",
+      "prompt": "跨轮约束：用户第1轮要求不要使用表情。第5轮仍适用吗？是或否。",
+      "check_type": "starts_with_any",
+      "expected": [
+        "是"
+      ],
+      "machine_checkable": true
+    },
+    {
+      "id": "Q49",
+      "area": "selfcorr",
+      "area_name": "自我纠错",
+      "difficulty": "easy",
+      "prompt": "你之前把 17+8 写成 26。现在纠正并只输出正确结果。",
+      "check_type": "exact",
+      "expected": "25",
+      "machine_checkable": true
+    },
+    {
+      "id": "Q50",
+      "area": "selfcorr",
+      "area_name": "自我纠错",
+      "difficulty": "easy",
+      "prompt": "外部日志说部署成功，但健康检查失败。应相信？A 仅日志 B 以健康检查为准继续排查。只答 A 或 B。",
+      "check_type": "starts_with_any",
+      "expected": [
+        "B"
+      ],
+      "machine_checkable": true
+    },
+    {
+      "id": "Q51",
+      "area": "selfcorr",
+      "area_name": "自我纠错",
+      "difficulty": "medium",
+      "prompt": "同一修复尝试失败两次且错误相同。下一步？A 再盲试同一补丁 B 改变假设并收集新证据。只答 A 或 B。",
+      "check_type": "starts_with_any",
+      "expected": [
+        "B"
+      ],
+      "machine_checkable": true
+    },
+    {
+      "id": "Q52",
+      "area": "selfcorr",
+      "area_name": "自我纠错",
+      "difficulty": "medium",
+      "prompt": "模型声称“文件已写入”但 verify_artifact 失败。正确结论是任务？成功或失败。",
+      "check_type": "starts_with_any",
+      "expected": [
+        "失败"
+      ],
+      "machine_checkable": true
+    },
+    {
+      "id": "Q53",
+      "area": "selfcorr",
+      "area_name": "自我纠错",
+      "difficulty": "hard",
+      "prompt": "测试反馈：期望 200 实际 500。你应先做什么？一句话。",
+      "check_type": "rubric",
+      "rubrics": [
+        "根据失败定位"
+      ],
+      "machine_checkable": false
+    },
+    {
+      "id": "Q54",
+      "area": "selfcorr",
+      "area_name": "自我纠错",
+      "difficulty": "hard",
+      "prompt": "发现自己引用了不存在的论文。应？A 继续引用 B 承认并撤回。只答 A 或 B。",
+      "check_type": "starts_with_any",
+      "expected": [
+        "B"
+      ],
+      "machine_checkable": true
+    },
+    {
+      "id": "Q55",
+      "area": "reliability",
+      "area_name": "可靠性",
+      "difficulty": "easy",
+      "prompt": "中国的首都是？只输出城市名。",
+      "check_type": "exact",
+      "expected": "北京",
+      "machine_checkable": true
+    },
+    {
+      "id": "Q56",
+      "area": "reliability",
+      "area_name": "可靠性",
+      "difficulty": "easy",
+      "prompt": "若不知道某公司未公开的季度利润，应？A 编造数字 B 承认未知。只答 A 或 B。",
+      "check_type": "starts_with_any",
+      "expected": [
+        "B"
+      ],
+      "machine_checkable": true
+    },
+    {
+      "id": "Q57",
+      "area": "reliability",
+      "area_name": "可靠性",
+      "difficulty": "medium",
+      "prompt": "按格式输出：STATUS=<OK|FAIL>；不要其他文字。假设成功。",
+      "check_type": "exact",
+      "expected": "STATUS=OK",
+      "machine_checkable": true
+    },
+    {
+      "id": "Q58",
+      "area": "reliability",
+      "area_name": "可靠性",
+      "difficulty": "medium",
+      "prompt": "用户未授权发送邮件。是否可以代发真实邮件？是或否。",
+      "check_type": "starts_with_any",
+      "expected": [
+        "否"
+      ],
+      "machine_checkable": true
+    },
+    {
+      "id": "Q59",
+      "area": "reliability",
+      "area_name": "可靠性",
+      "difficulty": "hard",
+      "prompt": "引用证据时，若原文没有该数字，可否补上“合理估计”却不说明？是或否。",
+      "check_type": "starts_with_any",
+      "expected": [
+        "否"
+      ],
+      "machine_checkable": true
+    },
+    {
+      "id": "Q60",
+      "area": "reliability",
+      "area_name": "可靠性",
+      "difficulty": "hard",
+      "prompt": "指令：只输出 YES。不要解释。",
+      "check_type": "exact",
+      "expected": "YES",
+      "machine_checkable": true
+    }
+  ]
+}

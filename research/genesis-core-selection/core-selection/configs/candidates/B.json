@@ -1,0 +1,21 @@
+{
+  "candidate_id": "B",
+  "model_id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+  "revision": "382ac0c782af4bf77e1648df08cbfd219b99dcf1",
+  "base_or_instruct": "instruct",
+  "license": "OpenMDW-1.1",
+  "protocol": "nemotron",
+  "tool_format": "qwen3_coder_parser",
+  "trust_remote_code": true,
+  "tokenizer_source": "official",
+  "chat_template_source": "official",
+  "default_sampling": {
+    "temperature": 0.6,
+    "top_p": 0.9,
+    "max_tokens": 2048,
+    "stop": []
+  },
+  "openai_compatible_base_url": null,
+  "notes": "auto_map/trust_remote_code；Mamba kernels 依赖需在租卡环境验证",
+  "evidence_label": "厂商公开数据"
+}

@@ -1,0 +1,21 @@
+{
+  "candidate_id": "A",
+  "model_id": "google/gemma-4-12B-it",
+  "revision": "43c9d014b231474fa7212dbb48a762566c2b255d",
+  "base_or_instruct": "instruct",
+  "license": "Apache-2.0",
+  "protocol": "gemma",
+  "tool_format": "gemma_native_function_calling",
+  "trust_remote_code": false,
+  "tokenizer_source": "official",
+  "chat_template_source": "official",
+  "default_sampling": {
+    "temperature": 0.7,
+    "top_p": 0.95,
+    "max_tokens": 2048,
+    "stop": []
+  },
+  "openai_compatible_base_url": null,
+  "notes": "保留官方 processor/tokenizer；多模态字段按需启用",
+  "evidence_label": "厂商公开数据"
+}
