@@ -1,0 +1,6 @@
+model=openai/gpt-oss-120b revision=b5c939de8f754692c1647ca79fbf85e8c1e70f8a host=127.0.0.1 port=8000 tp=1 max_model_len=8192 dry_run=1
+planned_command: python -m vllm.entrypoints.openai.api_server --model openai/gpt-oss-120b --revision b5c939de8f754692c1647ca79fbf85e8c1e70f8a --host 127.0.0.1 --port 8000 --tensor-parallel-size 1 --max-model-len 8192
+notes: Harmony required; prefer vLLM gptoss reasoning/tool parsers; do not overwrite weights.
+health: curl -s http://127.0.0.1:8000/v1/models
+Prefer: python3 gpt-oss-120b/tools/deploy_gpt_oss_120b.py --machine-label <label>
+DRY_RUN=1: not starting, not downloading.

@@ -1,0 +1,46 @@
+{
+  "schema": "genesis.gpt_oss_120b.hardware_detect.v1",
+  "evidence_label": "已实际执行",
+  "machine_label": "windows-4008",
+  "machineId": "adb94d83-07c9-4064-be6c-4c9181c027a9",
+  "access": "read_only_shell",
+  "collected_at_asia_shanghai": "2026-12-29T06:20:00+08:00",
+  "system": {
+    "computer_name": "4008",
+    "manufacturer": "MAXSUN",
+    "model": "MS-Terminator B550M-AFUN",
+    "os": "Microsoft Windows 11 企业版 LTSC 10.0.26200",
+    "cpu": "AMD Ryzen 5 5600 6-Core Processor",
+    "cores": 6,
+    "logical_processors": 12,
+    "ram_total_bytes": 25712947200
+  },
+  "gpu": [
+    {
+      "name": "NVIDIA GeForce RTX 5060",
+      "memory_total_mib": 8151,
+      "memory_used_mib": 1895,
+      "memory_free_mib": 5913,
+      "driver_version": "580.88",
+      "utilization_gpu_pct": 17
+    }
+  ],
+  "disks_approx_gib_free": {
+    "B": 85.8,
+    "C": 103.0,
+    "X": 678.0,
+    "Y": 5570.3
+  },
+  "observed_python_processes": [
+    {
+      "pid": 19832,
+      "note": "evaluate_sft.py Genesis-round4 pilot-E-s43"
+    },
+    {
+      "pid": 24504,
+      "note": "evaluate_sft.py Genesis-round4 pilot-E-s43 (larger RSS)"
+    }
+  ],
+  "actions_taken": "none_read_only",
+  "conclusion": "8GB VRAM cannot host GPT-OSS-120B formally; Round4 must not be disturbed"
+}

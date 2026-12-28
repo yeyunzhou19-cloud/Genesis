@@ -1,0 +1,8 @@
+{
+  "schema": "genesis.gpt_oss_120b.real_eval.v1",
+  "kind": "quick60",
+  "simulate": true,
+  "n": 3,
+  "evidence_label": "模拟验证",
+  "warning": "SIMULATED — not a model score. Do not report as GPT-OSS-120B capability."
+}

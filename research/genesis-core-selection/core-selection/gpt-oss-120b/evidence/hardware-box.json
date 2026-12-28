@@ -1,0 +1,68 @@
+{
+  "schema": "genesis.gpt_oss_120b.hardware_detect.v1",
+  "evidence_label": "已实际执行",
+  "machine_label": "box",
+  "collected_at": "2026-12-29T06:23:52.016495+08:00",
+  "platform": {
+    "system": "Linux",
+    "release": "6.12.115+",
+    "machine": "x86_64",
+    "python": "3.13.5",
+    "hostname": "grok-bot-vm-532414850"
+  },
+  "memory": {
+    "ram_total_bytes": 16779681792,
+    "meminfo_MemTotal": "16386408 kB",
+    "meminfo_MemAvailable": "14182024 kB"
+  },
+  "disks": [
+    {
+      "path": "/",
+      "total_bytes": 136816226304,
+      "used_bytes": 12173414400,
+      "free_bytes": 124626034688,
+      "free_gib": 116.07
+    },
+    {
+      "path": "/workspace/genesis-gpt-oss-120b-baseline/research/genesis-core-selection/core-selection",
+      "total_bytes": 134145380352,
+      "used_bytes": 66636222464,
+      "free_bytes": 60620435456,
+      "free_gib": 56.46
+    },
+    {
+      "path": "/workspace",
+      "total_bytes": 134145380352,
+      "used_bytes": 66636222464,
+      "free_bytes": 60620435456,
+      "free_gib": 56.46
+    }
+  ],
+  "nvidia_smi": {
+    "cmd": [
+      "nvidia-smi",
+      "--query-gpu=index,name,memory.total,memory.used,memory.free,driver_version,utilization.gpu",
+      "--format=csv"
+    ],
+    "returncode": 127,
+    "stdout": "",
+    "stderr": "not_found"
+  },
+  "nvcc": {
+    "cmd": [
+      "nvcc",
+      "--version"
+    ],
+    "returncode": 127,
+    "stdout": "",
+    "stderr": "not_found"
+  },
+  "torch": {
+    "installed": false,
+    "error": "No module named 'torch'"
+  },
+  "notes": [
+    "This report does not estimate training VRAM; see HARDWARE_REQUIREMENTS.md.",
+    "Ability to detect hardware != ability to load GPT-OSS-120B."
+  ]
+}

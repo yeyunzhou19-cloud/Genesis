@@ -1,0 +1,138 @@
+{
+  "schema": "genesis.gpt_oss_120b.deploy_plan.v1",
+  "created_at": "2026-12-29T06:23:52.116681+08:00",
+  "evidence_label": "已实际执行(检测与计划) / 尚未验证(真实加载)",
+  "hardware": {
+    "schema": "genesis.gpt_oss_120b.hardware_detect.v1",
+    "evidence_label": "已实际执行",
+    "machine_label": "box",
+    "collected_at": "2026-12-29T06:23:52.115803+08:00",
+    "platform": {
+      "system": "Linux",
+      "release": "6.12.115+",
+      "machine": "x86_64",
+      "python": "3.13.5",
+      "hostname": "grok-bot-vm-532414850"
+    },
+    "memory": {
+      "ram_total_bytes": 16779681792,
+      "meminfo_MemTotal": "16386408 kB",
+      "meminfo_MemAvailable": "14176676 kB"
+    },
+    "disks": [
+      {
+        "path": "/",
+        "total_bytes": 136816226304,
+        "used_bytes": 12173414400,
+        "free_bytes": 124626034688,
+        "free_gib": 116.07
+      },
+      {
+        "path": "/workspace/genesis-gpt-oss-120b-baseline/research/genesis-core-selection/core-selection",
+        "total_bytes": 134145380352,
+        "used_bytes": 66636238848,
+        "free_bytes": 60620419072,
+        "free_gib": 56.46
+      },
+      {
+        "path": "/workspace",
+        "total_bytes": 134145380352,
+        "used_bytes": 66636238848,
+        "free_bytes": 60620419072,
+        "free_gib": 56.46
+      },
+      {
+        "path": "/home/box/.cache/huggingface",
+        "total_bytes": 134145380352,
+        "used_bytes": 66636238848,
+        "free_bytes": 60620419072,
+        "free_gib": 56.46
+      }
+    ],
+    "nvidia_smi": {
+      "cmd": [
+        "nvidia-smi",
+        "--query-gpu=index,name,memory.total,memory.used,memory.free,driver_version,utilization.gpu",
+        "--format=csv"
+      ],
+      "returncode": 127,
+      "stdout": "",
+      "stderr": "not_found"
+    },
+    "nvcc": {
+      "cmd": [
+        "nvcc",
+        "--version"
+      ],
+      "returncode": 127,
+      "stdout": "",
+      "stderr": "not_found"
+    },
+    "torch": {
+      "installed": false,
+      "error": "No module named 'torch'"
+    },
+    "notes": [
+      "This report does not estimate training VRAM; see HARDWARE_REQUIREMENTS.md.",
+      "Ability to detect hardware != ability to load GPT-OSS-120B."
+    ]
+  },
+  "checklist": {
+    "hardware_detect": true,
+    "gpu_count": 0,
+    "nvidia_smi_ok": false,
+    "disk_gate": {
+      "path": "/workspace",
+      "free_bytes": 60620419072,
+      "need_bytes": 70061654016,
+      "ok": false
+    },
+    "pinned_model": "openai/gpt-oss-120b",
+    "pinned_revision": "b5c939de8f754692c1647ca79fbf85e8c1e70f8a",
+    "tokenizer": "use official tokenizer from model repo; do not substitute",
+    "harmony": "required; prefer openai-harmony / vLLM harmony parser — 实机未验",
+    "mxfp4": "official HF weights are MXFP4; runtime support via vLLM/transformers — 实机未验",
+    "openai_compatible": "vLLM OpenAI API server",
+    "streaming": "OpenAI-compatible stream=True",
+    "tools": "vllm gptoss_tool_parser — 实机未验",
+    "reasoning_effort": "Harmony ReasoningEffort low|medium|high — 实机未验",
+    "context": "max-model-len=8192 (raise only with VRAM headroom)",
+    "health": "GET http://127.0.0.1:8000/v1/models",
+    "recovery": "restart from same revision; do not overwrite weights",
+    "logging": "capture vLLM stdout/stderr to evidence/",
+    "vram_budget": {
+      "weight_on_disk_gib": 65.25,
+      "inference_weights_vram_gib": 65.25,
+      "kv_cache_note": "KV cache scales with batch * seq_len * layers * heads; not included in weight footprint",
+      "lora_train_vram_gib": ">> inference; typically needs multi-GPU or offload for 120B — 尚未验证",
+      "qlora_train_vram_gib": "lower than LoRA but MXFP4+QLoRA combo 尚未验证",
+      "full_param_train_vram_gib": "orders of magnitude above inference (optimizer states) — 理论估算",
+      "rl_vram_gib": "above SFT (policy+ref(+reward/value)) — 理论估算",
+      "evidence_label": "理论估算/厂商公开数据；本环境未实测 120B"
+    },
+    "download_requested": false,
+    "start_requested": false
+  },
+  "vllm_command": [
+    "/usr/bin/python3",
+    "-m",
+    "vllm.entrypoints.openai.api_server",
+    "--model",
+    "openai/gpt-oss-120b",
+    "--revision",
+    "b5c939de8f754692c1647ca79fbf85e8c1e70f8a",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8000",
+    "--tensor-parallel-size",
+    "1",
+    "--max-model-len",
+    "8192"
+  ],
+  "vllm_command_shell": "/usr/bin/python3 -m vllm.entrypoints.openai.api_server --model openai/gpt-oss-120b --revision b5c939de8f754692c1647ca79fbf85e8c1e70f8a --host 127.0.0.1 --port 8000 --tensor-parallel-size 1 --max-model-len 8192",
+  "blocked_reasons": [
+    "no_gpu_detected",
+    "insufficient_disk_for_weights_plus_headroom"
+  ]
+}
