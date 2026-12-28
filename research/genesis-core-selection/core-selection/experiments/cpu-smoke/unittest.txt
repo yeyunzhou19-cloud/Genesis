@@ -1,0 +1,12 @@
+test_list_and_dry_run (__main__.TestAdapter.test_list_and_dry_run) ... ok
+test_estimate_label (__main__.TestCost.test_estimate_label) ... ok
+test_tools_and_escape (__main__.TestSandbox.test_tools_and_escape) ... ok
+test_verifier_false_success (__main__.TestSandbox.test_verifier_false_success) ... ok
+test_license_gate (__main__.TestScorer.test_license_gate) ... ok
+test_machine_checks (__main__.TestScorer.test_machine_checks) ... ok
+test_quick60_empty (__main__.TestScorer.test_quick60_empty) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.008s
+
+OK

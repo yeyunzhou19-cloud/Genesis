@@ -1,0 +1,15 @@
+HTTP/2 307 
+content-type: text/plain; charset=utf-8
+content-length: 246
+date: Mon, 28 Dec 2026 19:06:08 GMT
+location: /api/resolve-cache/models/google/gemma-4-E2B-it/4adf15748de9e1a0097b6274cee9c15836c41c37/config.json?%2Fgoogle%2Fgemma-4-E2B-it%2Fresolve%2Fmain%2Fconfig.json=&etag=%22923b5e9405e7d319572b0c1b1a89291512262aa3%22
+x-powered-by: huggingface-moon
+x-request-id: Root=1-6b32b320-63ebf45819fed0c80cd41eb9
+ratelimit: "resolvers";r=2999;t=188
+ratelimit-policy: "fixed window";"resolvers";q=3000;w=300
+cross-origin-opener-policy: same-origin
+referrer-policy: strict-origin-when-cross-origin
+access-control-max-age: 86400
+access-control-allow-origin: https://huggingface.co
+vary: Origin, Accept
+access-control-expose-headers: X-Repo-Commit,X-HF-Warning,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash,RateLimit,RateLimit-Policy

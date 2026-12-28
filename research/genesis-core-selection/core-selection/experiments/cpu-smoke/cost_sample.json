@@ -1,0 +1,398 @@
+[
+  {
+    "users": 100,
+    "intensity": "low",
+    "model": "A",
+    "assumptions": {
+      "intensity": {
+        "req": 3,
+        "inp": 800,
+        "out": 400,
+        "tools": 0.5,
+        "agent": 0.1,
+        "peak": 3,
+        "util": 0.5,
+        "cache": 0.2,
+        "redundancy": 0.3
+      },
+      "model": {
+        "tok_s": 40,
+        "cny_per_hour": 1.98,
+        "gpu": "4090-24G"
+      },
+      "billing": "always-on GPU count from peak QPS (conservative)"
+    },
+    "daily_requests": 300,
+    "daily_tokens": 288000.0,
+    "gpus_needed_peak": 1,
+    "monthly_gpu_cost_cny": 1425.6,
+    "cny_per_million_tokens": 165.0,
+    "cny_per_active_user_month": 14.256,
+    "cny_per_request": 0.1584,
+    "evidence_label": "理论估算",
+    "warning": "吞吐与利用率未实测；禁止当作生产报价"
+  },
+  {
+    "users": 100,
+    "intensity": "low",
+    "model": "E",
+    "assumptions": {
+      "intensity": {
+        "req": 3,
+        "inp": 800,
+        "out": 400,
+        "tools": 0.5,
+        "agent": 0.1,
+        "peak": 3,
+        "util": 0.5,
+        "cache": 0.2,
+        "redundancy": 0.3
+      },
+      "model": {
+        "tok_s": 80,
+        "cny_per_hour": 1.98,
+        "gpu": "4090-24G"
+      },
+      "billing": "always-on GPU count from peak QPS (conservative)"
+    },
+    "daily_requests": 300,
+    "daily_tokens": 288000.0,
+    "gpus_needed_peak": 1,
+    "monthly_gpu_cost_cny": 1425.6,
+    "cny_per_million_tokens": 165.0,
+    "cny_per_active_user_month": 14.256,
+    "cny_per_request": 0.1584,
+    "evidence_label": "理论估算",
+    "warning": "吞吐与利用率未实测；禁止当作生产报价"
+  },
+  {
+    "users": 100,
+    "intensity": "medium",
+    "model": "A",
+    "assumptions": {
+      "intensity": {
+        "req": 10,
+        "inp": 1500,
+        "out": 800,
+        "tools": 2,
+        "agent": 0.25,
+        "peak": 4,
+        "util": 0.55,
+        "cache": 0.15,
+        "redundancy": 0.4
+      },
+      "model": {
+        "tok_s": 40,
+        "cny_per_hour": 1.98,
+        "gpu": "4090-24G"
+      },
+      "billing": "always-on GPU count from peak QPS (conservative)"
+    },
+    "daily_requests": 1000,
+    "daily_tokens": 1955000.0,
+    "gpus_needed_peak": 2,
+    "monthly_gpu_cost_cny": 2851.2,
+    "cny_per_million_tokens": 48.6138,
+    "cny_per_active_user_month": 28.512,
+    "cny_per_request": 0.09504,
+    "evidence_label": "理论估算",
+    "warning": "吞吐与利用率未实测；禁止当作生产报价"
+  },
+  {
+    "users": 100,
+    "intensity": "medium",
+    "model": "E",
+    "assumptions": {
+      "intensity": {
+        "req": 10,
+        "inp": 1500,
+        "out": 800,
+        "tools": 2,
+        "agent": 0.25,
+        "peak": 4,
+        "util": 0.55,
+        "cache": 0.15,
+        "redundancy": 0.4
+      },
+      "model": {
+        "tok_s": 80,
+        "cny_per_hour": 1.98,
+        "gpu": "4090-24G"
+      },
+      "billing": "always-on GPU count from peak QPS (conservative)"
+    },
+    "daily_requests": 1000,
+    "daily_tokens": 1955000.0,
+    "gpus_needed_peak": 1,
+    "monthly_gpu_cost_cny": 1425.6,
+    "cny_per_million_tokens": 24.3069,
+    "cny_per_active_user_month": 14.256,
+    "cny_per_request": 0.04752,
+    "evidence_label": "理论估算",
+    "warning": "吞吐与利用率未实测；禁止当作生产报价"
+  },
+  {
+    "users": 100,
+    "intensity": "high",
+    "model": "A",
+    "assumptions": {
+      "intensity": {
+        "req": 40,
+        "inp": 3000,
+        "out": 1500,
+        "tools": 5,
+        "agent": 0.4,
+        "peak": 5,
+        "util": 0.6,
+        "cache": 0.1,
+        "redundancy": 0.5
+      },
+      "model": {
+        "tok_s": 40,
+        "cny_per_hour": 1.98,
+        "gpu": "4090-24G"
+      },
+      "billing": "always-on GPU count from peak QPS (conservative)"
+    },
+    "daily_requests": 4000,
+    "daily_tokens": 16200000.0,
+    "gpus_needed_peak": 15,
+    "monthly_gpu_cost_cny": 21384.0,
+    "cny_per_million_tokens": 44.0,
+    "cny_per_active_user_month": 213.84,
+    "cny_per_request": 0.1782,
+    "evidence_label": "理论估算",
+    "warning": "吞吐与利用率未实测；禁止当作生产报价"
+  },
+  {
+    "users": 100,
+    "intensity": "high",
+    "model": "E",
+    "assumptions": {
+      "intensity": {
+        "req": 40,
+        "inp": 3000,
+        "out": 1500,
+        "tools": 5,
+        "agent": 0.4,
+        "peak": 5,
+        "util": 0.6,
+        "cache": 0.1,
+        "redundancy": 0.5
+      },
+      "model": {
+        "tok_s": 80,
+        "cny_per_hour": 1.98,
+        "gpu": "4090-24G"
+      },
+      "billing": "always-on GPU count from peak QPS (conservative)"
+    },
+    "daily_requests": 4000,
+    "daily_tokens": 16200000.0,
+    "gpus_needed_peak": 8,
+    "monthly_gpu_cost_cny": 11404.8,
+    "cny_per_million_tokens": 23.4667,
+    "cny_per_active_user_month": 114.048,
+    "cny_per_request": 0.09504,
+    "evidence_label": "理论估算",
+    "warning": "吞吐与利用率未实测；禁止当作生产报价"
+  },
+  {
+    "users": 1000,
+    "intensity": "low",
+    "model": "A",
+    "assumptions": {
+      "intensity": {
+        "req": 3,
+        "inp": 800,
+        "out": 400,
+        "tools": 0.5,
+        "agent": 0.1,
+        "peak": 3,
+        "util": 0.5,
+        "cache": 0.2,
+        "redundancy": 0.3
+      },
+      "model": {
+        "tok_s": 40,
+        "cny_per_hour": 1.98,
+        "gpu": "4090-24G"
+      },
+      "billing": "always-on GPU count from peak QPS (conservative)"
+    },
+    "daily_requests": 3000,
+    "daily_tokens": 2880000.0,
+    "gpus_needed_peak": 3,
+    "monthly_gpu_cost_cny": 4276.8,
+    "cny_per_million_tokens": 49.5,
+    "cny_per_active_user_month": 4.2768,
+    "cny_per_request": 0.04752,
+    "evidence_label": "理论估算",
+    "warning": "吞吐与利用率未实测；禁止当作生产报价"
+  },
+  {
+    "users": 1000,
+    "intensity": "low",
+    "model": "E",
+    "assumptions": {
+      "intensity": {
+        "req": 3,
+        "inp": 800,
+        "out": 400,
+        "tools": 0.5,
+        "agent": 0.1,
+        "peak": 3,
+        "util": 0.5,
+        "cache": 0.2,
+        "redundancy": 0.3
+      },
+      "model": {
+        "tok_s": 80,
+        "cny_per_hour": 1.98,
+        "gpu": "4090-24G"
+      },
+      "billing": "always-on GPU count from peak QPS (conservative)"
+    },
+    "daily_requests": 3000,
+    "daily_tokens": 2880000.0,
+    "gpus_needed_peak": 2,
+    "monthly_gpu_cost_cny": 2851.2,
+    "cny_per_million_tokens": 33.0,
+    "cny_per_active_user_month": 2.8512,
+    "cny_per_request": 0.03168,
+    "evidence_label": "理论估算",
+    "warning": "吞吐与利用率未实测；禁止当作生产报价"
+  },
+  {
+    "users": 1000,
+    "intensity": "medium",
+    "model": "A",
+    "assumptions": {
+      "intensity": {
+        "req": 10,
+        "inp": 1500,
+        "out": 800,
+        "tools": 2,
+        "agent": 0.25,
+        "peak": 4,
+        "util": 0.55,
+        "cache": 0.15,
+        "redundancy": 0.4
+      },
+      "model": {
+        "tok_s": 40,
+        "cny_per_hour": 1.98,
+        "gpu": "4090-24G"
+      },
+      "billing": "always-on GPU count from peak QPS (conservative)"
+    },
+    "daily_requests": 10000,
+    "daily_tokens": 19550000.0,
+    "gpus_needed_peak": 17,
+    "monthly_gpu_cost_cny": 24235.2,
+    "cny_per_million_tokens": 41.3217,
+    "cny_per_active_user_month": 24.2352,
+    "cny_per_request": 0.080784,
+    "evidence_label": "理论估算",
+    "warning": "吞吐与利用率未实测；禁止当作生产报价"
+  },
+  {
+    "users": 1000,
+    "intensity": "medium",
+    "model": "E",
+    "assumptions": {
+      "intensity": {
+        "req": 10,
+        "inp": 1500,
+        "out": 800,
+        "tools": 2,
+        "agent": 0.25,
+        "peak": 4,
+        "util": 0.55,
+        "cache": 0.15,
+        "redundancy": 0.4
+      },
+      "model": {
+        "tok_s": 80,
+        "cny_per_hour": 1.98,
+        "gpu": "4090-24G"
+      },
+      "billing": "always-on GPU count from peak QPS (conservative)"
+    },
+    "daily_requests": 10000,
+    "daily_tokens": 19550000.0,
+    "gpus_needed_peak": 9,
+    "monthly_gpu_cost_cny": 12830.4,
+    "cny_per_million_tokens": 21.8762,
+    "cny_per_active_user_month": 12.8304,
+    "cny_per_request": 0.042768,
+    "evidence_label": "理论估算",
+    "warning": "吞吐与利用率未实测；禁止当作生产报价"
+  },
+  {
+    "users": 1000,
+    "intensity": "high",
+    "model": "A",
+    "assumptions": {
+      "intensity": {
+        "req": 40,
+        "inp": 3000,
+        "out": 1500,
+        "tools": 5,
+        "agent": 0.4,
+        "peak": 5,
+        "util": 0.6,
+        "cache": 0.1,
+        "redundancy": 0.5
+      },
+      "model": {
+        "tok_s": 40,
+        "cny_per_hour": 1.98,
+        "gpu": "4090-24G"
+      },
+      "billing": "always-on GPU count from peak QPS (conservative)"
+    },
+    "daily_requests": 40000,
+    "daily_tokens": 162000000.0,
+    "gpus_needed_peak": 145,
+    "monthly_gpu_cost_cny": 206712.0,
+    "cny_per_million_tokens": 42.5333,
+    "cny_per_active_user_month": 206.712,
+    "cny_per_request": 0.17226,
+    "evidence_label": "理论估算",
+    "warning": "吞吐与利用率未实测；禁止当作生产报价"
+  },
+  {
+    "users": 1000,
+    "intensity": "high",
+    "model": "E",
+    "assumptions": {
+      "intensity": {
+        "req": 40,
+        "inp": 3000,
+        "out": 1500,
+        "tools": 5,
+        "agent": 0.4,
+        "peak": 5,
+        "util": 0.6,
+        "cache": 0.1,
+        "redundancy": 0.5
+      },
+      "model": {
+        "tok_s": 80,
+        "cny_per_hour": 1.98,
+        "gpu": "4090-24G"
+      },
+      "billing": "always-on GPU count from peak QPS (conservative)"
+    },
+    "daily_requests": 40000,
+    "daily_tokens": 162000000.0,
+    "gpus_needed_peak": 73,
+    "monthly_gpu_cost_cny": 104068.8,
+    "cny_per_million_tokens": 21.4133,
+    "cny_per_active_user_month": 104.0688,
+    "cny_per_request": 0.086724,
+    "evidence_label": "理论估算",
+    "warning": "吞吐与利用率未实测；禁止当作生产报价"
+  }
+]

@@ -1,0 +1,5 @@
+A google/gemma-4-12B-it gemma 模拟验证
+B nvidia/Nemotron-Labs-Cascade-3-30B-A3B nemotron 模拟验证
+C openai/gpt-oss-120b harmony 模拟验证
+D Qwen/Qwen4-35B-A3B qwen 模拟验证
+E google/gemma-4-E2B-it gemma 模拟验证
