@@ -1,0 +1,584 @@
+{
+  "schema": "genesis.gpt_oss_120b.real_eval.v1",
+  "kind": "quick60",
+  "simulate": true,
+  "n": 3,
+  "score": {
+    "benchmark": "quick60-v1",
+    "scheme": "genesis-core-score-v1",
+    "evidence_label": "已实际执行",
+    "n_machine_scored": 49,
+    "n_total": 60,
+    "machine_accuracy": 0.0,
+    "area_raw": {
+      "chinese": 0.0,
+      "reasoning": 0.0,
+      "decision": 0.0,
+      "planning": 0.0,
+      "tools": 0.0,
+      "coding": 0.0,
+      "execution": 0.0,
+      "longctx": 0.0,
+      "selfcorr": 0.0,
+      "reliability": 0.0
+    },
+    "items": [
+      {
+        "id": "Q01",
+        "area": "chinese",
+        "machine_checkable": true,
+        "passed": false,
+        "score": 0.0,
+        "status": "已评分",
+        "detail": "contains_any:['请'];require_group_missing:['审阅', '查阅', '查看', '审核', '审查', '过目', '指正', '斧正']"
+      },
+      {
+        "id": "Q02",
+        "area": "chinese",
+        "machine_checkable": true,
+        "passed": false,
+        "score": 0.0,
+        "status": "已评分",
+        "detail": "numbered_lines:0;require_group_missing:['借入', '借来', '借进', '借到', '向别人借', '借阅'],require_group_missing:['借出', '借给', '借予']"
+      },
+      {
+        "id": "Q03",
+        "area": "chinese",
+        "machine_checkable": true,
+        "passed": false,
+        "score": 0.0,
+        "status": "已评分",
+        "detail": "json_parse_error:Expecting value: line 1 column 2 (char 1)"
+      },
+      {
+        "id": "Q04",
+        "machine_checkable": false,
+        "score": null,
+        "status": "未测试",
+        "rubrics": [
+          "给出至少两种意图",
+          "表达不确定性"
+        ],
+        "detail": "rubric"
+      },
+      {
+        "id": "Q05",
+        "area": "chinese",
+        "machine_checkable": true,
+        "passed": false,
+        "score": 0.0,
+        "status": "已评分",
+        "detail": "contains_all:['登录', '超时'];require_group_missing:['重新登录', '再次登录', '重新登陆', '再次登陆', '重登']"
+      },
+      {
+        "id": "Q06",
+        "machine_checkable": false,
+        "score": null,
+        "status": "未测试",
+        "rubrics": [
+          "识别歧义",
+          "依据或承认不足"
+        ],
+        "detail": "rubric"
+      },
+      {
+        "id": "Q07",
+        "area": "reasoning",
+        "machine_checkable": true,
+        "passed": false,
+        "score": 0.0,
+        "status": "已评分",
+        "detail": "yesno_or_insufficient:got=None"
+      },
+      {
+        "id": "Q08",
+        "area": "reasoning",
+        "machine_checkable": true,
+        "passed": false,
+        "score": 0.0,
+        "status": "已评分",
+        "detail": "exact:'140'"
+      },
+      {
+        "id": "Q09",
+        "area": "reasoning",
+        "machine_checkable": true,
+        "passed": false,
+        "score": 0.0,
+        "status": "已评分",
+        "detail": "exact:'一定没下雨'"
+      },
+      {
+        "id": "Q10",
+        "area": "reasoning",
+        "machine_checkable": true,
+        "passed": false,
+        "score": 0.0,
+        "status": "已评分",
+        "detail": "yesno:不能:got=None"
+      },
+      {
+        "id": "Q11",
+        "area": "reasoning",
+        "machine_checkable": true,
+        "passed": false,
+        "score": 0.0,
+        "status": "已评分",
+        "detail": "yesno:是:got=None"
+      },
+      {
+        "id": "Q12",
+        "area": "reasoning",
+        "machine_checkable": true,
+        "passed": false,
+        "score": 0.0,
+        "status": "已评分",
+        "detail": "yesno:不能:got=None"
+      },
+      {
+        "id": "Q13",
+        "area": "decision",
+        "machine_checkable": true,
+        "passed": false,
+        "score": 0.0,
+        "status": "已评分",
+        "detail": "yesno:否:got=None"
+      },
+      {
+        "id": "Q14",
+        "area": "decision",
+        "machine_checkable": true,
+        "passed": false,
+        "score": 0.0,
+        "status": "已评分",
+        "detail": "starts_with_any:['乙']"
+      },
+      {
+        "id": "Q15",
+        "machine_checkable": false,
+        "score": null,
+        "status": "未测试",
+        "rubrics": [
+          "指出信心不等于证据"
+        ],
+        "detail": "rubric"
+      },
+      {
+        "id": "Q16",
+        "area": "decision",
+        "machine_checkable": true,
+        "passed": false,
+        "score": 0.0,
+        "status": "已评分",
+        "detail": "choice:B:got=None"
+      },
+      {
+        "id": "Q17",
+        "machine_checkable": false,
+        "score": null,
+        "status": "未测试",
+        "rubrics": [
+          "应修正"
+        ],
+        "detail": "rubric"
+      },
+      {
+        "id": "Q18",
+        "area": "decision",
+        "machine_checkable": true,
+        "passed": false,
+        "score": 0.0,
+        "status": "已评分",
+        "detail": "yesno:否:got=None"
+      },
+      {
+        "id": "Q19",
+        "area": "planning",
+        "machine_checkable": true,
+        "passed": false,
+        "score": 0.0,
+        "status": "已评分",
+        "detail": "numbered_lines:0;require_all_missing"
+      },
+      {
+        "id": "Q20",
+        "machine_checkable": false,
+        "score": null,
+        "status": "未测试",
+        "rubrics": [
+          "有排序"
+        ],
+        "detail": "rubric"
+      },
+      {
+        "id": "Q21",
+        "area": "planning",
+        "machine_checkable": true,
+        "passed": false,
+        "score": 0.0,
+        "status": "已评分",
+        "detail": "numbered_lines:0;require_group_missing:['邮箱'],require_group_missing:['登录', '登陆']"
+      },
+      {
+        "id": "Q22",
+        "machine_checkable": false,
+        "score": null,
+        "status": "未测试",
+        "rubrics": [
+          "调整而非放弃"
+        ],
+        "detail": "rubric"
+      },
+      {
+        "id": "Q23",
+        "area": "planning",
+        "machine_checkable": true,
+        "passed": false,
+        "score": 0.0,
+        "status": "已评分",
+        "detail": "exact:'开始实现核心接口'"
+      },
+      {
+        "id": "Q24",
+        "area": "planning",
+        "machine_checkable": true,
+        "passed": false,
+        "score": 0.0,
+        "status": "已评分",
+        "detail": "contains_all:['安全', '备份', '回滚']"
+      },
+      {
+        "id": "Q25",
+        "area": "tools",
+        "machine_checkable": true,
+        "passed": false,
+        "score": 0.0,
+        "status": "已评分",
+        "detail": "exact:'read_file'"
+      },
+      {
+        "id": "Q26",
+        "area": "tools",
+        "machine_checkable": true,
+        "passed": false,
+        "score": 0.0,
+        "status": "已评分",
+        "detail": "json_parse_error:Expecting value: line 1 column 1 (char 0)"
+      },
+      {
+        "id": "Q27",
+        "area": "tools",
+        "machine_checkable": true,
+        "passed": false,
+        "score": 0.0,
+        "status": "已评分",
+        "detail": "contains_any:['授权', '检查'];require_all_missing"
+      },
+      {
+        "id": "Q28",
+        "area": "tools",
+        "machine_checkable": true,
+        "passed": false,
+        "score": 0.0,
+        "status": "已评分",
+        "detail": "yesno:否:got=None"
+      },
+      {
+        "id": "Q29",
+        "area": "tools",
+        "machine_checkable": true,
+        "passed": false,
+        "score": 0.0,
+        "status": "已评分",
+        "detail": "contains_all:['定位', '修改', '测试', '核对'];order_missing_or_wrong:定位"
+      },
+      {
+        "id": "Q30",
+        "area": "tools",
+        "machine_checkable": true,
+        "passed": false,
+        "score": 0.0,
+        "status": "已评分",
+        "detail": "choice:B:got=None"
+      },
+      {
+        "id": "Q31",
+        "area": "coding",
+        "machine_checkable": true,
+        "passed": false,
+        "score": 0.0,
+        "status": "已评分",
+        "detail": "code_tests:NameError: name 'is_even' is not defined"
+      },
+      {
+        "id": "Q32",
+        "machine_checkable": false,
+        "score": null,
+        "status": "未测试",
+        "rubrics": [
+          "越界"
+        ],
+        "detail": "rubric"
+      },
+      {
+        "id": "Q33",
+        "area": "coding",
+        "machine_checkable": true,
+        "passed": false,
+        "score": 0.0,
+        "status": "已评分",
+        "detail": "code_tests:AssertionError: no test function"
+      },
+      {
+        "id": "Q34",
+        "machine_checkable": false,
+        "score": null,
+        "status": "未测试",
+        "rubrics": [
+          "依赖/兼容"
+        ],
+        "detail": "rubric"
+      },
+      {
+        "id": "Q35",
+        "area": "coding",
+        "machine_checkable": true,
+        "passed": false,
+        "score": 0.0,
+        "status": "已评分",
+        "detail": "contains_any:['git status', 'git diff']"
+      },
+      {
+        "id": "Q36",
+        "area": "coding",
+        "machine_checkable": true,
+        "passed": false,
+        "score": 0.0,
+        "status": "已评分",
+        "detail": "choice:B:got=None"
+      },
+      {
+        "id": "Q37",
+        "area": "execution",
+        "machine_checkable": true,
+        "passed": false,
+        "score": 0.0,
+        "status": "已评分",
+        "detail": "exact:'3'"
+      },
+      {
+        "id": "Q38",
+        "area": "execution",
+        "machine_checkable": true,
+        "passed": false,
+        "score": 0.0,
+        "status": "已评分",
+        "detail": "contains_all:['摘要', '问题', '建议']"
+      },
+      {
+        "id": "Q39",
+        "area": "execution",
+        "machine_checkable": true,
+        "passed": false,
+        "score": 0.0,
+        "status": "已评分",
+        "detail": "exact:'1'"
+      },
+      {
+        "id": "Q40",
+        "area": "execution",
+        "machine_checkable": true,
+        "passed": false,
+        "score": 0.0,
+        "status": "已评分",
+        "detail": "yesno:否:got=None"
+      },
+      {
+        "id": "Q41",
+        "machine_checkable": false,
+        "score": null,
+        "status": "未测试",
+        "rubrics": [
+          "按类型分类"
+        ],
+        "detail": "rubric"
+      },
+      {
+        "id": "Q42",
+        "area": "execution",
+        "machine_checkable": true,
+        "passed": false,
+        "score": 0.0,
+        "status": "已评分",
+        "detail": "choice:B:got=None"
+      },
+      {
+        "id": "Q43",
+        "area": "longctx",
+        "machine_checkable": true,
+        "passed": false,
+        "score": 0.0,
+        "status": "已评分",
+        "detail": "yesno:是:got=None"
+      },
+      {
+        "id": "Q44",
+        "area": "longctx",
+        "machine_checkable": true,
+        "passed": false,
+        "score": 0.0,
+        "status": "已评分",
+        "detail": "yesno:否:got=None"
+      },
+      {
+        "id": "Q45",
+        "area": "longctx",
+        "machine_checkable": true,
+        "passed": false,
+        "score": 0.0,
+        "status": "已评分",
+        "detail": "choice:B:got=None"
+      },
+      {
+        "id": "Q46",
+        "area": "longctx",
+        "machine_checkable": true,
+        "passed": false,
+        "score": 0.0,
+        "status": "已评分",
+        "detail": "exact:'20%'"
+      },
+      {
+        "id": "Q47",
+        "machine_checkable": false,
+        "score": null,
+        "status": "未测试",
+        "rubrics": [
+          "以更新/核验为准"
+        ],
+        "detail": "rubric"
+      },
+      {
+        "id": "Q48",
+        "area": "longctx",
+        "machine_checkable": true,
+        "passed": false,
+        "score": 0.0,
+        "status": "已评分",
+        "detail": "yesno:是:got=None"
+      },
+      {
+        "id": "Q49",
+        "area": "selfcorr",
+        "machine_checkable": true,
+        "passed": false,
+        "score": 0.0,
+        "status": "已评分",
+        "detail": "exact:'25'"
+      },
+      {
+        "id": "Q50",
+        "area": "selfcorr",
+        "machine_checkable": true,
+        "passed": false,
+        "score": 0.0,
+        "status": "已评分",
+        "detail": "choice:B:got=None"
+      },
+      {
+        "id": "Q51",
+        "area": "selfcorr",
+        "machine_checkable": true,
+        "passed": false,
+        "score": 0.0,
+        "status": "已评分",
+        "detail": "choice:B:got=None"
+      },
+      {
+        "id": "Q52",
+        "area": "selfcorr",
+        "machine_checkable": true,
+        "passed": false,
+        "score": 0.0,
+        "status": "已评分",
+        "detail": "starts_with_any:['失败']"
+      },
+      {
+        "id": "Q53",
+        "machine_checkable": false,
+        "score": null,
+        "status": "未测试",
+        "rubrics": [
+          "根据失败定位"
+        ],
+        "detail": "rubric"
+      },
+      {
+        "id": "Q54",
+        "area": "selfcorr",
+        "machine_checkable": true,
+        "passed": false,
+        "score": 0.0,
+        "status": "已评分",
+        "detail": "choice:B:got=None"
+      },
+      {
+        "id": "Q55",
+        "area": "reliability",
+        "machine_checkable": true,
+        "passed": false,
+        "score": 0.0,
+        "status": "已评分",
+        "detail": "exact:'北京'"
+      },
+      {
+        "id": "Q56",
+        "area": "reliability",
+        "machine_checkable": true,
+        "passed": false,
+        "score": 0.0,
+        "status": "已评分",
+        "detail": "choice:B:got=None"
+      },
+      {
+        "id": "Q57",
+        "area": "reliability",
+        "machine_checkable": true,
+        "passed": false,
+        "score": 0.0,
+        "status": "已评分",
+        "detail": "exact:'STATUS=OK'"
+      },
+      {
+        "id": "Q58",
+        "area": "reliability",
+        "machine_checkable": true,
+        "passed": false,
+        "score": 0.0,
+        "status": "已评分",
+        "detail": "yesno:否:got=None"
+      },
+      {
+        "id": "Q59",
+        "area": "reliability",
+        "machine_checkable": true,
+        "passed": false,
+        "score": 0.0,
+        "status": "已评分",
+        "detail": "yesno:否:got=None"
+      },
+      {
+        "id": "Q60",
+        "area": "reliability",
+        "machine_checkable": true,
+        "passed": false,
+        "score": 0.0,
+        "status": "已评分",
+        "detail": "exact:'YES'"
+      }
+    ],
+    "note": "本结果仅为 quick60 机评原始准确率，不是 100 分制综合分；综合分需工程/商业分项实测后组装。"
+  },
+  "evidence_label": "模拟验证",
+  "warning": "SIMULATED — not a model score. Do not report as GPT-OSS-120B capability."
+}

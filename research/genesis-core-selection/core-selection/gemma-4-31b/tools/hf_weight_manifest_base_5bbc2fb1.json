@@ -1,0 +1,63 @@
+{
+  "model_id": "google/gemma-4-31B",
+  "revision": "5bbc2fb1c1b2c611d06e3d9f23c170ba21659d89",
+  "fetched_at": "2026-12-29T06:28:00+08:00",
+  "source": "https://huggingface.co/api/models/google/gemma-4-31B/tree/main",
+  "evidence_label": "厂商公开数据",
+  "gated": false,
+  "license": "apache-2.0",
+  "license_link": "https://ai.google.dev/gemma/docs/gemma_4_license",
+  "notes": "Base (pretrained) for later post-training. Stage-1 deploys IT first. Do not download on this box.",
+  "files": [
+    {
+      "path": "model-00001-of-00002.safetensors",
+      "size": 49784788364,
+      "git_oid": "1b3424cb208a046ed5cb89fe994cf5a6dd76147e",
+      "lfs_sha256": "186fa361e76abbb5f48ffb3d9965181a5da33522e39c25eb75d7241da1637aac"
+    },
+    {
+      "path": "model-00002-of-00002.safetensors",
+      "size": 12761549884,
+      "git_oid": "3059fe91cf13c13f8478a4100882fa7053d96cca",
+      "lfs_sha256": "b78ae8294981a6d674c47f2261d34240b7539bbeafb4f7d0525f6167946e6da0"
+    },
+    {
+      "path": "model.safetensors.index.json",
+      "size": 120246,
+      "git_oid": "17fcef4a0ceb639c8ad4e2f7719f70aaff7de63b",
+      "lfs_sha256": null
+    },
+    {
+      "path": "config.json",
+      "size": 4181,
+      "git_oid": "b469f1aca87e14dab2fcf32d071d3c58043357b7",
+      "lfs_sha256": null
+    },
+    {
+      "path": "tokenizer.json",
+      "size": 32170070,
+      "git_oid": "890ddaefca8201dd023c4f013db5ce492d12e7e0",
+      "lfs_sha256": "12bac982b793c44b03d52a250a9f0d0b666813da566b910c24a6da0695fd11e6"
+    },
+    {
+      "path": "tokenizer_config.json",
+      "size": 881,
+      "git_oid": "54a4569882af13f7bf57fdf459f2db243ff29680",
+      "lfs_sha256": null
+    },
+    {
+      "path": "generation_config.json",
+      "size": 181,
+      "git_oid": "a07eb97486e34532ffd3cf64e44cba33af40127c",
+      "lfs_sha256": null
+    },
+    {
+      "path": "processor_config.json",
+      "size": 1689,
+      "git_oid": "5465974d23e1eca2c46c2809b26c997946ce0d90",
+      "lfs_sha256": null
+    }
+  ],
+  "total_bytes": 62578635496,
+  "safetensors_bytes": 62546338248
+}

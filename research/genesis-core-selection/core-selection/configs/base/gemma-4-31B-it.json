@@ -1,0 +1,19 @@
+{
+  "id": "gemma-4-31B-it",
+  "role": "formal_base_stage1_deploy_and_eval",
+  "hf_id": "google/gemma-4-31B-it",
+  "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+  "license": "apache-2.0",
+  "license_link": "https://ai.google.dev/gemma/docs/gemma_4_license",
+  "gated": false,
+  "commercial_use": true,
+  "modification": true,
+  "redistribution": true,
+  "architecture": "Gemma4 dense (enable_moe_block=false)",
+  "dtype": "bfloat16",
+  "safetensors_bytes": 62546338248,
+  "decision": "D10",
+  "evidence_label": "厂商公开数据",
+  "capability_score": null,
+  "notes": "Owner switched formal base here on 2026-12-29 (reply 改). GPT-OSS-120B retained as comparison asset."
+}

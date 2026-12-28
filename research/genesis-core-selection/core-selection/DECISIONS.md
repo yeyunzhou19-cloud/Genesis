@@ -75,3 +75,13 @@
 - 工作分支：`research/genesis-gpt-oss-120b-baseline`。不改 main。不争抢 Round4 GPU。
 - 决策文件来源：从 `cdf919c` 复制 `research/owner-decision-gpt-oss-120b-2026-12-29.md`，未 force-push、未改写历史。
 
+
+## D10 — 负责人将正式底座从 GPT-OSS-120B 切换为 Gemma 4 31B（2026-12-29）
+
+- 此前 D8/D9 指定 `openai/gpt-oss-120b` 为第一代底座。
+- 负责人列出六步（部署 31B IT → 原始评测 → 引入 31B Base → 后训练与蒸馏 → 强化学习 → Genesis 1.0），并回复「改」。
+- **新正式路线**：`google/gemma-4-31B-it` 先部署与原始能力评测；随后引入 `google/gemma-4-31B` Base 做自主后训练。
+- **GPT-OSS-120B**：暂停作为正式底座，**完整保留**评测工程、文档、分支与历史，作对照与可复用资产；不删除。
+- 工作分支：`research/genesis-gemma-4-31b`（从 `49999d4` 新建）。不改 main，不改写 GPT-OSS baseline 分支。
+- 详见 `research/owner-decision-gemma-4-31b-2026-12-29.md`。
+- 未下载权重，未部署，未实测能力分。

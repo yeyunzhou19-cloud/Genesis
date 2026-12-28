@@ -1,0 +1,19 @@
+{
+  "model_id": "google/gemma-4-31B-it",
+  "fetched_at": "2026-12-29T06:28:00+08:00",
+  "evidence_label": "厂商公开数据",
+  "api": "https://huggingface.co/api/models/google/gemma-4-31B-it",
+  "sha": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_link": "https://ai.google.dev/gemma/docs/gemma_4_license",
+  "commercial_use": "allowed_under_apache_2_0",
+  "modification": "allowed_under_apache_2_0",
+  "redistribution": "allowed_under_apache_2_0_with_notice",
+  "pipeline_tag": "image-text-to-text",
+  "library_name": "transformers",
+  "safetensors_bytes": 62546338248,
+  "safetensors_gb_decimal": 62.55,
+  "weights_downloaded_here": false
+}

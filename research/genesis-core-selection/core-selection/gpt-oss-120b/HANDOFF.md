@@ -12,3 +12,7 @@
 7. 评分走现有 `scorer.py` / `full300_checker.py`；锁定文件勿改；改权重升 v2。
 8. 网吧机若在跑 Round4，只读查看，不杀进程、不占 GPU。
 9. 复用调研见 `REUSE_SURVEY.json`；Axolotl/LLaMA-Factory/verl/OpenRLHF 已补文件与符号；无运行时兼容结论。
+
+## 2026-12-29 更新（D10）
+
+负责人将正式底座切换为 Gemma 4 31B。本目录与分支 `research/genesis-gpt-oss-120b-baseline` **完整保留**作对照与工程资产，不删除。新工作见 `../gemma-4-31b/` 与分支 `research/genesis-gemma-4-31b`。

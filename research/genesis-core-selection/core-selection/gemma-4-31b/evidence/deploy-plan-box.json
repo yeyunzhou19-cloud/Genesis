@@ -1,0 +1,186 @@
+{
+  "created_at": "2026-12-28T22:30:32.786466+00:00",
+  "evidence_label": "静态代码审计/厂商公开数据；部署计划非实测",
+  "variant": "it",
+  "model": "google/gemma-4-31B-it",
+  "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+  "hardware": {
+    "schema": "genesis.gpt_oss_120b.hardware_detect.v1",
+    "evidence_label": "已实际执行",
+    "machine_label": "box",
+    "collected_at": "2026-12-29T06:30:32.786047+08:00",
+    "platform": {
+      "system": "Linux",
+      "release": "6.12.115+",
+      "machine": "x86_64",
+      "python": "3.13.5",
+      "hostname": "grok-bot-vm-532414850"
+    },
+    "memory": {
+      "ram_total_bytes": 16779681792,
+      "meminfo_MemTotal": "16386408 kB",
+      "meminfo_MemAvailable": "14163460 kB"
+    },
+    "disks": [
+      {
+        "path": "/",
+        "total_bytes": 136816226304,
+        "used_bytes": 12173451264,
+        "free_bytes": 124625997824,
+        "free_gib": 116.07
+      },
+      {
+        "path": "/workspace/genesis-gemma-4-31b/research/genesis-core-selection/core-selection",
+        "total_bytes": 134145380352,
+        "used_bytes": 67128971264,
+        "free_bytes": 60127686656,
+        "free_gib": 56.0
+      }
+    ],
+    "nvidia_smi": {
+      "cmd": [
+        "nvidia-smi",
+        "--query-gpu=index,name,memory.total,memory.used,memory.free,driver_version,utilization.gpu",
+        "--format=csv"
+      ],
+      "returncode": 127,
+      "stdout": "",
+      "stderr": "not_found"
+    },
+    "nvcc": {
+      "cmd": [
+        "nvcc",
+        "--version"
+      ],
+      "returncode": 127,
+      "stdout": "",
+      "stderr": "not_found"
+    },
+    "torch": {
+      "installed": false,
+      "error": "No module named 'torch'"
+    },
+    "notes": [
+      "This report does not estimate training VRAM; see HARDWARE_REQUIREMENTS.md.",
+      "Ability to detect hardware != ability to load GPT-OSS-120B."
+    ]
+  },
+  "disk_gate": {
+    "ok": false,
+    "free_bytes": 60127686656,
+    "need_bytes": 73283756488,
+    "weight_bytes": 62546338248,
+    "headroom_bytes": 10737418240
+  },
+  "download_gate": {
+    "allowed": false,
+    "reasons": [
+      "insufficient_disk_for_weights_plus_headroom"
+    ],
+    "note": "Agent/process presence is not a download refusal reason"
+  },
+  "vram_budget": {
+    "weight_on_disk_gib": 58.25,
+    "inference_bf16_vram_gib": 58.25,
+    "inference_int8_vram_gib": "~31–35 GiB weights-class — 理论估算；尚未验证",
+    "inference_int4_vram_gib": "~16–20 GiB weights-class — 理论估算；尚未验证",
+    "kv_cache_note": "KV cache scales with batch * seq_len * layers * heads; not included in weight footprint",
+    "lora_train_vram_gib": "above inference; multi-GPU or offload likely for 31B dense — 理论估算",
+    "qlora_train_vram_gib": "lower than LoRA; 24–48 GiB class may work — 理论估算/尚未验证",
+    "full_param_train_vram_gib": "orders of magnitude above inference (optimizer states) — 理论估算",
+    "rl_vram_gib": "above SFT (policy+ref(+reward/value)) — 理论估算",
+    "evidence_label": "理论估算/厂商公开数据；本环境未实测 Gemma 4 31B"
+  },
+  "manifest": {
+    "name": "hf_weight_manifest_it_842da379.json",
+    "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+    "safetensors_bytes": 62546338248
+  },
+  "weights_dir": "weights/gemma-4-31B-it",
+  "download_requested": false,
+  "vllm_command": [
+    "/usr/bin/python3",
+    "-m",
+    "vllm.entrypoints.openai.api_server",
+    "--model",
+    "google/gemma-4-31B-it",
+    "--revision",
+    "842da3794eaa0b77d5f08bae87a17459d91ff475",
+    "--tokenizer-revision",
+    "842da3794eaa0b77d5f08bae87a17459d91ff475",
+    "--served-model-name",
+    "google/gemma-4-31B-it@842da3794eaa0b77d5f08bae87a17459d91ff475",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8000",
+    "--tensor-parallel-size",
+    "1",
+    "--max-model-len",
+    "8192",
+    "--max-num-seqs",
+    "1"
+  ],
+  "vllm_command_shell": "/usr/bin/python3 -m vllm.entrypoints.openai.api_server --model google/gemma-4-31B-it --revision 842da3794eaa0b77d5f08bae87a17459d91ff475 --tokenizer-revision 842da3794eaa0b77d5f08bae87a17459d91ff475 --served-model-name google/gemma-4-31B-it@842da3794eaa0b77d5f08bae87a17459d91ff475 --host 127.0.0.1 --port 8000 --tensor-parallel-size 1 --max-model-len 8192 --max-num-seqs 1",
+  "launch_commands": {
+    "single_gpu": {
+      "tp": 1,
+      "argv": [
+        "/usr/bin/python3",
+        "-m",
+        "vllm.entrypoints.openai.api_server",
+        "--model",
+        "google/gemma-4-31B-it",
+        "--revision",
+        "842da3794eaa0b77d5f08bae87a17459d91ff475",
+        "--tokenizer-revision",
+        "842da3794eaa0b77d5f08bae87a17459d91ff475",
+        "--served-model-name",
+        "google/gemma-4-31B-it@842da3794eaa0b77d5f08bae87a17459d91ff475",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "8000",
+        "--tensor-parallel-size",
+        "1",
+        "--max-model-len",
+        "8192",
+        "--max-num-seqs",
+        "1"
+      ],
+      "shell": "/usr/bin/python3 -m vllm.entrypoints.openai.api_server --model google/gemma-4-31B-it --revision 842da3794eaa0b77d5f08bae87a17459d91ff475 --tokenizer-revision 842da3794eaa0b77d5f08bae87a17459d91ff475 --served-model-name google/gemma-4-31B-it@842da3794eaa0b77d5f08bae87a17459d91ff475 --host 127.0.0.1 --port 8000 --tensor-parallel-size 1 --max-model-len 8192 --max-num-seqs 1"
+    },
+    "multi_gpu": {
+      "tp": 2,
+      "argv": [
+        "/usr/bin/python3",
+        "-m",
+        "vllm.entrypoints.openai.api_server",
+        "--model",
+        "google/gemma-4-31B-it",
+        "--revision",
+        "842da3794eaa0b77d5f08bae87a17459d91ff475",
+        "--tokenizer-revision",
+        "842da3794eaa0b77d5f08bae87a17459d91ff475",
+        "--served-model-name",
+        "google/gemma-4-31B-it@842da3794eaa0b77d5f08bae87a17459d91ff475",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "8000",
+        "--tensor-parallel-size",
+        "2",
+        "--max-model-len",
+        "8192",
+        "--max-num-seqs",
+        "1"
+      ],
+      "shell": "/usr/bin/python3 -m vllm.entrypoints.openai.api_server --model google/gemma-4-31B-it --revision 842da3794eaa0b77d5f08bae87a17459d91ff475 --tokenizer-revision 842da3794eaa0b77d5f08bae87a17459d91ff475 --served-model-name google/gemma-4-31B-it@842da3794eaa0b77d5f08bae87a17459d91ff475 --host 127.0.0.1 --port 8000 --tensor-parallel-size 2 --max-model-len 8192 --max-num-seqs 1"
+    },
+    "note": "Commands recorded only; --start is refused in this helper"
+  },
+  "blocked_reasons": [
+    "insufficient_disk_for_weights_plus_headroom"
+  ],
+  "formal_note": "Smaller Gemma variants may be used for engineering smoke only; never as formal 31B scores."
+}

@@ -1,0 +1,69 @@
+{
+  "model_id": "google/gemma-4-31B-it",
+  "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+  "fetched_at": "2026-12-29T06:28:00+08:00",
+  "source": "https://huggingface.co/api/models/google/gemma-4-31B-it/tree/main",
+  "evidence_label": "厂商公开数据",
+  "gated": false,
+  "license": "apache-2.0",
+  "license_link": "https://ai.google.dev/gemma/docs/gemma_4_license",
+  "notes": "LFS oid is SHA-256 of file content. Total safetensors ~62.55 GB (decimal). Box must not download (disk ~57G free).",
+  "files": [
+    {
+      "path": "model-00001-of-00002.safetensors",
+      "size": 49784788364,
+      "git_oid": "94f1eafb6ade186be3af284d46ae0f865c10c81f",
+      "lfs_sha256": "eeef8791537bc04f110967c513149e037d2a9ae97d49add7291ebfa62806bbfa"
+    },
+    {
+      "path": "model-00002-of-00002.safetensors",
+      "size": 12761549884,
+      "git_oid": "d37deafb2b6aae0bb5e86c680c03d066f4bfd946",
+      "lfs_sha256": "018912220f559f7025d60333e0996183cd538aa77ad6f4988a89ce47be681f10"
+    },
+    {
+      "path": "model.safetensors.index.json",
+      "size": 120246,
+      "git_oid": "17fcef4a0ceb639c8ad4e2f7719f70aaff7de63b",
+      "lfs_sha256": null
+    },
+    {
+      "path": "config.json",
+      "size": 4621,
+      "git_oid": "5f291aa9973fbb38982f9bade924989edc7b895d",
+      "lfs_sha256": null
+    },
+    {
+      "path": "tokenizer.json",
+      "size": 32169626,
+      "git_oid": "1ff9f3e3439a939b971f9919e821bf87e835a503",
+      "lfs_sha256": "cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f"
+    },
+    {
+      "path": "tokenizer_config.json",
+      "size": 3082,
+      "git_oid": "6068e357379d36f823c377e30efb101fa2c67fe4",
+      "lfs_sha256": null
+    },
+    {
+      "path": "generation_config.json",
+      "size": 208,
+      "git_oid": "e605bb4523b1462ea9d9a3810b9e3ecf7ab7b1f6",
+      "lfs_sha256": null
+    },
+    {
+      "path": "chat_template.jinja",
+      "size": 18683,
+      "git_oid": "4741bf6e4132ba23a5537f9d6e74e9a6d613d7cd",
+      "lfs_sha256": null
+    },
+    {
+      "path": "processor_config.json",
+      "size": 1689,
+      "git_oid": "5465974d23e1eca2c46c2809b26c997946ce0d90",
+      "lfs_sha256": null
+    }
+  ],
+  "total_bytes": 62578656403,
+  "safetensors_bytes": 62546338248
+}

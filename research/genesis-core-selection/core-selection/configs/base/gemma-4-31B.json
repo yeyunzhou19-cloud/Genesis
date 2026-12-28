@@ -1,0 +1,19 @@
+{
+  "id": "gemma-4-31B",
+  "role": "formal_base_stage3_post_training",
+  "hf_id": "google/gemma-4-31B",
+  "revision": "5bbc2fb1c1b2c611d06e3d9f23c170ba21659d89",
+  "license": "apache-2.0",
+  "license_link": "https://ai.google.dev/gemma/docs/gemma_4_license",
+  "gated": false,
+  "commercial_use": true,
+  "modification": true,
+  "redistribution": true,
+  "architecture": "Gemma4 dense (enable_moe_block=false)",
+  "dtype": "bfloat16",
+  "safetensors_bytes": 62546338248,
+  "decision": "D10",
+  "evidence_label": "厂商公开数据",
+  "capability_score": null,
+  "notes": "Introduce after IT original-capability baseline. Not for stage-1 deploy scores."
+}
