@@ -1,0 +1,15 @@
+{
+ "note": "Round 4 group E seed 44 finished full-parameter training at 04:55 Asia/Shanghai. Not evaluated yet. No weights.",
+ "group": "E",
+ "seed": 44,
+ "train_mode": "T3_full",
+ "global_step": 1700,
+ "nonpad_tokens_seen_est": 145278,
+ "completion_tokens_seen_est": 36584,
+ "train_seconds": 3523.5,
+ "train_loss": 0.11153299387763528,
+ "peak_vram_mb": 3222.6,
+ "n_trainable": 361821120,
+ "data_sha256": "66243a17caa2a04443c6feffdb798d2c22cbe42e0fcba7f5adaedc62d7619ec4",
+ "evaluated": false
+}
