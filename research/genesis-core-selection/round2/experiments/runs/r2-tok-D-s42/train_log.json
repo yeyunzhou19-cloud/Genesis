@@ -1,0 +1,153 @@
+{
+ "group": "D",
+ "seed": 42,
+ "budget_mode": "tokens",
+ "token_budget": 145288,
+ "base_model": "/workspace/core-sel-work/models/SmolLM2-135M-Instruct",
+ "data": "group_D.jsonl",
+ "data_sha256": "06e375bf0c82d678b8c0dbfacf2feb961106c542b157bb45d0f5d78a12bf6647",
+ "rows": 2000,
+ "unique_questions": 1000,
+ "lr": 5e-05,
+ "batch": 8,
+ "max_length": 512,
+ "threads": 4,
+ "steps_per_epoch": 250,
+ "global_step": 218,
+ "epochs_completed_equiv": 0.872,
+ "nonpad_tokens_per_epoch": 166988,
+ "completion_tokens_per_epoch": 37138,
+ "padded_tokens_per_epoch": 235192,
+ "nonpad_tokens_seen_est": 145614,
+ "completion_tokens_seen_est": 32384,
+ "padded_tokens_processed_est": 205087,
+ "train_flops_est_6N_padded_tokens": 165524018880356,
+ "n_params": 134515008,
+ "train_loss": 0.3340968888833982,
+ "train_seconds": 837.0,
+ "peak_rss_mb": 4633.2,
+ "log_history": [
+  {
+   "loss": 0.6861577033996582,
+   "grad_norm": 7.356434345245361,
+   "learning_rate": 4.946891632198452e-05,
+   "entropy": 0.7123626098036766,
+   "mean_token_accuracy": 0.8190340161323547,
+   "num_tokens": 13701.0,
+   "epoch": 0.08,
+   "step": 20
+  },
+  {
+   "loss": 0.4371372699737549,
+   "grad_norm": 7.213335990905762,
+   "learning_rate": 4.6921862768838855e-05,
+   "entropy": 0.3966016411781311,
+   "mean_token_accuracy": 0.8659517496824265,
+   "num_tokens": 26927.0,
+   "epoch": 0.16,
+   "step": 40
+  },
+  {
+   "loss": 0.3714683294296265,
+   "grad_norm": 4.3675217628479,
+   "learning_rate": 4.2481042525107854e-05,
+   "entropy": 0.3774960026144981,
+   "mean_token_accuracy": 0.8804140597581863,
+   "num_tokens": 39929.0,
+   "epoch": 0.24,
+   "step": 60
+  },
+  {
+   "loss": 0.3424098968505859,
+   "grad_norm": 4.791215896606445,
+   "learning_rate": 3.653008528253509e-05,
+   "entropy": 0.3295441843569279,
+   "mean_token_accuracy": 0.8892538100481033,
+   "num_tokens": 53712.0,
+   "epoch": 0.32,
+   "step": 80
+  },
+  {
+   "loss": 0.3113295078277588,
+   "grad_norm": 3.1062569618225098,
+   "learning_rate": 2.9583077125953716e-05,
+   "entropy": 0.326424203813076,
+   "mean_token_accuracy": 0.8871599346399307,
+   "num_tokens": 66531.0,
+   "epoch": 0.4,
+   "step": 100
+  },
+  {
+   "loss": 0.2692679166793823,
+   "grad_norm": 2.5582234859466553,
+   "learning_rate": 2.224015011461826e-05,
+   "entropy": 0.2520014762878418,
+   "mean_token_accuracy": 0.9054552763700485,
+   "num_tokens": 79877.0,
+   "epoch": 0.48,
+   "step": 120
+  },
+  {
+   "loss": 0.3021690368652344,
+   "grad_norm": 4.097443580627441,
+   "learning_rate": 1.5135638599222368e-05,
+   "entropy": 0.3044016517698765,
+   "mean_token_accuracy": 0.8849024832248688,
+   "num_tokens": 93236.0,
+   "epoch": 0.56,
+   "step": 140
+  },
+  {
+   "loss": 0.25765032768249513,
+   "grad_norm": 2.2173659801483154,
+   "learning_rate": 8.883280901304187e-06,
+   "entropy": 0.25860965326428415,
+   "mean_token_accuracy": 0.9122426867485046,
+   "num_tokens": 106627.0,
+   "epoch": 0.64,
+   "step": 160
+  },
+  {
+   "loss": 0.2250906229019165,
+   "grad_norm": 3.8717856407165527,
+   "learning_rate": 4.023200224388787e-06,
+   "entropy": 0.2213141180574894,
+   "mean_token_accuracy": 0.9143434554338455,
+   "num_tokens": 120094.0,
+   "epoch": 0.72,
+   "step": 180
+  },
+  {
+   "loss": 0.23263235092163087,
+   "grad_norm": 4.410616874694824,
+   "learning_rate": 9.75244963503205e-07,
+   "entropy": 0.2344341069459915,
+   "mean_token_accuracy": 0.9167124718427658,
+   "num_tokens": 133753.0,
+   "epoch": 0.8,
+   "step": 200
+  },
+  {
+   "train_runtime": 836.6652,
+   "train_samples_per_second": 2.084,
+   "train_steps_per_second": 0.261,
+   "total_flos": 131094147575808.0,
+   "train_loss": 0.3340968888833982,
+   "entropy": 0.24374688747856352,
+   "mean_token_accuracy": 0.9136567314465841,
+   "num_tokens": 145809.0,
+   "epoch": 0.872,
+   "step": 218
+  }
+ ],
+ "final_weight_sha256": {
+  "model.safetensors": "7dbd32f5d0080c0ec01fcd93efc99f316217990838d7a99c2fa58b058bd58b0b"
+ },
+ "env": {
+  "python": "3.13.5",
+  "torch": "2.7.1+cpu",
+  "device": "cpu",
+  "transformers": "5.27.1",
+  "trl": "1.20.0"
+ }
+}

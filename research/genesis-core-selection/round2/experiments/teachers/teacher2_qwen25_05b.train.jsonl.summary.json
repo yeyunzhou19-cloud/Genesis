@@ -1,0 +1,36 @@
+{
+ "teacher": "Qwen/Qwen2.5-0.5B-Instruct",
+ "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+ "inputs": "train.inputs.jsonl",
+ "n": 1000,
+ "correct": 10,
+ "by_task": {
+  "math_word_add": {
+   "n": 200,
+   "correct": 4
+  },
+  "math_word_mul": {
+   "n": 200,
+   "correct": 0
+  },
+  "logic_ordering": {
+   "n": 200,
+   "correct": 0
+  },
+  "code_output": {
+   "n": 200,
+   "correct": 6
+  },
+  "instruction_format": {
+   "n": 200,
+   "correct": 0
+  }
+ },
+ "generated_tokens": 21358,
+ "seconds": 319.1,
+ "decoding": {
+  "do_sample": false,
+  "max_new_tokens": 256
+ },
+ "sha256": "c0ce51bbf972325e4e6ec7d20ff231281193bfbf9397c443805ea049521344b6"
+}

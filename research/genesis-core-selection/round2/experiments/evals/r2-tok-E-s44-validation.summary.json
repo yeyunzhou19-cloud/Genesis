@@ -1,0 +1,49 @@
+{
+ "label": "r2-tok-E-s44-validation",
+ "model": "/workspace/core-sel-work/round2/runs/r2-tok-E-s44/final",
+ "inputs": "validation.inputs.jsonl",
+ "inputs_sha256": "bb6a9f23ac5de1159d98e6b810942202662231e5dee71213af9b1df1430f0abf",
+ "n": 150,
+ "correct": 30,
+ "accuracy": 0.2,
+ "answer_line_rate": 0.6133,
+ "by_task": {
+  "math_word_add": {
+   "n": 30,
+   "correct": 3,
+   "accuracy": 0.1
+  },
+  "math_word_mul": {
+   "n": 30,
+   "correct": 6,
+   "accuracy": 0.2
+  },
+  "logic_ordering": {
+   "n": 30,
+   "correct": 0,
+   "accuracy": 0.0
+  },
+  "code_output": {
+   "n": 30,
+   "correct": 0,
+   "accuracy": 0.0
+  },
+  "instruction_format": {
+   "n": 30,
+   "correct": 21,
+   "accuracy": 0.7
+  }
+ },
+ "generated_tokens": 2315,
+ "seconds": 18.2,
+ "decoding": {
+  "do_sample": false,
+  "max_new_tokens": 256,
+  "chat_template": "model default",
+  "enable_thinking": "template default"
+ },
+ "env": {
+  "python": "3.13.5",
+  "torch": "2.7.1+cpu"
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "teacher": "HuggingFaceTB/SmolLM2-360M-Instruct",
+ "revision": "a10cc1512eabd3dde888204e902eca88bddb4951",
+ "inputs": "train.inputs.jsonl",
+ "n": 1000,
+ "correct": 73,
+ "by_task": {
+  "math_word_add": {
+   "n": 200,
+   "correct": 8
+  },
+  "math_word_mul": {
+   "n": 200,
+   "correct": 61
+  },
+  "logic_ordering": {
+   "n": 200,
+   "correct": 4
+  },
+  "code_output": {
+   "n": 200,
+   "correct": 0
+  },
+  "instruction_format": {
+   "n": 200,
+   "correct": 0
+  }
+ },
+ "generated_tokens": 17058,
+ "seconds": 313.3,
+ "decoding": {
+  "do_sample": false,
+  "max_new_tokens": 256
+ },
+ "sha256": "670ed018b4156a5d5f99657f11bf6105a795cc777cc4b0b60cbd7940bd6b169d"
+}

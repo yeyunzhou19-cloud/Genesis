@@ -1,0 +1,74 @@
+{
+ "label": "r2-tok-E-s45-test",
+ "model": "/workspace/core-sel-work/round2/runs/r2-tok-E-s45/final",
+ "inputs": "test.inputs.jsonl",
+ "inputs_sha256": "79e648b2b3bef5e0e55c750d36328a5e6a7382f23e47760c24b0da8fd2bca8d7",
+ "n": 1080,
+ "correct": 323,
+ "accuracy": 0.2991,
+ "answer_line_rate": 0.8213,
+ "by_task": {
+  "math_word_add": {
+   "n": 200,
+   "correct": 32,
+   "accuracy": 0.16
+  },
+  "math_word_mul": {
+   "n": 200,
+   "correct": 22,
+   "accuracy": 0.11
+  },
+  "logic_ordering": {
+   "n": 200,
+   "correct": 121,
+   "accuracy": 0.605
+  },
+  "code_output": {
+   "n": 80,
+   "correct": 7,
+   "accuracy": 0.0875
+  },
+  "instruction_format": {
+   "n": 200,
+   "correct": 114,
+   "accuracy": 0.57
+  },
+  "math_word_sub": {
+   "n": 40,
+   "correct": 0,
+   "accuracy": 0.0
+  },
+  "math_word_add3": {
+   "n": 40,
+   "correct": 0,
+   "accuracy": 0.0
+  },
+  "logic_ordering5": {
+   "n": 40,
+   "correct": 21,
+   "accuracy": 0.525
+  },
+  "code_if_else": {
+   "n": 40,
+   "correct": 4,
+   "accuracy": 0.1
+  },
+  "instruction_sort": {
+   "n": 40,
+   "correct": 2,
+   "accuracy": 0.05
+  }
+ },
+ "generated_tokens": 12464,
+ "seconds": 118.6,
+ "decoding": {
+  "do_sample": false,
+  "max_new_tokens": 256,
+  "chat_template": "model default",
+  "enable_thinking": "template default"
+ },
+ "env": {
+  "python": "3.13.5",
+  "torch": "2.7.1+cpu"
+ }
+}

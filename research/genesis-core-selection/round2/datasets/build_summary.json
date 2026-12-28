@@ -1,0 +1,44 @@
+{
+ "seed": 20261229,
+ "counts": {
+  "train": 1000,
+  "validation": 150,
+  "test": 1080
+ },
+ "test_unique_inputs": 1080,
+ "duplicate_sample_ids": 0,
+ "filled": {
+  "add": 160,
+  "mul": 160,
+  "logic4": 160,
+  "loop": 45,
+  "rev": 160,
+  "sub": 40,
+  "add3": 40,
+  "logic5": 40,
+  "ifelse": 40,
+  "sort": 40
+ },
+ "cross_split_exact_overlap": {
+  "train&validation": 0,
+  "test&train": 0,
+  "test&validation": 0
+ },
+ "test_by_subset": {
+  "stage1_195": 195,
+  "same_family_more": 685,
+  "new_family": 200
+ },
+ "test_by_task": {
+  "code_if_else": 40,
+  "code_output": 80,
+  "instruction_format": 200,
+  "instruction_sort": 40,
+  "logic_ordering": 200,
+  "logic_ordering5": 40,
+  "math_word_add": 200,
+  "math_word_add3": 40,
+  "math_word_mul": 200,
+  "math_word_sub": 40
+ }
+}

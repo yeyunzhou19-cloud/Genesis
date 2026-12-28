@@ -1,0 +1,159 @@
+{
+ "inputs": {
+  "train": "341715f2a7b5290507ede4f792d7c93cc5450a779dfc49bab91a4074098da3eb",
+  "teacher1": "7ec33bc9095e7eac0d56f0d3df840ea7b74fb4fc5803a1f24e5625ce8ef9415d",
+  "teacher2": "c0ce51bbf972325e4e6ec7d20ff231281193bfbf9397c443805ea049521344b6"
+ },
+ "groups": {
+  "A": {
+   "rows": 1000,
+   "questions": 1000,
+   "sha256": "eecd727ae5084fd33758eb3fd7104acfcf12c30b3341f150d1a41a03ebd04252",
+   "by_source": {
+    "program_reference_answer": {
+     "rows": 1000,
+     "verified_correct": 0
+    }
+   }
+  },
+  "B": {
+   "rows": 1000,
+   "questions": 1000,
+   "sha256": "be99a3db3cbc5a61466f1eb84905a336847f2f37ead0c2966daf16bc2a4740af",
+   "by_source": {
+    "Qwen/Qwen3-0.6B": {
+     "rows": 1000,
+     "verified_correct": 767
+    }
+   }
+  },
+  "C": {
+   "rows": 1000,
+   "questions": 1000,
+   "sha256": "17a9939a16691f06fddcd552f1bda6bd2cdabf6d17fd3881d57eee3f431010e6",
+   "by_source": {
+    "Qwen/Qwen3-0.6B": {
+     "rows": 1000,
+     "verified_correct": 767
+    }
+   }
+  },
+  "D": {
+   "rows": 2000,
+   "questions": 1000,
+   "sha256": "06e375bf0c82d678b8c0dbfacf2feb961106c542b157bb45d0f5d78a12bf6647",
+   "by_source": {
+    "Qwen/Qwen3-0.6B": {
+     "rows": 1000,
+     "verified_correct": 767
+    },
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "rows": 1000,
+     "verified_correct": 620
+    }
+   }
+  },
+  "E": {
+   "rows": 1387,
+   "questions": 843,
+   "sha256": "66243a17caa2a04443c6feffdb798d2c22cbe42e0fcba7f5adaedc62d7619ec4",
+   "by_source": {
+    "Qwen/Qwen3-0.6B": {
+     "rows": 767,
+     "verified_correct": 767
+    },
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "rows": 620,
+     "verified_correct": 620
+    }
+   }
+  },
+  "F": {
+   "rows": 1000,
+   "questions": 1000,
+   "sha256": "32c8d595395a7bc37d92f1d8f183df7b43709a4b8e6533fcf5a871bf74551b8c",
+   "by_source": {
+    "program_reference_answer+program_explanation": {
+     "rows": 1000,
+     "verified_correct": 1000
+    }
+   }
+  }
+ },
+ "teacher_check": {
+  "teacher1": {
+   "model": "Qwen/Qwen3-0.6B",
+   "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+   "n": 1000,
+   "correct": 767,
+   "no_answer_label": 0,
+   "by_task": {
+    "math_word_add": {
+     "n": 200,
+     "correct": 189,
+     "no_answer_line": 0
+    },
+    "math_word_mul": {
+     "n": 200,
+     "correct": 199,
+     "no_answer_line": 0
+    },
+    "logic_ordering": {
+     "n": 200,
+     "correct": 143,
+     "no_answer_line": 0
+    },
+    "code_output": {
+     "n": 200,
+     "correct": 156,
+     "no_answer_line": 0
+    },
+    "instruction_format": {
+     "n": 200,
+     "correct": 80,
+     "no_answer_line": 0
+    }
+   }
+  },
+  "teacher2": {
+   "model": "Qwen/Qwen2.5-0.5B-Instruct",
+   "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+   "n": 1000,
+   "correct": 620,
+   "no_answer_label": 983,
+   "by_task": {
+    "math_word_add": {
+     "n": 200,
+     "correct": 191,
+     "no_answer_line": 193
+    },
+    "math_word_mul": {
+     "n": 200,
+     "correct": 198,
+     "no_answer_line": 200
+    },
+    "logic_ordering": {
+     "n": 200,
+     "correct": 89,
+     "no_answer_line": 197
+    },
+    "code_output": {
+     "n": 200,
+     "correct": 61,
+     "no_answer_line": 193
+    },
+    "instruction_format": {
+     "n": 200,
+     "correct": 81,
+     "no_answer_line": 200
+    }
+   }
+  },
+  "questions_both_correct": 544,
+  "questions_at_least_one_correct": 843
+ },
+ "teacher_answer_lines": {
+  "teacher1_answer_line": 1000,
+  "teacher2_answer_line": 17
+ }
+}
