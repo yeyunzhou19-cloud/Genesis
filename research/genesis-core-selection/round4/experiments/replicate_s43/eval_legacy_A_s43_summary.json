@@ -1,0 +1,35 @@
+{
+ "experiment": "round4-360m-A-seed43-legacy-eval",
+ "label": "partial_replication_eval",
+ "group": "A",
+ "seed": 43,
+ "split": "legacy_test",
+ "note": "Legacy test is diagnostic only; it was used in earlier rounds. Full prediction text is not committed.",
+ "n": 1080,
+ "strict_correct": 581,
+ "content_correct": 581,
+ "strict_acc": 0.537962962962963,
+ "content_acc": 0.537962962962963,
+ "has_answer_line": 1080,
+ "content_ok_strict_fail": 0,
+ "invalid_empty": 0,
+ "seconds": 339.84,
+ "peak_vram_mb": 718.5,
+ "subgroups": {
+  "new_family": {
+   "strict": 76,
+   "content": 76,
+   "n": 200
+  },
+  "same_family_more": {
+   "strict": 402,
+   "content": 402,
+   "n": 685
+  },
+  "stage1_195": {
+   "strict": 103,
+   "content": 103,
+   "n": 195
+  }
+ }
+}
