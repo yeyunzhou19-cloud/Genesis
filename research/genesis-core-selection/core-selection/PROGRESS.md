@@ -51,3 +51,9 @@ git ls-remote origin refs/heads/research/genesis-core-benchmark-v1
 ## 租赁去处复核（2026-12-29 03:27）
 
 - [x] `hardware/rental-where-2026-12-29.md`：仍需租卡；推荐 AutoDL RTX 4090 24GB 约 10 小时，预计约 18.8 元，最坏约 35–45 元；备选共绩算力 1.98 元/小时。只调研，未注册、未下单、未产生费用；库存未验证。
+
+## 可用模型全面调研（2026-12-29）
+
+- [x] `research/full-usable-model-survey-2026-12-29.md` 与 `.json`：按明确边界重新调研官方开放权重文本/Agent 模型，共记录 101 个；可用 68、有条件可用 30、不可用 3；另列非开放权重或排除项 5 条。
+- 正式五席不变，未新增正式候选。只核对公开资料和目录，没有调用任何模型，没有分数，没有产生费用。
+- 非正式模型中较值得以后对照：Qwen3.8-27B、Gemma 4 26B-A4B / 31B、DeepSeek-V4.1-Flash-1214、GLM-5.3-Flash、Inkling-2-Mini、Ling-3.2-air、Nemotron 3.5 Lightning。

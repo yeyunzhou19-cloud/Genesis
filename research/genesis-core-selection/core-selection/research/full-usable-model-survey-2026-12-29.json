@@ -1,0 +1,3209 @@
+{
+  "survey_date": "2026-12-29",
+  "timezone": "Asia/Shanghai",
+  "formal_five_unchanged": true,
+  "counts": {
+    "recorded": 101,
+    "可用": 68,
+    "有条件可用": 30,
+    "不可用": 3,
+    "closed_or_excluded": 5
+  },
+  "evidence": "公开资料核对为已实际执行；模型参数、许可、上下文为厂商公开数据；能力尚未验证",
+  "models": [
+    {
+      "id": "google/gemma-4-12B-it",
+      "org": "google",
+      "family": "Google Gemma",
+      "formal": "正式 A（指令版）",
+      "lic": "Apache-2.0",
+      "terms": "Apache-2.0：允许商用、修改、再分发；须保留版权与许可声明，修改文件需标注。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "12.0B（HF 记录）",
+      "active": "稠密，约 12B",
+      "size_gb": 23.9,
+      "ctx": "262,144（config）",
+      "modalities": "文本+图像+音频+视频（any-to-any）",
+      "hosted": {
+        "NanoGPT": [
+          "gemma-4-12b-it"
+        ]
+      },
+      "rmb": "未在上述人民币友好目录中找到",
+      "relevance": "正式候选 A。",
+      "verdict": "可用",
+      "reason": "Apache-2.0，权重可下载；在线目录只在 NanoGPT 找到，NanoGPT 未列支付宝。",
+      "later": "",
+      "notes": "base 版 google/gemma-4-12B 同许可、同体积。",
+      "created": "2026-05-23",
+      "sha": "43c9d014b231"
+    },
+    {
+      "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "org": "nvidia",
+      "family": "NVIDIA Nemotron",
+      "formal": "正式 B",
+      "lic": "OpenMDW-1.1",
+      "terms": "OpenMDW-1.1：允许商用、修改、再分发；分发须保留协议与来源通知；不对输出另加限制；主动提起专利诉讼可致授权终止。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "31.6B（HF 记录）",
+      "active": "约 3B（模型卡）",
+      "size_gb": 63.2,
+      "ctx": "1,048,576（config）",
+      "modalities": "文本",
+      "hosted": {
+        "Featherless": [
+          "nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
+        ]
+      },
+      "rmb": "Featherless（账单说明列支付宝/微信）",
+      "relevance": "正式候选 B。",
+      "verdict": "可用",
+      "reason": "OpenMDW-1.1，权重可下载；Featherless 目录列出，但此前实际调用返回 model_not_deployed，在线可调用性未确认。",
+      "later": "",
+      "notes": "",
+      "created": "2026-12-18",
+      "sha": "382ac0c782af"
+    },
+    {
+      "id": "openai/gpt-oss-120b",
+      "org": "openai",
+      "family": "OpenAI GPT-OSS",
+      "formal": "正式 C",
+      "lic": "Apache-2.0",
+      "terms": "Apache-2.0：允许商用、修改、再分发；须保留版权与许可声明，修改文件需标注。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "116.8B（HF 记录）",
+      "active": "5.1B（模型卡）",
+      "size_gb": 65.2,
+      "ctx": "131,072（config）",
+      "modalities": "文本",
+      "hosted": {
+        "OpenRouter": [
+          "openai/gpt-oss-120b"
+        ],
+        "NanoGPT": [
+          "openai/gpt-oss-120b",
+          "TEE/gpt-oss-120b"
+        ],
+        "Featherless": [
+          "openai/gpt-oss-120b"
+        ]
+      },
+      "rmb": "Featherless（账单说明列支付宝/微信）；OpenRouter（满足账单国家条件时有支付宝）",
+      "relevance": "正式候选 C。",
+      "verdict": "可用",
+      "reason": "Apache-2.0，权重可下载；OpenRouter、NanoGPT、Featherless 目录列出。",
+      "later": "",
+      "notes": "权重大小取仓库根目录 MXFP4 文件合计 65.2 GB；仓库另有 original/ 与 metal/ 副本，未重复计入。",
+      "created": "2025-08-04",
+      "sha": "b5c939de8f75"
+    },
+    {
+      "id": "Qwen/Qwen4-35B-A3B",
+      "org": "Qwen",
+      "family": "Qwen",
+      "formal": "正式 D",
+      "lic": "Apache-2.0",
+      "terms": "Apache-2.0：允许商用、修改、再分发；须保留版权与许可声明，修改文件需标注。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "56.8B（HF 记录）",
+      "active": "名称标 A3B，约 3B",
+      "size_gb": 113.6,
+      "ctx": "1,048,576（config）",
+      "modalities": "文本+图像",
+      "hosted": {
+        "OpenRouter": [
+          "qwen/qwen4-35b-a3b"
+        ],
+        "NanoGPT": [
+          "qwen/qwen4-35b-a3b"
+        ],
+        "PPIO": [
+          "qwen/qwen4-35b-a3b"
+        ],
+        "Featherless": [
+          "Qwen/Qwen4-35B-A3B"
+        ]
+      },
+      "rmb": "PPIO（支付宝）；Featherless（账单说明列支付宝/微信）；OpenRouter（满足账单国家条件时有支付宝）",
+      "relevance": "正式候选 D。",
+      "verdict": "可用",
+      "reason": "Apache-2.0，权重可下载；OpenRouter、NanoGPT、PPIO、Featherless 目录列出。",
+      "later": "",
+      "notes": "",
+      "created": "2026-12-03",
+      "sha": "c93e56b88723"
+    },
+    {
+      "id": "google/gemma-4-E2B-it",
+      "org": "google",
+      "family": "Google Gemma",
+      "formal": "正式 E",
+      "lic": "Apache-2.0",
+      "terms": "Apache-2.0：允许商用、修改、再分发；须保留版权与许可声明，修改文件需标注。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "5.1B（HF 记录）",
+      "active": "名称 E2B，有效参数约 2B（厂商命名）",
+      "size_gb": 10.2,
+      "ctx": "131,072（config）",
+      "modalities": "文本+图像+音频+视频（any-to-any）",
+      "hosted": {
+        "Featherless": [
+          "google/gemma-4-E2B-it"
+        ]
+      },
+      "rmb": "Featherless（账单说明列支付宝/微信）",
+      "relevance": "正式候选 E，低成本对照。",
+      "verdict": "可用",
+      "reason": "Apache-2.0，权重可下载；只在 Featherless 目录找到。",
+      "later": "",
+      "notes": "HF 记录参数量约 5.12B，含嵌入参数。",
+      "created": "2026-03-02",
+      "sha": "4adf15748de9"
+    },
+    {
+      "id": "google/gemma-4-31B-it",
+      "org": "google",
+      "family": "Google Gemma",
+      "formal": "非正式",
+      "lic": "Apache-2.0",
+      "terms": "Apache-2.0：允许商用、修改、再分发；须保留版权与许可声明，修改文件需标注。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "31.3B（HF 记录）",
+      "active": "稠密，约 31B",
+      "size_gb": 62.5,
+      "ctx": "262,144（config）",
+      "modalities": "文本+图像",
+      "hosted": {
+        "OpenRouter": [
+          "google/gemma-4-31b-it",
+          "google/gemma-4-31b-it:free"
+        ],
+        "NanoGPT": [
+          "TEE/gemma-4-31b-it",
+          "google/gemma-4-31b-it"
+        ],
+        "Featherless": [
+          "google/gemma-4-31B-it"
+        ]
+      },
+      "rmb": "Featherless（账单说明列支付宝/微信）；OpenRouter（满足账单国家条件时有支付宝）",
+      "relevance": "与 A 同代更大稠密版，可作同系列能力上限对照。",
+      "verdict": "可用",
+      "reason": "Apache-2.0，权重可下载；OpenRouter（含 :free 条目）、NanoGPT、Featherless 目录列出。",
+      "later": "值得后续对照",
+      "notes": "未确认 :free 条目对本账户是否免费。",
+      "created": "2026-03-11",
+      "sha": "842da3794eaa"
+    },
+    {
+      "id": "google/gemma-4-26B-A4B-it",
+      "org": "google",
+      "family": "Google Gemma",
+      "formal": "非正式",
+      "lic": "Apache-2.0",
+      "terms": "Apache-2.0：允许商用、修改、再分发；须保留版权与许可声明，修改文件需标注。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "25.8B（HF 记录）",
+      "active": "约 4B（名称 A4B）",
+      "size_gb": 51.6,
+      "ctx": "262,144（config）",
+      "modalities": "文本+图像",
+      "hosted": {
+        "OpenRouter": [
+          "google/gemma-4-26b-a4b-it",
+          "google/gemma-4-26b-a4b-it:free"
+        ],
+        "NanoGPT": [
+          "google/gemma-4-26b-a4b-it"
+        ],
+        "Featherless": [
+          "google/gemma-4-26B-A4B-it"
+        ]
+      },
+      "rmb": "Featherless（账单说明列支付宝/微信）；OpenRouter（满足账单国家条件时有支付宝）",
+      "relevance": "Gemma 4 的 MoE 版，和 D 一样是低激活参数路线。",
+      "verdict": "可用",
+      "reason": "Apache-2.0，权重可下载；OpenRouter（含 :free 条目）、NanoGPT、Featherless 目录列出。",
+      "later": "值得后续对照",
+      "notes": "ServiceNow Apriel-Agent-26B-A4B-Preview 基于它。",
+      "created": "2026-03-11",
+      "sha": "4d7ae4984b7d"
+    },
+    {
+      "id": "google/gemma-4-E4B-it",
+      "org": "google",
+      "family": "Google Gemma",
+      "formal": "非正式",
+      "lic": "Apache-2.0",
+      "terms": "Apache-2.0：允许商用、修改、再分发；须保留版权与许可声明，修改文件需标注。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "8.0B（HF 记录）",
+      "active": "名称 E4B",
+      "size_gb": 16.0,
+      "ctx": "131,072（config）",
+      "modalities": "文本+图像+音频+视频（any-to-any）",
+      "hosted": {
+        "Featherless": [
+          "google/gemma-4-E4B-it"
+        ]
+      },
+      "rmb": "Featherless（账单说明列支付宝/微信）",
+      "relevance": "比 E 稍大的低成本型号。",
+      "verdict": "可用",
+      "reason": "Apache-2.0，权重可下载；Featherless 目录列出。",
+      "later": "可选低成本对照",
+      "notes": "",
+      "created": "2026-03-02",
+      "sha": "4ecc2ba63bca"
+    },
+    {
+      "id": "google/gemma-4-12B",
+      "org": "google",
+      "family": "Google Gemma",
+      "formal": "正式 A（base 版）",
+      "lic": "Apache-2.0",
+      "terms": "Apache-2.0：允许商用、修改、再分发；须保留版权与许可声明，修改文件需标注。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "12.0B（HF 记录）",
+      "active": "稠密，约 12B",
+      "size_gb": 23.9,
+      "ctx": "262,144（config）",
+      "modalities": "文本+图像+音频+视频（any-to-any）",
+      "hosted": {},
+      "rmb": "未在上述人民币友好目录中找到",
+      "relevance": "正式候选 A 的 base 版，用于后训练对照。",
+      "verdict": "可用",
+      "reason": "Apache-2.0，权重可下载；本次五个目录都未按此 id 找到。",
+      "later": "",
+      "notes": "",
+      "created": "2026-05-23",
+      "sha": "1a2c77293925"
+    },
+    {
+      "id": "google/gemma-4-E2B",
+      "org": "google",
+      "family": "Google Gemma",
+      "formal": "非正式（E 的 base）",
+      "lic": "Apache-2.0",
+      "terms": "Apache-2.0：允许商用、修改、再分发；须保留版权与许可声明，修改文件需标注。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "5.1B（HF 记录）",
+      "active": "名称 E2B",
+      "size_gb": 10.2,
+      "ctx": "131,072（config）",
+      "modalities": "文本+图像+音频+视频（any-to-any）",
+      "hosted": {
+        "Featherless": [
+          "google/gemma-4-E2B"
+        ]
+      },
+      "rmb": "Featherless（账单说明列支付宝/微信）",
+      "relevance": "E 的 base 版，后训练对照用。",
+      "verdict": "可用",
+      "reason": "Apache-2.0，权重可下载；Featherless 目录列出。",
+      "later": "",
+      "notes": "",
+      "created": "2026-03-02",
+      "sha": "433813a66963"
+    },
+    {
+      "id": "openai/gpt-oss-20b",
+      "org": "openai",
+      "family": "OpenAI GPT-OSS",
+      "formal": "非正式",
+      "lic": "Apache-2.0",
+      "terms": "Apache-2.0：允许商用、修改、再分发；须保留版权与许可声明，修改文件需标注。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "20.9B（HF 记录）",
+      "active": "3.6B（模型卡）",
+      "size_gb": 13.8,
+      "ctx": "131,072（config）",
+      "modalities": "文本",
+      "hosted": {
+        "OpenRouter": [
+          "openai/gpt-oss-20b"
+        ],
+        "NanoGPT": [
+          "openai/gpt-oss-20b"
+        ],
+        "Featherless": [
+          "openai/gpt-oss-20b"
+        ]
+      },
+      "rmb": "Featherless（账单说明列支付宝/微信）；OpenRouter（满足账单国家条件时有支付宝）",
+      "relevance": "C 的小尺寸同系列，低成本备用参考。",
+      "verdict": "可用",
+      "reason": "Apache-2.0，权重可下载，约 13.8 GB；OpenRouter、NanoGPT、Featherless 目录列出。",
+      "later": "可选低成本对照",
+      "notes": "权重大小取根目录文件合计。",
+      "created": "2025-08-04",
+      "sha": "6cee5e81ee83"
+    },
+    {
+      "id": "Qwen/Qwen3.8-27B",
+      "org": "Qwen",
+      "family": "Qwen",
+      "formal": "非正式",
+      "lic": "Apache-2.0",
+      "terms": "Apache-2.0：允许商用、修改、再分发；须保留版权与许可声明，修改文件需标注。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "27.8B（HF 记录）",
+      "active": "稠密，约 27.8B",
+      "size_gb": 55.6,
+      "ctx": "262,144（config）",
+      "modalities": "文本+图像",
+      "hosted": {
+        "OpenRouter": [
+          "qwen/qwen3.8-27b"
+        ],
+        "NanoGPT": [
+          "qwen/qwen3.8-27b",
+          "TEE/qwen3.8-27b"
+        ],
+        "PPIO": [
+          "qwen/qwen3.8-27b"
+        ],
+        "SiliconFlow": [
+          "Qwen/Qwen3.8-27B"
+        ],
+        "Featherless": [
+          "Qwen/Qwen3.8-27B"
+        ]
+      },
+      "rmb": "PPIO（支付宝）；Featherless（账单说明列支付宝/微信）；OpenRouter（满足账单国家条件时有支付宝）；硅基流动中国站（人民币标价）",
+      "relevance": "此前留作后续补充；在线入口最多的非正式 Qwen。",
+      "verdict": "可用",
+      "reason": "Apache-2.0，权重可下载；OpenRouter、NanoGPT、PPIO、硅基流动、Featherless 五个目录都列出。",
+      "later": "最值得后续对照",
+      "notes": "config 的 max_position_embeddings 为 262144；模型卡另提到可扩展到约 1M，扩展后的效果尚未验证。",
+      "created": "2026-08-05",
+      "sha": "37561816e66b"
+    },
+    {
+      "id": "Qwen/Qwen3.6-27B",
+      "org": "Qwen",
+      "family": "Qwen",
+      "formal": "非正式",
+      "lic": "Apache-2.0",
+      "terms": "Apache-2.0：允许商用、修改、再分发；须保留版权与许可声明，修改文件需标注。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "27.8B（HF 记录）",
+      "active": "稠密，约 27.8B",
+      "size_gb": 55.6,
+      "ctx": "262,144（config）",
+      "modalities": "文本+图像",
+      "hosted": {
+        "OpenRouter": [
+          "qwen/qwen3.6-27b"
+        ],
+        "NanoGPT": [
+          "TEE/qwen3.6-27b",
+          "qwen/qwen3.6-27b"
+        ],
+        "PPIO": [
+          "qwen/qwen3.6-27b"
+        ],
+        "SiliconFlow": [
+          "Qwen/Qwen3.6-27B"
+        ],
+        "Featherless": [
+          "Qwen/Qwen3.6-27B"
+        ]
+      },
+      "rmb": "PPIO（支付宝）；Featherless（账单说明列支付宝/微信）；OpenRouter（满足账单国家条件时有支付宝）；硅基流动中国站（人民币标价）",
+      "relevance": "Qwen3.8-27B 的上一代，同体积。",
+      "verdict": "可用",
+      "reason": "Apache-2.0，权重可下载；五个目录都列出。",
+      "later": "低优先（已被 3.8 取代）",
+      "notes": "",
+      "created": "2026-04-21",
+      "sha": "1cda14dd71a3"
+    },
+    {
+      "id": "Qwen/Qwen3.6-35B-A3B",
+      "org": "Qwen",
+      "family": "Qwen",
+      "formal": "非正式",
+      "lic": "Apache-2.0",
+      "terms": "Apache-2.0：允许商用、修改、再分发；须保留版权与许可声明，修改文件需标注。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "36.0B（HF 记录）",
+      "active": "名称标 A3B",
+      "size_gb": 71.9,
+      "ctx": "262,144（config）",
+      "modalities": "文本+图像",
+      "hosted": {
+        "OpenRouter": [
+          "qwen/qwen3.6-35b-a3b"
+        ],
+        "NanoGPT": [
+          "qwen/qwen3.6-35b-a3b",
+          "TEE/qwen3.6-35b-a3b"
+        ],
+        "PPIO": [
+          "qwen/qwen3.6-35b-a3b"
+        ],
+        "SiliconFlow": [
+          "Qwen/Qwen3.6-35B-A3B"
+        ],
+        "Featherless": [
+          "Qwen/Qwen3.6-35B-A3B"
+        ]
+      },
+      "rmb": "PPIO（支付宝）；Featherless（账单说明列支付宝/微信）；OpenRouter（满足账单国家条件时有支付宝）；硅基流动中国站（人民币标价）",
+      "relevance": "D 之前的 35B-A3B MoE。",
+      "verdict": "可用",
+      "reason": "Apache-2.0，权重可下载；五个目录都列出。",
+      "later": "低优先",
+      "notes": "",
+      "created": "2026-04-15",
+      "sha": "345d467b117d"
+    },
+    {
+      "id": "Qwen/Qwen3.5-27B",
+      "org": "Qwen",
+      "family": "Qwen",
+      "formal": "非正式",
+      "lic": "Apache-2.0",
+      "terms": "Apache-2.0：允许商用、修改、再分发；须保留版权与许可声明，修改文件需标注。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "27.8B（HF 记录）",
+      "active": "稠密",
+      "size_gb": 55.6,
+      "ctx": "262,144（config）",
+      "modalities": "文本+图像",
+      "hosted": {
+        "OpenRouter": [
+          "qwen/qwen3.5-27b"
+        ],
+        "NanoGPT": [
+          "qwen/qwen3.5-27b"
+        ],
+        "PPIO": [
+          "qwen/qwen3.5-27b"
+        ],
+        "SiliconFlow": [
+          "Qwen/Qwen3.5-27B"
+        ],
+        "Featherless": [
+          "Qwen/Qwen3.5-27B"
+        ]
+      },
+      "rmb": "PPIO（支付宝）；Featherless（账单说明列支付宝/微信）；OpenRouter（满足账单国家条件时有支付宝）；硅基流动中国站（人民币标价）",
+      "relevance": "更早一代 27B。",
+      "verdict": "可用",
+      "reason": "Apache-2.0，权重可下载；五个目录都列出。",
+      "later": "低优先",
+      "notes": "",
+      "created": "2026-02-24",
+      "sha": "81a287ca484a"
+    },
+    {
+      "id": "Qwen/Qwen3.5-35B-A3B",
+      "org": "Qwen",
+      "family": "Qwen",
+      "formal": "非正式",
+      "lic": "Apache-2.0",
+      "terms": "Apache-2.0：允许商用、修改、再分发；须保留版权与许可声明，修改文件需标注。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "36.0B（HF 记录）",
+      "active": "名称标 A3B",
+      "size_gb": 71.9,
+      "ctx": "262,144（config）",
+      "modalities": "文本+图像",
+      "hosted": {
+        "OpenRouter": [
+          "qwen/qwen3.5-35b-a3b"
+        ],
+        "NanoGPT": [
+          "qwen/qwen3.5-35b-a3b"
+        ],
+        "PPIO": [
+          "qwen/qwen3.5-35b-a3b"
+        ],
+        "SiliconFlow": [
+          "Qwen/Qwen3.5-35B-A3B"
+        ]
+      },
+      "rmb": "PPIO（支付宝）；OpenRouter（满足账单国家条件时有支付宝）；硅基流动中国站（人民币标价）",
+      "relevance": "更早一代 MoE。",
+      "verdict": "可用",
+      "reason": "Apache-2.0，权重可下载；OpenRouter、NanoGPT、PPIO、硅基流动列出。",
+      "later": "低优先",
+      "notes": "",
+      "created": "2026-02-24",
+      "sha": "2508b2437e38"
+    },
+    {
+      "id": "Qwen/Qwen3.5-9B",
+      "org": "Qwen",
+      "family": "Qwen",
+      "formal": "非正式",
+      "lic": "Apache-2.0",
+      "terms": "Apache-2.0：允许商用、修改、再分发；须保留版权与许可声明，修改文件需标注。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "9.7B（HF 记录）",
+      "active": "稠密，约 9.7B",
+      "size_gb": 19.3,
+      "ctx": "262,144（config）",
+      "modalities": "文本+图像",
+      "hosted": {
+        "OpenRouter": [
+          "qwen/qwen3.5-9b"
+        ],
+        "NanoGPT": [
+          "qwen/qwen3.5-9b"
+        ],
+        "SiliconFlow": [
+          "Qwen/Qwen3.5-9B"
+        ],
+        "Featherless": [
+          "Qwen/Qwen3.5-9B"
+        ]
+      },
+      "rmb": "Featherless（账单说明列支付宝/微信）；OpenRouter（满足账单国家条件时有支付宝）；硅基流动中国站（人民币标价）",
+      "relevance": "小模型，低成本参考。",
+      "verdict": "可用",
+      "reason": "Apache-2.0，权重可下载，约 19.3 GB；OpenRouter、NanoGPT、硅基流动、Featherless 列出。",
+      "later": "可选低成本对照",
+      "notes": "",
+      "created": "2026-02-27",
+      "sha": "c20223623576"
+    },
+    {
+      "id": "Qwen/Qwen3.5-122B-A10B",
+      "org": "Qwen",
+      "family": "Qwen",
+      "formal": "非正式",
+      "lic": "Apache-2.0",
+      "terms": "Apache-2.0：允许商用、修改、再分发；须保留版权与许可声明，修改文件需标注。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "125.1B（HF 记录）",
+      "active": "名称标 A10B",
+      "size_gb": 250.2,
+      "ctx": "262,144（config）",
+      "modalities": "文本+图像",
+      "hosted": {
+        "OpenRouter": [
+          "qwen/qwen3.5-122b-a10b"
+        ],
+        "NanoGPT": [
+          "qwen/qwen3.5-122b-a10b"
+        ],
+        "PPIO": [
+          "qwen/qwen3.5-122b-a10b"
+        ]
+      },
+      "rmb": "PPIO（支付宝）；OpenRouter（满足账单国家条件时有支付宝）",
+      "relevance": "中大型 MoE，自托管成本高。",
+      "verdict": "可用",
+      "reason": "Apache-2.0，权重可下载；OpenRouter、NanoGPT、PPIO 列出。",
+      "later": "低优先",
+      "notes": "",
+      "created": "2026-02-24",
+      "sha": "dc4d348443bc"
+    },
+    {
+      "id": "Qwen/Qwen3.5-397B-A17B",
+      "org": "Qwen",
+      "family": "Qwen",
+      "formal": "非正式",
+      "lic": "Apache-2.0",
+      "terms": "Apache-2.0：允许商用、修改、再分发；须保留版权与许可声明，修改文件需标注。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "403.4B（HF 记录）",
+      "active": "名称标 A17B",
+      "size_gb": 806.8,
+      "ctx": "262,144（config）",
+      "modalities": "文本+图像",
+      "hosted": {
+        "OpenRouter": [
+          "qwen/qwen3.5-397b-a17b"
+        ],
+        "NanoGPT": [
+          "qwen/qwen3.5-397b-a17b"
+        ],
+        "PPIO": [
+          "qwen/qwen3.5-397b-a17b"
+        ],
+        "Featherless": [
+          "Qwen/Qwen3.5-397B-A17B"
+        ]
+      },
+      "rmb": "PPIO（支付宝）；Featherless（账单说明列支付宝/微信）；OpenRouter（满足账单国家条件时有支付宝）",
+      "relevance": "大型 MoE，只适合在线对照或教师参考。",
+      "verdict": "可用",
+      "reason": "Apache-2.0 且权重可下载，但约 806.8 GB；OpenRouter、NanoGPT、PPIO 列出，可在线对照。",
+      "later": "低优先（体积）",
+      "notes": "",
+      "created": "2026-02-16",
+      "sha": "8472618112ab"
+    },
+    {
+      "id": "Qwen/Qwen3-Coder-Next",
+      "org": "Qwen",
+      "family": "Qwen",
+      "formal": "非正式",
+      "lic": "Apache-2.0",
+      "terms": "Apache-2.0：允许商用、修改、再分发；须保留版权与许可声明，修改文件需标注。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "79.7B（HF 记录）",
+      "active": "3B 激活 / 80B 总（模型卡）",
+      "size_gb": 159.4,
+      "ctx": "262,144（config）",
+      "modalities": "文本",
+      "hosted": {
+        "OpenRouter": [
+          "qwen/qwen3-coder-next"
+        ],
+        "NanoGPT": [
+          "TEE/qwen3-coder-next",
+          "qwen/qwen3-coder-next"
+        ],
+        "Featherless": [
+          "Qwen/Qwen3-Coder-Next"
+        ]
+      },
+      "rmb": "Featherless（账单说明列支付宝/微信）；OpenRouter（满足账单国家条件时有支付宝）",
+      "relevance": "偏编程与 Agent 的专用模型。",
+      "verdict": "可用",
+      "reason": "Apache-2.0，权重可下载；OpenRouter、NanoGPT、Featherless 列出。",
+      "later": "可选编程对照",
+      "notes": "",
+      "created": "2026-01-30",
+      "sha": "a7fbcb5c0e12"
+    },
+    {
+      "id": "Qwen/Qwen-AgentWorld-35B-A3B",
+      "org": "Qwen",
+      "family": "Qwen",
+      "formal": "非正式",
+      "lic": "Apache-2.0",
+      "terms": "Apache-2.0：允许商用、修改、再分发；须保留版权与许可声明，修改文件需标注。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "34.7B（HF 记录）",
+      "active": "名称标 A3B",
+      "size_gb": 69.3,
+      "ctx": "262,144（config）",
+      "modalities": "文本",
+      "hosted": {
+        "Featherless": [
+          "Qwen/Qwen-AgentWorld-35B-A3B"
+        ]
+      },
+      "rmb": "Featherless（账单说明列支付宝/微信）",
+      "relevance": "模型卡称其为用于智能体环境模拟的语言世界模型，不是通用核心模型。",
+      "verdict": "可用",
+      "reason": "Apache-2.0，权重可下载；Featherless 列出。",
+      "later": "不建议作 Core",
+      "notes": "",
+      "created": "2026-06-22",
+      "sha": "60d2b0434a53"
+    },
+    {
+      "id": "Qwen/Qwen3.8-2.4T-A95B",
+      "org": "Qwen",
+      "family": "Qwen",
+      "formal": "非正式",
+      "lic": "Qwen3.8-Max License（自定义）",
+      "terms": "允许使用、修改、微调；MaaS 或 AI 工作助手业务且连续 12 个月收入超过 5000 万美元时，商用前须另获 Qwen 许可；月活超 1 亿或月收入超 2000 万美元须显著展示模型名。",
+      "download": "是（gated=false）",
+      "params": "2446.2B（HF 记录）",
+      "active": "名称标 A95B",
+      "size_gb": 4892.4,
+      "ctx": "262,144（config）",
+      "modalities": "文本",
+      "hosted": {
+        "OpenRouter": [
+          "qwen/qwen3.8-2.4t-a95b"
+        ],
+        "PPIO": [
+          "qwen/qwen3.8-2.4t-a95b"
+        ],
+        "Featherless": [
+          "Qwen/Qwen3.8-2.4T-A95B"
+        ]
+      },
+      "rmb": "PPIO（支付宝）；Featherless（账单说明列支付宝/微信）；OpenRouter（满足账单国家条件时有支付宝）",
+      "relevance": "旗舰级开放权重，只适合在线参考。",
+      "verdict": "有条件可用",
+      "reason": "自定义许可带 MaaS/AI 工作助手收入门槛；权重约 4892 GB。OpenRouter、PPIO、Featherless 列出。",
+      "later": "不建议",
+      "notes": "",
+      "created": "2026-08-08",
+      "sha": "4f885e51d6bb"
+    },
+    {
+      "id": "Qwen/Qwen3.8-Flash-Next",
+      "org": "Qwen",
+      "family": "Qwen",
+      "formal": "非正式",
+      "lic": "Qwen Community License 1.0（自定义）",
+      "terms": "允许使用、修改、微调；但只要经营 MaaS 或 AI 工作助手业务，商用前须另获 Qwen 许可，没有收入门槛豁免。",
+      "download": "是（gated=false）",
+      "params": "180.0B（HF 记录）",
+      "active": "未稳定提取",
+      "size_gb": 360.0,
+      "ctx": "262,144（config）",
+      "modalities": "文本+图像",
+      "hosted": {
+        "Featherless": [
+          "Qwen/Qwen3.8-Flash-Next"
+        ]
+      },
+      "rmb": "Featherless（账单说明列支付宝/微信）",
+      "relevance": "许可风险高于 Apache 的 Qwen。",
+      "verdict": "有条件可用",
+      "reason": "自定义许可对 MaaS/AI 工作助手业务要求另获许可；Genesis 若做成面向用户的工作助手，可能落入该定义。Featherless 列出。",
+      "later": "不建议",
+      "notes": "",
+      "created": "2026-08-24",
+      "sha": "812d96e10a0d"
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "org": "deepseek-ai",
+      "family": "DeepSeek",
+      "formal": "非正式",
+      "lic": "MIT",
+      "terms": "MIT：允许商用、修改、再分发；须保留版权与许可声明。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "763.2B（HF 记录）",
+      "active": "未稳定提取",
+      "size_gb": 510.3,
+      "ctx": "1,048,576（config）",
+      "modalities": "文本+图像",
+      "hosted": {
+        "OpenRouter": [
+          "deepseek/deepseek-v4.1-flash-1214"
+        ],
+        "NanoGPT": [
+          "deepseek/deepseek-v4.1-flash-1214",
+          "TEE/deepseek-v4.1-flash-1214"
+        ],
+        "PPIO": [
+          "deepseek/deepseek-v4.1-flash-1214"
+        ],
+        "Featherless": [
+          "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+        ]
+      },
+      "rmb": "PPIO（支付宝）；Featherless（账单说明列支付宝/微信）；OpenRouter（满足账单国家条件时有支付宝）",
+      "relevance": "最新 DeepSeek Flash，适合在线对照。",
+      "verdict": "可用",
+      "reason": "MIT，权重可下载；OpenRouter、NanoGPT、PPIO、Featherless 列出。此前因约 510 GB 体积被排除出正式席，在线调用不受体积限制。",
+      "later": "值得后续对照（在线）",
+      "notes": "",
+      "created": "2026-12-12",
+      "sha": "1589ebaad349"
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "org": "deepseek-ai",
+      "family": "DeepSeek",
+      "formal": "非正式",
+      "lic": "MIT",
+      "terms": "MIT：允许商用、修改、再分发；须保留版权与许可声明。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "763.2B（HF 记录）",
+      "active": "未稳定提取",
+      "size_gb": 510.3,
+      "ctx": "1,048,576（config）",
+      "modalities": "文本+图像",
+      "hosted": {
+        "OpenRouter": [
+          "deepseek/deepseek-v4.1-flash-1017"
+        ],
+        "NanoGPT": [
+          "deepseek/deepseek-v4.1-flash-1017"
+        ],
+        "Featherless": [
+          "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+        ]
+      },
+      "rmb": "Featherless（账单说明列支付宝/微信）；OpenRouter（满足账单国家条件时有支付宝）",
+      "relevance": "V4.1-Flash 的中间版本。",
+      "verdict": "可用",
+      "reason": "MIT，权重可下载；OpenRouter、NanoGPT、Featherless 列出。",
+      "later": "低优先",
+      "notes": "",
+      "created": "2026-10-17",
+      "sha": "08c8657f0229"
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash",
+      "org": "deepseek-ai",
+      "family": "DeepSeek",
+      "formal": "非正式",
+      "lic": "MIT",
+      "terms": "MIT：允许商用、修改、再分发；须保留版权与许可声明。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "763.2B（HF 记录）",
+      "active": "未稳定提取",
+      "size_gb": 510.3,
+      "ctx": "1,048,576（config）",
+      "modalities": "文本+图像",
+      "hosted": {
+        "OpenRouter": [
+          "deepseek/deepseek-v4.1-flash"
+        ],
+        "NanoGPT": [
+          "deepseek/deepseek-v4.1-flash",
+          "TEE/deepseek-v4.1-flash"
+        ],
+        "PPIO": [
+          "deepseek/deepseek-v4.1-flash"
+        ],
+        "SiliconFlow": [
+          "deepseek-ai/DeepSeek-V4.1-Flash"
+        ],
+        "Featherless": [
+          "deepseek-ai/DeepSeek-V4.1-Flash"
+        ]
+      },
+      "rmb": "PPIO（支付宝）；Featherless（账单说明列支付宝/微信）；OpenRouter（满足账单国家条件时有支付宝）；硅基流动中国站（人民币标价）",
+      "relevance": "V4.1-Flash 首发版。",
+      "verdict": "可用",
+      "reason": "MIT，权重可下载；OpenRouter、NanoGPT、PPIO、硅基流动、Featherless 列出。",
+      "later": "低优先",
+      "notes": "",
+      "created": "2026-09-10",
+      "sha": "314113f8a7da"
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V4-Flash-0731",
+      "org": "deepseek-ai",
+      "family": "DeepSeek",
+      "formal": "非正式",
+      "lic": "MIT",
+      "terms": "MIT：允许商用、修改、再分发；须保留版权与许可声明。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "304.2B（HF 记录）",
+      "active": "未稳定提取",
+      "size_gb": 166.9,
+      "ctx": "1,048,576（config）",
+      "modalities": "文本",
+      "hosted": {
+        "OpenRouter": [
+          "deepseek/deepseek-v4-flash-0731"
+        ],
+        "NanoGPT": [
+          "deepseek/deepseek-v4-flash-0731"
+        ],
+        "PPIO": [
+          "deepseek/deepseek-v4-flash-0731"
+        ],
+        "Featherless": [
+          "deepseek-ai/DeepSeek-V4-Flash-0731"
+        ]
+      },
+      "rmb": "PPIO（支付宝）；Featherless（账单说明列支付宝/微信）；OpenRouter（满足账单国家条件时有支付宝）",
+      "relevance": "上一代 Flash。",
+      "verdict": "可用",
+      "reason": "MIT，权重可下载；OpenRouter、NanoGPT、PPIO、Featherless 列出。",
+      "later": "低优先",
+      "notes": "",
+      "created": "2026-07-31",
+      "sha": "7872f01b1d1f"
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V4-Flash",
+      "org": "deepseek-ai",
+      "family": "DeepSeek",
+      "formal": "非正式",
+      "lic": "MIT",
+      "terms": "MIT：允许商用、修改、再分发；须保留版权与许可声明。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "290.9B（HF 记录）",
+      "active": "未稳定提取",
+      "size_gb": 159.6,
+      "ctx": "1,048,576（config）",
+      "modalities": "文本",
+      "hosted": {
+        "OpenRouter": [
+          "deepseek/deepseek-v4-flash"
+        ],
+        "NanoGPT": [
+          "deepseek/deepseek-v4-flash"
+        ],
+        "SiliconFlow": [
+          "deepseek-ai/DeepSeek-V4-Flash"
+        ],
+        "Featherless": [
+          "deepseek-ai/DeepSeek-V4-Flash"
+        ]
+      },
+      "rmb": "Featherless（账单说明列支付宝/微信）；OpenRouter（满足账单国家条件时有支付宝）；硅基流动中国站（人民币标价）",
+      "relevance": "上一代 Flash 首发。",
+      "verdict": "可用",
+      "reason": "MIT，权重可下载；多个目录列出。",
+      "later": "低优先",
+      "notes": "",
+      "created": "2026-04-22",
+      "sha": "60d8d70770c6"
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V4-Pro-0813",
+      "org": "deepseek-ai",
+      "family": "DeepSeek",
+      "formal": "非正式",
+      "lic": "MIT",
+      "terms": "MIT：允许商用、修改、再分发；须保留版权与许可声明。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "1650.5B（HF 记录）",
+      "active": "未稳定提取",
+      "size_gb": 892.7,
+      "ctx": "1,048,576（config）",
+      "modalities": "文本",
+      "hosted": {
+        "OpenRouter": [
+          "deepseek/deepseek-v4-pro-0813"
+        ],
+        "NanoGPT": [
+          "deepseek/deepseek-v4-pro-0813"
+        ],
+        "PPIO": [
+          "deepseek/deepseek-v4-pro-0813"
+        ],
+        "Featherless": [
+          "deepseek-ai/DeepSeek-V4-Pro-0813"
+        ]
+      },
+      "rmb": "PPIO（支付宝）；Featherless（账单说明列支付宝/微信）；OpenRouter（满足账单国家条件时有支付宝）",
+      "relevance": "大型模型，只适合在线对照。",
+      "verdict": "可用",
+      "reason": "MIT，权重可下载，但约 892.7 GB；OpenRouter、NanoGPT、PPIO、Featherless 列出。",
+      "later": "低优先（体积）",
+      "notes": "",
+      "created": "2026-08-13",
+      "sha": "72e1d3230f6c"
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V4-Pro",
+      "org": "deepseek-ai",
+      "family": "DeepSeek",
+      "formal": "非正式",
+      "lic": "MIT",
+      "terms": "MIT：允许商用、修改、再分发；须保留版权与许可声明。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "1598.8B（HF 记录）",
+      "active": "未稳定提取",
+      "size_gb": 864.7,
+      "ctx": "1,048,576（config）",
+      "modalities": "文本",
+      "hosted": {
+        "OpenRouter": [
+          "deepseek/deepseek-v4-pro"
+        ],
+        "PPIO": [
+          "deepseek/deepseek-v4-pro"
+        ],
+        "SiliconFlow": [
+          "deepseek-ai/DeepSeek-V4-Pro"
+        ],
+        "Featherless": [
+          "deepseek-ai/DeepSeek-V4-Pro"
+        ]
+      },
+      "rmb": "PPIO（支付宝）；Featherless（账单说明列支付宝/微信）；OpenRouter（满足账单国家条件时有支付宝）；硅基流动中国站（人民币标价）",
+      "relevance": "大型模型。",
+      "verdict": "可用",
+      "reason": "MIT，权重可下载，约 864.7 GB；多个目录列出。",
+      "later": "低优先（体积）",
+      "notes": "",
+      "created": "2026-04-22",
+      "sha": "b5968e9190ef"
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V3.2",
+      "org": "deepseek-ai",
+      "family": "DeepSeek",
+      "formal": "非正式",
+      "lic": "MIT",
+      "terms": "MIT：允许商用、修改、再分发；须保留版权与许可声明。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "685.4B（HF 记录）",
+      "active": "未稳定提取",
+      "size_gb": 689.5,
+      "ctx": "163,840（config）",
+      "modalities": "文本",
+      "hosted": {
+        "OpenRouter": [
+          "deepseek/deepseek-v3.2"
+        ],
+        "NanoGPT": [
+          "deepseek/deepseek-v3.2"
+        ],
+        "SiliconFlow": [
+          "Pro/deepseek-ai/DeepSeek-V3.2",
+          "deepseek-ai/DeepSeek-V3.2"
+        ],
+        "Featherless": [
+          "deepseek-ai/DeepSeek-V3.2"
+        ]
+      },
+      "rmb": "Featherless（账单说明列支付宝/微信）；OpenRouter（满足账单国家条件时有支付宝）；硅基流动中国站（人民币标价）",
+      "relevance": "更早一代。",
+      "verdict": "可用",
+      "reason": "MIT，权重可下载；多个目录列出。",
+      "later": "低优先",
+      "notes": "",
+      "created": "2025-12-01",
+      "sha": "a7e62ac04ecb"
+    },
+    {
+      "id": "zai-org/GLM-5.3-Flash",
+      "org": "zai-org",
+      "family": "GLM",
+      "formal": "非正式",
+      "lic": "MIT",
+      "terms": "MIT：允许商用、修改、再分发；须保留版权与许可声明。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "321.3B（HF 记录）",
+      "active": "18B 激活（模型卡）",
+      "size_gb": 328.3,
+      "ctx": "1,048,576（config）",
+      "modalities": "文本+图像",
+      "hosted": {
+        "OpenRouter": [
+          "z-ai/glm-5.3-flash"
+        ],
+        "NanoGPT": [
+          "z-ai/glm-5.3-flash",
+          "TEE/glm-5.3-flash"
+        ],
+        "PPIO": [
+          "zai-org/glm-5.3-flash"
+        ],
+        "SiliconFlow": [
+          "zai-org/GLM-5.3-Flash"
+        ],
+        "Featherless": [
+          "zai-org/GLM-5.3-Flash"
+        ]
+      },
+      "rmb": "PPIO（支付宝）；Featherless（账单说明列支付宝/微信）；OpenRouter（满足账单国家条件时有支付宝）；硅基流动中国站（人民币标价）",
+      "relevance": "MIT 的 GLM Flash。",
+      "verdict": "可用",
+      "reason": "MIT，权重可下载；OpenRouter、NanoGPT、PPIO、硅基流动、Featherless 列出。此前因约 328 GB 体积未进正式席，在线可对照。",
+      "later": "值得后续对照（在线）",
+      "notes": "",
+      "created": "2026-08-25",
+      "sha": "46a050bec130"
+    },
+    {
+      "id": "zai-org/GLM-5.4",
+      "org": "zai-org",
+      "family": "GLM",
+      "formal": "非正式",
+      "lic": "GLM-5.4 License（自定义）",
+      "terms": "允许使用、修改、微调、再分发；若经营 MaaS 且连续 12 个月收入超过 10 亿美元，商用前须通过 Z.AI 安全审查。",
+      "download": "是（gated=false）",
+      "params": "754.0B（HF 记录）",
+      "active": "未稳定提取",
+      "size_gb": 780.2,
+      "ctx": "1,048,576（config）",
+      "modalities": "文本",
+      "hosted": {
+        "OpenRouter": [
+          "z-ai/glm-5.4"
+        ],
+        "NanoGPT": [
+          "z-ai/glm-5.4"
+        ],
+        "PPIO": [
+          "zai-org/glm-5.4"
+        ],
+        "Featherless": [
+          "zai-org/GLM-5.4"
+        ]
+      },
+      "rmb": "PPIO（支付宝）；Featherless（账单说明列支付宝/微信）；OpenRouter（满足账单国家条件时有支付宝）",
+      "relevance": "最新 GLM，门槛对小规模使用通常不触发，但仍是自定义条款。",
+      "verdict": "有条件可用",
+      "reason": "自定义许可带 MaaS 收入门槛；约 780 GB。OpenRouter、NanoGPT、PPIO、Featherless 列出。",
+      "later": "可选在线参考",
+      "notes": "",
+      "created": "2026-12-01",
+      "sha": "e123c583d8ce"
+    },
+    {
+      "id": "zai-org/GLM-5.3",
+      "org": "zai-org",
+      "family": "GLM",
+      "formal": "非正式",
+      "lic": "GLM-5.3 License（自定义）",
+      "terms": "允许使用、修改、微调、再分发；若经营 MaaS 且连续 12 个月收入超过 100 亿美元，商用前须通过 Z.AI 安全审查。",
+      "download": "是（gated=false）",
+      "params": "753.3B（HF 记录）",
+      "active": "未稳定提取",
+      "size_gb": 755.6,
+      "ctx": "1,048,576（config）",
+      "modalities": "文本",
+      "hosted": {
+        "OpenRouter": [
+          "z-ai/glm-5.3",
+          "z-ai/glm-5.3:free"
+        ],
+        "NanoGPT": [
+          "z-ai/glm-5.3",
+          "TEE/glm-5.3"
+        ],
+        "PPIO": [
+          "zai-org/glm-5.3"
+        ],
+        "SiliconFlow": [
+          "zai-org/GLM-5.3"
+        ],
+        "Featherless": [
+          "zai-org/GLM-5.3"
+        ]
+      },
+      "rmb": "PPIO（支付宝）；Featherless（账单说明列支付宝/微信）；OpenRouter（满足账单国家条件时有支付宝）；硅基流动中国站（人民币标价）",
+      "relevance": "注意：GLM-5.3 本体是自定义许可，MIT 的是 GLM-5.3-Flash。",
+      "verdict": "有条件可用",
+      "reason": "自定义许可带 MaaS 收入门槛；约 755.6 GB。多个目录列出。",
+      "later": "低优先",
+      "notes": "",
+      "created": "2026-08-25",
+      "sha": "ba32f8c19c87"
+    },
+    {
+      "id": "zai-org/GLM-5.2",
+      "org": "zai-org",
+      "family": "GLM",
+      "formal": "非正式",
+      "lic": "MIT",
+      "terms": "MIT：允许商用、修改、再分发；须保留版权与许可声明。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "753.3B（HF 记录）",
+      "active": "未稳定提取",
+      "size_gb": 1506.7,
+      "ctx": "1,048,576（config）",
+      "modalities": "文本",
+      "hosted": {
+        "OpenRouter": [
+          "z-ai/glm-5.2"
+        ],
+        "NanoGPT": [
+          "z-ai/glm-5.2",
+          "TEE/glm-5.2"
+        ],
+        "PPIO": [
+          "zai-org/glm-5.2"
+        ],
+        "SiliconFlow": [
+          "zai-org/GLM-5.2"
+        ],
+        "Featherless": [
+          "zai-org/GLM-5.2"
+        ]
+      },
+      "rmb": "PPIO（支付宝）；Featherless（账单说明列支付宝/微信）；OpenRouter（满足账单国家条件时有支付宝）；硅基流动中国站（人民币标价）",
+      "relevance": "大型 MIT 模型。",
+      "verdict": "可用",
+      "reason": "MIT，权重可下载，约 1506.7 GB；多个目录列出。",
+      "later": "低优先（体积）",
+      "notes": "",
+      "created": "2026-06-16",
+      "sha": "cf457fa734ab"
+    },
+    {
+      "id": "zai-org/GLM-5.1",
+      "org": "zai-org",
+      "family": "GLM",
+      "formal": "非正式",
+      "lic": "MIT",
+      "terms": "MIT：允许商用、修改、再分发；须保留版权与许可声明。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "753.9B（HF 记录）",
+      "active": "未稳定提取",
+      "size_gb": 1507.7,
+      "ctx": "202,752（config）",
+      "modalities": "文本",
+      "hosted": {
+        "OpenRouter": [
+          "z-ai/glm-5.1"
+        ],
+        "NanoGPT": [
+          "z-ai/glm-5.1"
+        ],
+        "PPIO": [
+          "zai-org/glm-5.1"
+        ]
+      },
+      "rmb": "PPIO（支付宝）；OpenRouter（满足账单国家条件时有支付宝）",
+      "relevance": "更早一代。",
+      "verdict": "可用",
+      "reason": "MIT，权重可下载，约 1507.7 GB；OpenRouter、NanoGPT、PPIO 列出。",
+      "later": "低优先",
+      "notes": "",
+      "created": "2026-04-03",
+      "sha": "26e1bd6e011f"
+    },
+    {
+      "id": "zai-org/GLM-5",
+      "org": "zai-org",
+      "family": "GLM",
+      "formal": "非正式",
+      "lic": "MIT",
+      "terms": "MIT：允许商用、修改、再分发；须保留版权与许可声明。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "753.9B（HF 记录）",
+      "active": "未稳定提取",
+      "size_gb": 1507.7,
+      "ctx": "202,752（config）",
+      "modalities": "文本",
+      "hosted": {
+        "OpenRouter": [
+          "z-ai/glm-5"
+        ],
+        "NanoGPT": [
+          "z-ai/glm-5"
+        ],
+        "PPIO": [
+          "zai-org/glm-5"
+        ]
+      },
+      "rmb": "PPIO（支付宝）；OpenRouter（满足账单国家条件时有支付宝）",
+      "relevance": "更早一代。",
+      "verdict": "可用",
+      "reason": "MIT，权重可下载，约 1507.7 GB；OpenRouter、NanoGPT、PPIO 列出。",
+      "later": "低优先",
+      "notes": "",
+      "created": "2026-02-11",
+      "sha": "c183ef8c61fa"
+    },
+    {
+      "id": "zai-org/GLM-4.7-Flash",
+      "org": "zai-org",
+      "family": "GLM",
+      "formal": "非正式",
+      "lic": "MIT",
+      "terms": "MIT：允许商用、修改、再分发；须保留版权与许可声明。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "31.2B（HF 记录）",
+      "active": "未稳定提取",
+      "size_gb": 62.4,
+      "ctx": "202,752（config）",
+      "modalities": "文本",
+      "hosted": {
+        "OpenRouter": [
+          "z-ai/glm-4.7-flash"
+        ],
+        "NanoGPT": [
+          "z-ai/glm-4.7-flash"
+        ],
+        "PPIO": [
+          "zai-org/glm-4.7-flash"
+        ],
+        "Featherless": [
+          "zai-org/GLM-4.7-Flash"
+        ]
+      },
+      "rmb": "PPIO（支付宝）；Featherless（账单说明列支付宝/微信）；OpenRouter（满足账单国家条件时有支付宝）",
+      "relevance": "体积适中的 MIT GLM。",
+      "verdict": "可用",
+      "reason": "MIT，权重可下载，约 62.4 GB；OpenRouter、NanoGPT、PPIO、Featherless 列出。",
+      "later": "可选对照",
+      "notes": "",
+      "created": "2026-01-19",
+      "sha": "7dd20894a642"
+    },
+    {
+      "id": "MiniMaxAI/MiniMax-M3.1-Flash",
+      "org": "MiniMaxAI",
+      "family": "MiniMax",
+      "formal": "非正式",
+      "lic": "MiniMax Community License",
+      "terms": "MiniMax Community License：非商业用途按 MIT 式授权；商业用途须显著展示 “Built with MiniMax …”，并至少一次性通知 MiniMax；年收入超过 2000 万美元须事先书面授权。附禁止用途清单。",
+      "download": "是（gated=false）",
+      "params": "220.5B（HF 记录）",
+      "active": "未稳定提取",
+      "size_gb": 250.1,
+      "ctx": "1,048,576（config）",
+      "modalities": "文本+图像",
+      "hosted": {
+        "OpenRouter": [
+          "minimax/minimax-m3.1-flash"
+        ],
+        "NanoGPT": [
+          "minimax/minimax-m3.1-flash"
+        ],
+        "PPIO": [
+          "minimax/minimax-m3.1-flash"
+        ],
+        "Featherless": [
+          "MiniMaxAI/MiniMax-M3.1-Flash"
+        ]
+      },
+      "rmb": "PPIO（支付宝）；Featherless（账单说明列支付宝/微信）；OpenRouter（满足账单国家条件时有支付宝）",
+      "relevance": "此前因商业条款未进正式席。",
+      "verdict": "有条件可用",
+      "reason": "商业使用附署名、通知或授权条件；约 250 GB。OpenRouter、NanoGPT、PPIO、Featherless 列出。",
+      "later": "不建议",
+      "notes": "",
+      "created": "2026-10-17",
+      "sha": "ce7f4df87d2e"
+    },
+    {
+      "id": "MiniMaxAI/MiniMax-M3",
+      "org": "MiniMaxAI",
+      "family": "MiniMax",
+      "formal": "非正式",
+      "lic": "MiniMax Community License",
+      "terms": "MiniMax Community License：非商业用途按 MIT 式授权；商业用途须显著展示 “Built with MiniMax …”，并至少一次性通知 MiniMax；年收入超过 2000 万美元须事先书面授权。附禁止用途清单。",
+      "download": "是（gated=false）",
+      "params": "427.0B（HF 记录）",
+      "active": "约 23B 激活 / 约 428B 总（模型卡）",
+      "size_gb": 854.2,
+      "ctx": "1,048,576（config）",
+      "modalities": "文本+图像",
+      "hosted": {
+        "OpenRouter": [
+          "minimax/minimax-m3"
+        ],
+        "NanoGPT": [
+          "minimax/minimax-m3"
+        ],
+        "PPIO": [
+          "minimax/minimax-m3"
+        ],
+        "Featherless": [
+          "MiniMaxAI/MiniMax-M3"
+        ]
+      },
+      "rmb": "PPIO（支付宝）；Featherless（账单说明列支付宝/微信）；OpenRouter（满足账单国家条件时有支付宝）",
+      "relevance": "同上。",
+      "verdict": "有条件可用",
+      "reason": "商业使用附署名、通知或授权条件；约 854 GB。多个目录列出。",
+      "later": "不建议",
+      "notes": "",
+      "created": "2026-06-02",
+      "sha": "8f11016727d9"
+    },
+    {
+      "id": "MiniMaxAI/MiniMax-M2.7",
+      "org": "MiniMaxAI",
+      "family": "MiniMax",
+      "formal": "非正式",
+      "lic": "Non-Commercial License",
+      "terms": "非商业用途允许；任何商业用途须事先取得 MiniMax 书面授权。",
+      "download": "是（gated=false）",
+      "params": "228.7B（HF 记录）",
+      "active": "未稳定提取",
+      "size_gb": 230.1,
+      "ctx": "204,800（config）",
+      "modalities": "文本",
+      "hosted": {
+        "OpenRouter": [
+          "minimax/minimax-m2.7"
+        ],
+        "NanoGPT": [
+          "minimax/minimax-m2.7"
+        ],
+        "PPIO": [
+          "minimax/minimax-m2.7"
+        ],
+        "Featherless": [
+          "MiniMaxAI/MiniMax-M2.7"
+        ]
+      },
+      "rmb": "PPIO（支付宝）；Featherless（账单说明列支付宝/微信）；OpenRouter（满足账单国家条件时有支付宝）",
+      "relevance": "托管目录虽列出，但自托管商用受限。",
+      "verdict": "不可用",
+      "reason": "许可证禁止未经书面授权的商业使用，不符合 Genesis 商业化要求。",
+      "later": "不建议",
+      "notes": "",
+      "created": "2026-04-09",
+      "sha": "0a6536713b0b"
+    },
+    {
+      "id": "MiniMaxAI/MiniMax-M2.5",
+      "org": "MiniMaxAI",
+      "family": "MiniMax",
+      "formal": "非正式",
+      "lic": "MiniMax Model License（modified-mit）",
+      "terms": "授予使用、修改、衍生和分发权利；分发时须附协议并保留 Notice 声明；附禁止用途清单（含军事用途等）。未见收入门槛。",
+      "download": "是（gated=false）",
+      "params": "228.7B（HF 记录）",
+      "active": "未稳定提取",
+      "size_gb": 230.1,
+      "ctx": "196,608（config）",
+      "modalities": "文本",
+      "hosted": {
+        "OpenRouter": [
+          "minimax/minimax-m2.5"
+        ],
+        "NanoGPT": [
+          "minimax/minimax-m2.5"
+        ],
+        "PPIO": [
+          "minimax/minimax-m2.5"
+        ],
+        "Featherless": [
+          "MiniMaxAI/MiniMax-M2.5"
+        ]
+      },
+      "rmb": "PPIO（支付宝）；Featherless（账单说明列支付宝/微信）；OpenRouter（满足账单国家条件时有支付宝）",
+      "relevance": "比 M2.7 宽松。",
+      "verdict": "有条件可用",
+      "reason": "自定义许可，商业使用未见收入门槛，但有禁止用途清单和声明要求；约 230 GB。",
+      "later": "低优先",
+      "notes": "",
+      "created": "2026-02-12",
+      "sha": "36f171c15db6"
+    },
+    {
+      "id": "moonshotai/Kimi-K3.1-Pro",
+      "org": "moonshotai",
+      "family": "Kimi",
+      "formal": "非正式",
+      "lic": "Kimi K3.1-Pro License",
+      "terms": "自定义许可：允许使用、修改、微调；经营 MaaS 且连续 12 个月收入超过 2000 万美元须与月之暗面另签协议；月活超 1 亿或月收入超 2000 万美元须显著展示模型名。",
+      "download": "是（gated=false）",
+      "params": "2780.1B（HF 记录）",
+      "active": "未稳定提取",
+      "size_gb": 1561.3,
+      "ctx": "1,048,576（config）",
+      "modalities": "文本+图像",
+      "hosted": {
+        "OpenRouter": [
+          "moonshotai/kimi-k3.1-pro"
+        ],
+        "NanoGPT": [
+          "moonshotai/kimi-k3.1-pro",
+          "TEE/kimi-k3.1-pro"
+        ],
+        "PPIO": [
+          "moonshotai/kimi-k3.1-pro"
+        ],
+        "Featherless": [
+          "moonshotai/Kimi-K3.1-Pro"
+        ]
+      },
+      "rmb": "PPIO（支付宝）；Featherless（账单说明列支付宝/微信）；OpenRouter（满足账单国家条件时有支付宝）",
+      "relevance": "此前因许可门槛未进正式席。",
+      "verdict": "有条件可用",
+      "reason": "自定义许可带 MaaS/收入门槛；约 1561 GB。OpenRouter、NanoGPT、PPIO、Featherless 列出。",
+      "later": "可选在线参考",
+      "notes": "",
+      "created": "2026-11-02",
+      "sha": "c51ef0766d2c"
+    },
+    {
+      "id": "moonshotai/Kimi-K3",
+      "org": "moonshotai",
+      "family": "Kimi",
+      "formal": "非正式",
+      "lic": "Kimi K3 License",
+      "terms": "自定义许可：允许使用、修改、微调；经营 MaaS 且连续 12 个月收入超过 2000 万美元须与月之暗面另签协议；月活超 1 亿或月收入超 2000 万美元须显著展示模型名。",
+      "download": "是（gated=false）",
+      "params": "2779.9B（HF 记录）",
+      "active": "未稳定提取",
+      "size_gb": 1560.9,
+      "ctx": "1,048,576（config）",
+      "modalities": "文本+图像",
+      "hosted": {
+        "OpenRouter": [
+          "moonshotai/kimi-k3"
+        ],
+        "NanoGPT": [
+          "moonshotai/kimi-k3"
+        ],
+        "PPIO": [
+          "moonshotai/kimi-k3"
+        ],
+        "Featherless": [
+          "moonshotai/Kimi-K3"
+        ]
+      },
+      "rmb": "PPIO（支付宝）；Featherless（账单说明列支付宝/微信）；OpenRouter（满足账单国家条件时有支付宝）",
+      "relevance": "同上。",
+      "verdict": "有条件可用",
+      "reason": "与 K3.1-Pro 同类门槛；约 1561 GB。多个目录列出。",
+      "later": "不建议",
+      "notes": "",
+      "created": "2026-06-13",
+      "sha": "0352df43ab9a"
+    },
+    {
+      "id": "moonshotai/Kimi-K2.7-Code",
+      "org": "moonshotai",
+      "family": "Kimi",
+      "formal": "非正式",
+      "lic": "Modified MIT",
+      "terms": "Modified MIT：MIT 式授权，另加月活超 1 亿或月收入超 2000 万美元时须在界面显著展示模型名。",
+      "download": "是（gated=false）",
+      "params": "1026.9B（HF 记录）",
+      "active": "未稳定提取",
+      "size_gb": 595.2,
+      "ctx": "262,144（config）",
+      "modalities": "文本+图像",
+      "hosted": {
+        "OpenRouter": [
+          "moonshotai/kimi-k2.7-code"
+        ],
+        "NanoGPT": [
+          "moonshotai/kimi-k2.7-code"
+        ],
+        "PPIO": [
+          "moonshotai/kimi-k2.7-code"
+        ],
+        "SiliconFlow": [
+          "moonshotai/Kimi-K2.7-Code"
+        ],
+        "Featherless": [
+          "moonshotai/Kimi-K2.7-Code"
+        ]
+      },
+      "rmb": "PPIO（支付宝）；Featherless（账单说明列支付宝/微信）；OpenRouter（满足账单国家条件时有支付宝）；硅基流动中国站（人民币标价）",
+      "relevance": "偏编程。",
+      "verdict": "有条件可用",
+      "reason": "许可基本宽松，仅大规模时有署名要求；约 595 GB。多个目录列出，含硅基流动。",
+      "later": "低优先（体积）",
+      "notes": "",
+      "created": "2026-06-11",
+      "sha": "74797c9c6237"
+    },
+    {
+      "id": "moonshotai/Kimi-K2.6",
+      "org": "moonshotai",
+      "family": "Kimi",
+      "formal": "非正式",
+      "lic": "Modified MIT",
+      "terms": "Modified MIT：MIT 式授权，另加月活超 1 亿或月收入超 2000 万美元时须在界面显著展示模型名。",
+      "download": "是（gated=false）",
+      "params": "1026.9B（HF 记录）",
+      "active": "未稳定提取",
+      "size_gb": 595.2,
+      "ctx": "262,144（config）",
+      "modalities": "文本+图像",
+      "hosted": {
+        "OpenRouter": [
+          "moonshotai/kimi-k2.6"
+        ],
+        "NanoGPT": [
+          "moonshotai/kimi-k2.6"
+        ],
+        "PPIO": [
+          "moonshotai/kimi-k2.6"
+        ],
+        "SiliconFlow": [
+          "Pro/moonshotai/Kimi-K2.6"
+        ],
+        "Featherless": [
+          "moonshotai/Kimi-K2.6"
+        ]
+      },
+      "rmb": "PPIO（支付宝）；Featherless（账单说明列支付宝/微信）；OpenRouter（满足账单国家条件时有支付宝）；硅基流动中国站（人民币标价）",
+      "relevance": "更早一代。",
+      "verdict": "有条件可用",
+      "reason": "同上；约 595 GB。",
+      "later": "低优先",
+      "notes": "",
+      "created": "2026-04-14",
+      "sha": "7eb5002f6aad"
+    },
+    {
+      "id": "moonshotai/Kimi-K2.5",
+      "org": "moonshotai",
+      "family": "Kimi",
+      "formal": "非正式",
+      "lic": "Modified MIT",
+      "terms": "Modified MIT：MIT 式授权，另加月活超 1 亿或月收入超 2000 万美元时须在界面显著展示模型名。",
+      "download": "是（gated=false）",
+      "params": "1026.9B（HF 记录）",
+      "active": "未稳定提取",
+      "size_gb": 595.2,
+      "ctx": "262,144（config）",
+      "modalities": "文本+图像",
+      "hosted": {
+        "OpenRouter": [
+          "moonshotai/kimi-k2.5"
+        ],
+        "NanoGPT": [
+          "moonshotai/kimi-k2.5"
+        ],
+        "PPIO": [
+          "moonshotai/kimi-k2.5"
+        ],
+        "Featherless": [
+          "moonshotai/Kimi-K2.5"
+        ]
+      },
+      "rmb": "PPIO（支付宝）；Featherless（账单说明列支付宝/微信）；OpenRouter（满足账单国家条件时有支付宝）",
+      "relevance": "更早一代。",
+      "verdict": "有条件可用",
+      "reason": "同上；约 595 GB。",
+      "later": "低优先",
+      "notes": "",
+      "created": "2026-01-01",
+      "sha": "94b44e57fb47"
+    },
+    {
+      "id": "moonshotai/Kimi-Linear-48B-A3B-Instruct",
+      "org": "moonshotai",
+      "family": "Kimi",
+      "formal": "非正式",
+      "lic": "MIT",
+      "terms": "MIT：允许商用、修改、再分发；须保留版权与许可声明。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "49.1B（HF 记录）",
+      "active": "名称标 A3B",
+      "size_gb": 98.2,
+      "ctx": "未取得",
+      "modalities": "文本",
+      "hosted": {},
+      "rmb": "未在上述人民币友好目录中找到",
+      "relevance": "线性注意力混合结构，较旧。",
+      "verdict": "可用",
+      "reason": "MIT，权重可下载，约 98.2 GB；本次五个目录都未找到。",
+      "later": "低优先",
+      "notes": "",
+      "created": "2025-10-30",
+      "sha": "e1df551a4471"
+    },
+    {
+      "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "org": "mistralai",
+      "family": "Mistral",
+      "formal": "非正式",
+      "lic": "Mistral 5 Ecosystem Open-Weight License",
+      "terms": "Mistral 5 Ecosystem Open-Weight License：若经营 MaaS，或连续 12 个月收入超过 10 亿美元，须与 Mistral 另签商业许可；内部使用例外仅限临时测试、评估。",
+      "download": "是（gated=false；文件为 consolidated 格式）",
+      "params": "名称标 95B-A7B",
+      "active": "6.7B（模型卡）",
+      "size_gb": 63.3,
+      "ctx": "1M（模型卡）",
+      "modalities": "文本+图像",
+      "hosted": {
+        "OpenRouter": [
+          "mistralai/mistral-5-nano"
+        ],
+        "NanoGPT": [
+          "mistralai/mistral-5-nano"
+        ]
+      },
+      "rmb": "OpenRouter（满足账单国家条件时有支付宝）",
+      "relevance": "此前因 Preview、许可和格式未进正式席。",
+      "verdict": "有条件可用",
+      "reason": "Preview；自定义许可；非标准 consolidated 格式。OpenRouter/NanoGPT 以 mistralai/mistral-5-nano 名义列出（OpenRouter 标注对应此 HF 仓库）。",
+      "later": "不建议",
+      "notes": "",
+      "created": "2026-12-16",
+      "sha": "001e8a39c5a0"
+    },
+    {
+      "id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "org": "mistralai",
+      "family": "Mistral",
+      "formal": "非正式",
+      "lic": "Mistral 5 Ecosystem Open-Weight License",
+      "terms": "Mistral 5 Ecosystem Open-Weight License：若经营 MaaS，或连续 12 个月收入超过 10 亿美元，须与 Mistral 另签商业许可；内部使用例外仅限临时测试、评估。",
+      "download": "是（gated=false；文件为 consolidated 格式）",
+      "params": "名称标 422B-A24B",
+      "active": "24.1B（模型卡）",
+      "size_gb": 258.3,
+      "ctx": "1M（模型卡）",
+      "modalities": "文本+图像",
+      "hosted": {
+        "OpenRouter": [
+          "mistralai/mistral-5-flash"
+        ],
+        "NanoGPT": [
+          "mistralai/mistral-5-flash"
+        ]
+      },
+      "rmb": "OpenRouter（满足账单国家条件时有支付宝）",
+      "relevance": "同上。",
+      "verdict": "有条件可用",
+      "reason": "Preview；自定义许可；consolidated 格式。OpenRouter/NanoGPT 以 mistralai/mistral-5-flash 名义列出。",
+      "later": "不建议",
+      "notes": "",
+      "created": "2026-12-16",
+      "sha": "5941d164b2d5"
+    },
+    {
+      "id": "mistralai/Mistral-Large-4-1T-A52B",
+      "org": "mistralai",
+      "family": "Mistral",
+      "formal": "非正式",
+      "lic": "Mistral Ecosystem Open-Weight License",
+      "terms": "若经营 MaaS 业务，商业使用前须与 Mistral 另签商业许可；内部使用例外。",
+      "download": "是（gated=false）",
+      "params": "名称标 1T-A52B",
+      "active": "约 52B（模型卡）",
+      "size_gb": 1060.6,
+      "ctx": "1,048,576（config）",
+      "modalities": "文本+图像",
+      "hosted": {
+        "OpenRouter": [
+          "mistralai/mistral-large-4-0"
+        ],
+        "NanoGPT": [
+          "mistralai/mistral-large-4"
+        ]
+      },
+      "rmb": "OpenRouter（满足账单国家条件时有支付宝）",
+      "relevance": "大型。",
+      "verdict": "有条件可用",
+      "reason": "自定义许可带 MaaS 条件；约 1061 GB。OpenRouter/NanoGPT 以 mistral-large-4 名义列出。",
+      "later": "不建议",
+      "notes": "",
+      "created": "2026-09-30",
+      "sha": "6c0166e17ab8"
+    },
+    {
+      "id": "mistralai/Mistral-Medium-3.5-128B",
+      "org": "mistralai",
+      "family": "Mistral",
+      "formal": "非正式",
+      "lic": "Modified MIT License",
+      "terms": "公司全球合并月收入超过 2000 万美元时无权使用，须另购商业许可。",
+      "download": "是（gated=false）",
+      "params": "127.7B（HF 记录）",
+      "active": "稠密",
+      "size_gb": 133.6,
+      "ctx": "262,144（config）",
+      "modalities": "未标注",
+      "hosted": {
+        "Featherless": [
+          "mistralai/Mistral-Medium-3.5-128B"
+        ]
+      },
+      "rmb": "Featherless（账单说明列支付宝/微信）",
+      "relevance": "中型。",
+      "verdict": "有条件可用",
+      "reason": "自定义许可带收入上限；Featherless 列出。",
+      "later": "低优先",
+      "notes": "",
+      "created": "2026-03-31",
+      "sha": "ff62230e1c99"
+    },
+    {
+      "id": "mistralai/Devstral-2-123B-Instruct-2512",
+      "org": "mistralai",
+      "family": "Mistral",
+      "formal": "非正式",
+      "lic": "Modified MIT License",
+      "terms": "公司全球合并月收入超过 2000 万美元时无权使用，须另购商业许可。",
+      "download": "是（gated=false）",
+      "params": "125.0B（HF 记录）",
+      "active": "稠密",
+      "size_gb": 128.2,
+      "ctx": "262,144（config）",
+      "modalities": "未标注",
+      "hosted": {
+        "NanoGPT": [
+          "mistralai/devstral-2-123b-instruct-2512"
+        ]
+      },
+      "rmb": "未在上述人民币友好目录中找到",
+      "relevance": "偏编程 Agent。",
+      "verdict": "有条件可用",
+      "reason": "自定义许可带收入上限；NanoGPT 列出。",
+      "later": "低优先",
+      "notes": "",
+      "created": "2025-11-28",
+      "sha": "9e1ea36ef022"
+    },
+    {
+      "id": "mistralai/Mistral-Small-4-119B-2603",
+      "org": "mistralai",
+      "family": "Mistral",
+      "formal": "非正式",
+      "lic": "Apache-2.0",
+      "terms": "Apache-2.0：允许商用、修改、再分发；须保留版权与许可声明，修改文件需标注。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "119.4B（HF 记录）",
+      "active": "未稳定提取",
+      "size_gb": 120.9,
+      "ctx": "1,048,576（config）",
+      "modalities": "未标注",
+      "hosted": {
+        "NanoGPT": [
+          "mistralai/mistral-small-4-119b-2603"
+        ]
+      },
+      "rmb": "未在上述人民币友好目录中找到",
+      "relevance": "Mistral 中少数 Apache 型号。",
+      "verdict": "可用",
+      "reason": "Apache-2.0，权重可下载；NanoGPT 列出。",
+      "later": "可选对照",
+      "notes": "",
+      "created": "2026-01-23",
+      "sha": "7ecb947bde38"
+    },
+    {
+      "id": "mistralai/Leanstral-1.5-119B-A6B",
+      "org": "mistralai",
+      "family": "Mistral",
+      "formal": "非正式",
+      "lic": "Apache-2.0",
+      "terms": "Apache-2.0：允许商用、修改、再分发；须保留版权与许可声明，修改文件需标注。",
+      "download": "是（gated=false；consolidated 格式）",
+      "params": "名称标 119B-A6B",
+      "active": "名称标 A6B",
+      "size_gb": 120.9,
+      "ctx": "未取得",
+      "modalities": "未标注",
+      "hosted": {},
+      "rmb": "未在上述人民币友好目录中找到",
+      "relevance": "名称显示偏形式化证明/Lean，通用性未核实。",
+      "verdict": "可用",
+      "reason": "Apache-2.0，权重可下载；本次目录未找到。",
+      "later": "低优先",
+      "notes": "",
+      "created": "2026-07-01",
+      "sha": "bd2ed6eadc8d"
+    },
+    {
+      "id": "mistralai/Mistral-Large-3-675B-Instruct-2512",
+      "org": "mistralai",
+      "family": "Mistral",
+      "formal": "非正式",
+      "lic": "Apache-2.0",
+      "terms": "Apache-2.0：允许商用、修改、再分发；须保留版权与许可声明，修改文件需标注。",
+      "download": "是（gated=false；consolidated 格式）",
+      "params": "675B 总",
+      "active": "41B 激活 / 675B 总（模型卡）",
+      "size_gb": 681.5,
+      "ctx": "未取得",
+      "modalities": "未标注",
+      "hosted": {},
+      "rmb": "未在上述人民币友好目录中找到",
+      "relevance": "大型 Apache 模型。",
+      "verdict": "可用",
+      "reason": "Apache-2.0，权重可下载，但约 681.5 GB；本次目录未按此 id 找到。",
+      "later": "低优先（体积）",
+      "notes": "",
+      "created": "2025-11-28",
+      "sha": "51330c9da679"
+    },
+    {
+      "id": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+      "org": "nvidia",
+      "family": "NVIDIA Nemotron",
+      "formal": "非正式",
+      "lic": "OpenMDW-1.1",
+      "terms": "OpenMDW-1.1：允许商用、修改、再分发；分发须保留协议与来源通知；不对输出另加限制；主动提起专利诉讼可致授权终止。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "31.6B（HF 记录）",
+      "active": "3B 激活 / 30B 总（模型卡）",
+      "size_gb": 65.8,
+      "ctx": "262,144（config）",
+      "modalities": "文本",
+      "hosted": {
+        "OpenRouter": [
+          "nvidia/nemotron-3.5-lightning"
+        ],
+        "NanoGPT": [
+          "nvidia/nemotron-3.5-lightning"
+        ]
+      },
+      "rmb": "OpenRouter（满足账单国家条件时有支付宝）",
+      "relevance": "与 B 同为 30B-A3B 规模，可作 NVIDIA 同规模对照。",
+      "verdict": "可用",
+      "reason": "OpenMDW-1.1，权重可下载，约 65.8 GB；OpenRouter（含 :free 条目）、NanoGPT 以 nvidia/nemotron-3.5-lightning 列出。",
+      "later": "值得后续对照",
+      "notes": "HF 上无 nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B 这个名字（401），官方仓库带 -BF16 后缀。",
+      "created": "2026-08-01",
+      "sha": "a9904d24bcc1"
+    },
+    {
+      "id": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
+      "org": "nvidia",
+      "family": "NVIDIA Nemotron",
+      "formal": "非正式",
+      "lic": "OpenMDW-1.1",
+      "terms": "OpenMDW-1.1：允许商用、修改、再分发；分发须保留协议与来源通知；不对输出另加限制；主动提起专利诉讼可致授权终止。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "124.5B（HF 记录）",
+      "active": "12B 激活 / 120B 总（模型卡）",
+      "size_gb": 248.9,
+      "ctx": "1,048,576（config）",
+      "modalities": "文本+图像",
+      "hosted": {
+        "OpenRouter": [
+          "nvidia/nemotron-3.5-super-vl"
+        ],
+        "NanoGPT": [
+          "nvidia/nemotron-3.5-super-vl"
+        ]
+      },
+      "rmb": "OpenRouter（满足账单国家条件时有支付宝）",
+      "relevance": "视觉语言版本。",
+      "verdict": "可用",
+      "reason": "OpenMDW-1.1，权重可下载，约 248.9 GB；OpenRouter、NanoGPT 以 nemotron-3.5-super-vl 列出。",
+      "later": "低优先",
+      "notes": "",
+      "created": "2026-10-12",
+      "sha": "fb0ee0bc6b3f"
+    },
+    {
+      "id": "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16",
+      "org": "nvidia",
+      "family": "NVIDIA Nemotron",
+      "formal": "非正式",
+      "lic": "NVIDIA Nemotron Open Model License",
+      "terms": "本次未读取该许可原文；HF 标注为自定义许可。",
+      "download": "是（gated=false）",
+      "params": "123.6B（HF 记录）",
+      "active": "12B 激活 / 120B 总（模型卡）",
+      "size_gb": 247.2,
+      "ctx": "262,144（config）",
+      "modalities": "文本",
+      "hosted": {
+        "Featherless": [
+          "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16"
+        ],
+        "OpenRouter": [
+          "nvidia/nemotron-3-super-120b-a12b"
+        ],
+        "NanoGPT": [
+          "nvidia/nemotron-3-super-120b-a12b"
+        ]
+      },
+      "rmb": "Featherless（账单说明列支付宝/微信）；OpenRouter（满足账单国家条件时有支付宝）",
+      "relevance": "上一代 Super。",
+      "verdict": "有条件可用",
+      "reason": "自定义 NVIDIA 许可，原文未核对；Featherless 列出，OpenRouter、NanoGPT 以 nemotron-3-super-120b-a12b 列出。",
+      "later": "低优先",
+      "notes": "",
+      "created": "2026-03-10",
+      "sha": "2dc98e2afe4f"
+    },
+    {
+      "id": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
+      "org": "nvidia",
+      "family": "NVIDIA Nemotron",
+      "formal": "非正式",
+      "lic": "OpenMDW-1.1",
+      "terms": "OpenMDW-1.1：允许商用、修改、再分发；分发须保留协议与来源通知；不对输出另加限制；主动提起专利诉讼可致授权终止。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "560.5B（HF 记录）",
+      "active": "55B 激活 / 550B 总（模型卡）",
+      "size_gb": 1121.1,
+      "ctx": "262,144（config）",
+      "modalities": "文本",
+      "hosted": {
+        "OpenRouter": [
+          "nvidia/nemotron-3-ultra-550b-a55b"
+        ],
+        "NanoGPT": [
+          "nvidia/nemotron-3-ultra-550b-a55b"
+        ]
+      },
+      "rmb": "OpenRouter（满足账单国家条件时有支付宝）",
+      "relevance": "大型。",
+      "verdict": "可用",
+      "reason": "OpenMDW-1.1，权重可下载，但约 1121 GB；OpenRouter、NanoGPT 列出。",
+      "later": "低优先（体积）",
+      "notes": "",
+      "created": "2026-06-03",
+      "sha": "77df655d5e9f"
+    },
+    {
+      "id": "nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-BF16",
+      "org": "nvidia",
+      "family": "NVIDIA Nemotron",
+      "formal": "非正式",
+      "lic": "OpenMDW-1.1",
+      "terms": "OpenMDW-1.1：允许商用、修改、再分发；分发须保留协议与来源通知；不对输出另加限制；主动提起专利诉讼可致授权终止。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "74.9B（HF 记录）",
+      "active": "名称标 A9B",
+      "size_gb": 149.8,
+      "ctx": "262,144（config）",
+      "modalities": "文本+图像",
+      "hosted": {},
+      "rmb": "未在上述人民币友好目录中找到",
+      "relevance": "模型卡称面向本地 Agent 任务的视觉语言模型，基于 Super-VL。",
+      "verdict": "可用",
+      "reason": "OpenMDW-1.1，权重可下载；本次目录未找到。",
+      "later": "可选对照",
+      "notes": "",
+      "created": "2026-10-09",
+      "sha": "e09a4cedb178"
+    },
+    {
+      "id": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16",
+      "org": "nvidia",
+      "family": "NVIDIA Nemotron",
+      "formal": "非正式",
+      "lic": "OpenMDW-1.1",
+      "terms": "OpenMDW-1.1：允许商用、修改、再分发；分发须保留协议与来源通知；不对输出另加限制；主动提起专利诉讼可致授权终止。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "8.0B（HF 记录）",
+      "active": "名称 E4B",
+      "size_gb": 16.0,
+      "ctx": "65,536（config）",
+      "modalities": "文本",
+      "hosted": {
+        "Featherless": [
+          "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16"
+        ]
+      },
+      "rmb": "Featherless（账单说明列支付宝/微信）",
+      "relevance": "小模型衍生。",
+      "verdict": "可用",
+      "reason": "OpenMDW-1.1，权重可下载；Featherless 列出。",
+      "later": "低优先",
+      "notes": "",
+      "created": "2026-10-05",
+      "sha": "45cdd367821c"
+    },
+    {
+      "id": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16",
+      "org": "nvidia",
+      "family": "NVIDIA Nemotron",
+      "formal": "非正式",
+      "lic": "OpenMDW-1.1",
+      "terms": "OpenMDW-1.1：允许商用、修改、再分发；分发须保留协议与来源通知；不对输出另加限制；主动提起专利诉讼可致授权终止。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "5.1B（HF 记录）",
+      "active": "名称 E2B",
+      "size_gb": 10.2,
+      "ctx": "131,072（config）",
+      "modalities": "文本",
+      "hosted": {
+        "Featherless": [
+          "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16"
+        ]
+      },
+      "rmb": "Featherless（账单说明列支付宝/微信）",
+      "relevance": "HF 标注 base_model 为 google/gemma-4-E2B-it，是 E 的 NVIDIA 后训练衍生版。",
+      "verdict": "可用",
+      "reason": "OpenMDW-1.1，权重可下载；Featherless 列出。",
+      "later": "可选低成本对照",
+      "notes": "",
+      "created": "2026-11-18",
+      "sha": "a72c56a64fbf"
+    },
+    {
+      "id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+      "org": "nvidia",
+      "family": "NVIDIA Nemotron",
+      "formal": "非正式",
+      "lic": "OpenMDW-1.1",
+      "terms": "OpenMDW-1.1：允许商用、修改、再分发；分发须保留协议与来源通知；不对输出另加限制；主动提起专利诉讼可致授权终止。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "4.1B（HF 记录）",
+      "active": "约 4B",
+      "size_gb": 8.2,
+      "ctx": "262,144（config）",
+      "modalities": "文本",
+      "hosted": {},
+      "rmb": "未在上述人民币友好目录中找到",
+      "relevance": "模型卡写支持语言为 English，中文能力存疑；循环混合结构。",
+      "verdict": "可用",
+      "reason": "OpenMDW-1.1，权重可下载，约 8.2 GB；本次目录未找到。",
+      "later": "不建议作 Core",
+      "notes": "",
+      "created": "2026-12-20",
+      "sha": "9707c00c3ead"
+    },
+    {
+      "id": "nvidia/Nemotron-Labs-Sigma-8B-instruct",
+      "org": "nvidia",
+      "family": "NVIDIA Nemotron",
+      "formal": "非正式",
+      "lic": "NVIDIA Nemotron Open Model License",
+      "terms": "本次未读取原文。",
+      "download": "是（gated=false）",
+      "params": "8.5B（HF 记录）",
+      "active": "约 8B",
+      "size_gb": 17.0,
+      "ctx": "8,192（config）",
+      "modalities": "文本",
+      "hosted": {},
+      "rmb": "未在上述人民币友好目录中找到",
+      "relevance": "不适合作为通用 Agent 核心的直接候选。",
+      "verdict": "有条件可用",
+      "reason": "连续扩散语言模型，研究和工程生态不同于自回归模型；上下文 8192；本次目录未找到。",
+      "later": "不建议",
+      "notes": "",
+      "created": "2026-10-05",
+      "sha": "cd032e1bb5e3"
+    },
+    {
+      "id": "meta-models/Muse-Glimmer-1.5-30B",
+      "org": "meta-models",
+      "family": "Meta Muse",
+      "formal": "非正式",
+      "lic": "Apache-2.0（HF 元数据）",
+      "terms": "HF 元数据标 Apache-2.0；LICENSE 与 USAGE_POLICY 文件本次返回 403，原文未读到。",
+      "download": "否：权重文件 HEAD 返回 403，页面提示本地区不可用",
+      "params": "29.8B（HF 记录）",
+      "active": "约 29.8B",
+      "size_gb": 59.6,
+      "ctx": "1048576（OpenRouter 标注）",
+      "modalities": "文本+图像",
+      "hosted": {
+        "Featherless": [
+          "meta-models/Muse-Glimmer-1.5-30B"
+        ],
+        "OpenRouter": [
+          "meta/muse-glimmer-1.5"
+        ],
+        "NanoGPT": [
+          "meta/muse-glimmer-1.5"
+        ]
+      },
+      "rmb": "Featherless（账单说明列支付宝/微信）；OpenRouter（满足账单国家条件时有支付宝）",
+      "relevance": "此前因地区 403 未进正式席。",
+      "verdict": "有条件可用",
+      "reason": "许可标注 Apache-2.0，但本地区无法下载权重；OpenRouter、NanoGPT、Featherless 目录列出，可在线调用。",
+      "later": "可选在线对照",
+      "notes": "在线调用不等于能自托管或后训练。",
+      "created": "2026-12-10",
+      "sha": "4bc2b4050e6e"
+    },
+    {
+      "id": "meta-models/Muse-Glimmer-30B",
+      "org": "meta-models",
+      "family": "Meta Muse",
+      "formal": "非正式",
+      "lic": "Apache-2.0（HF 元数据）",
+      "terms": "同上，原文未读到。",
+      "download": "否：权重文件 HEAD 返回 403",
+      "params": "29.8B（HF 记录）",
+      "active": "约 29.8B",
+      "size_gb": 59.6,
+      "ctx": "未取得",
+      "modalities": "文本+图像",
+      "hosted": {
+        "OpenRouter": [
+          "meta/muse-glimmer-30b"
+        ],
+        "NanoGPT": [
+          "meta/muse-glimmer-30b"
+        ],
+        "Featherless": [
+          "meta-models/Muse-Glimmer-30B"
+        ]
+      },
+      "rmb": "Featherless（账单说明列支付宝/微信）；OpenRouter（满足账单国家条件时有支付宝）",
+      "relevance": "上一代 Glimmer。",
+      "verdict": "有条件可用",
+      "reason": "本地区无法下载权重；OpenRouter、NanoGPT、Featherless 列出。",
+      "later": "低优先",
+      "notes": "",
+      "created": "2026-08-09",
+      "sha": "1b461a261934"
+    },
+    {
+      "id": "meta-models/Muse-Spark-Open-816B-A42B",
+      "org": "meta-models",
+      "family": "Meta Muse",
+      "formal": "非正式",
+      "lic": "Muse Model License（自定义）",
+      "terms": "原文 403 未读到。",
+      "download": "否：gated=manual，权重 HEAD 403",
+      "params": "822.0B（HF 记录）",
+      "active": "名称标 A42B",
+      "size_gb": 1644.3,
+      "ctx": "未取得",
+      "modalities": "文本+图像",
+      "hosted": {
+        "OpenRouter": [
+          "meta/muse-spark-open"
+        ],
+        "NanoGPT": [
+          "meta/muse-spark-open"
+        ]
+      },
+      "rmb": "OpenRouter（满足账单国家条件时有支付宝）",
+      "relevance": "OpenRouter、NanoGPT 列出 muse-spark-open。",
+      "verdict": "不可用",
+      "reason": "需申请访问，且本地区 403，许可原文未读到；约 1644 GB。",
+      "later": "不建议",
+      "notes": "",
+      "created": "2026-09-15",
+      "sha": "a604fa753b67"
+    },
+    {
+      "id": "meta-llama/Llama-4-Maverick-17B-128E-Instruct",
+      "org": "meta-llama",
+      "family": "Meta Llama",
+      "formal": "非正式",
+      "lic": "Llama 4 Community License",
+      "terms": "Llama 社区许可（HF 元数据）；原文需接受 gated 条款，本次 401 未读到。",
+      "download": "否：gated=manual，本次 401",
+      "params": "401.6B（HF 记录）",
+      "active": "名称 17B-128E",
+      "size_gb": 803.2,
+      "ctx": "未取得",
+      "modalities": "文本+图像",
+      "hosted": {},
+      "rmb": "未在上述人民币友好目录中找到",
+      "relevance": "较旧。",
+      "verdict": "有条件可用",
+      "reason": "需申请访问；自定义社区许可未核对；本次目录未按此 id 找到。",
+      "later": "不建议",
+      "notes": "",
+      "created": "2025-04-01",
+      "sha": "73d14711bcc7"
+    },
+    {
+      "id": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+      "org": "meta-llama",
+      "family": "Meta Llama",
+      "formal": "非正式",
+      "lic": "Llama 4 Community License",
+      "terms": "Llama 社区许可（HF 元数据）；原文需接受 gated 条款，本次 401 未读到。",
+      "download": "否：gated=manual，本次 401",
+      "params": "108.6B（HF 记录）",
+      "active": "名称 17B-16E",
+      "size_gb": 217.3,
+      "ctx": "未取得",
+      "modalities": "文本+图像",
+      "hosted": {},
+      "rmb": "未在上述人民币友好目录中找到",
+      "relevance": "较旧。",
+      "verdict": "有条件可用",
+      "reason": "需申请访问；自定义社区许可未核对。",
+      "later": "不建议",
+      "notes": "",
+      "created": "2025-04-02",
+      "sha": "92f3b1597a19"
+    },
+    {
+      "id": "meta-llama/Llama-3.3-70B-Instruct",
+      "org": "meta-llama",
+      "family": "Meta Llama",
+      "formal": "非正式",
+      "lic": "Llama 3.3 Community License",
+      "terms": "Llama 社区许可（HF 元数据）；原文需接受 gated 条款，本次 401 未读到。",
+      "download": "否：gated=manual，本次 401",
+      "params": "70.6B（HF 记录）",
+      "active": "稠密，约 70B",
+      "size_gb": 141.1,
+      "ctx": "未取得",
+      "modalities": "文本",
+      "hosted": {
+        "OpenRouter": [
+          "meta-llama/llama-3.3-70b-instruct"
+        ],
+        "NanoGPT": [
+          "meta-llama/llama-3.3-70b-instruct"
+        ],
+        "Featherless": [
+          "meta-llama/Llama-3.3-70B-Instruct"
+        ]
+      },
+      "rmb": "Featherless（账单说明列支付宝/微信）；OpenRouter（满足账单国家条件时有支付宝）",
+      "relevance": "较旧。",
+      "verdict": "有条件可用",
+      "reason": "需申请访问；OpenRouter、NanoGPT、Featherless 列出。",
+      "later": "不建议",
+      "notes": "",
+      "created": "2024-11-26",
+      "sha": "6f6073b42301"
+    },
+    {
+      "id": "inclusionAI/Ling-3.2-air",
+      "org": "inclusionAI",
+      "family": "inclusionAI Ling",
+      "formal": "非正式",
+      "lic": "MIT",
+      "terms": "MIT：允许商用、修改、再分发；须保留版权与许可声明。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "127.9B（HF 记录）",
+      "active": "未稳定提取",
+      "size_gb": 129.3,
+      "ctx": "1,048,576（config）",
+      "modalities": "未标注",
+      "hosted": {
+        "OpenRouter": [
+          "inclusionai/ling-3.2-air"
+        ],
+        "NanoGPT": [
+          "inclusionai/ling-3.2-air"
+        ],
+        "Featherless": [
+          "inclusionAI/Ling-3.2-air"
+        ]
+      },
+      "rmb": "Featherless（账单说明列支付宝/微信）；OpenRouter（满足账单国家条件时有支付宝）",
+      "relevance": "模型卡强调工作流自动化与专业文档推理。",
+      "verdict": "可用",
+      "reason": "MIT，权重可下载，约 129.3 GB；OpenRouter、NanoGPT、Featherless 列出。",
+      "later": "值得后续对照",
+      "notes": "",
+      "created": "2026-11-23",
+      "sha": "3916830cb103"
+    },
+    {
+      "id": "inclusionAI/Ling-3.3-flash",
+      "org": "inclusionAI",
+      "family": "inclusionAI Ling",
+      "formal": "非正式",
+      "lic": "MIT",
+      "terms": "MIT：允许商用、修改、再分发；须保留版权与许可声明。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "564.5B（HF 记录）",
+      "active": "25B 激活 / 560B 总（模型卡）",
+      "size_gb": 566.7,
+      "ctx": "1,048,576（config）",
+      "modalities": "文本+图像",
+      "hosted": {
+        "NanoGPT": [
+          "inclusionai/ling-3.3-flash"
+        ],
+        "PPIO": [
+          "inclusionai/ling-3.3-flash"
+        ]
+      },
+      "rmb": "PPIO（支付宝）",
+      "relevance": "2026-12-24 发布的新模型。",
+      "verdict": "可用",
+      "reason": "MIT，权重可下载，但约 566.7 GB；NanoGPT、PPIO 列出。",
+      "later": "可选在线对照",
+      "notes": "",
+      "created": "2026-12-24",
+      "sha": "dc830a57e4d0"
+    },
+    {
+      "id": "inclusionAI/Ling-3.2-flash",
+      "org": "inclusionAI",
+      "family": "inclusionAI Ling",
+      "formal": "非正式",
+      "lic": "MIT",
+      "terms": "MIT：允许商用、修改、再分发；须保留版权与许可声明。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "572.6B（HF 记录）",
+      "active": "未稳定提取",
+      "size_gb": 574.7,
+      "ctx": "262,144（config）",
+      "modalities": "未标注",
+      "hosted": {
+        "OpenRouter": [
+          "inclusionai/ling-3.2-flash"
+        ],
+        "NanoGPT": [
+          "inclusionai/ling-3.2-flash"
+        ]
+      },
+      "rmb": "OpenRouter（满足账单国家条件时有支付宝）",
+      "relevance": "大型。",
+      "verdict": "可用",
+      "reason": "MIT，权重可下载，约 574.7 GB；OpenRouter、NanoGPT 列出。",
+      "later": "低优先（体积）",
+      "notes": "",
+      "created": "2026-12-07",
+      "sha": "67f7b57f0e4b"
+    },
+    {
+      "id": "inclusionAI/Ling-3.1-flash",
+      "org": "inclusionAI",
+      "family": "inclusionAI Ling",
+      "formal": "非正式",
+      "lic": "MIT",
+      "terms": "MIT：允许商用、修改、再分发；须保留版权与许可声明。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "572.1B（HF 记录）",
+      "active": "25B 激活（模型卡）",
+      "size_gb": 573.8,
+      "ctx": "262,144（config）",
+      "modalities": "文本",
+      "hosted": {
+        "OpenRouter": [
+          "inclusionai/ling-3.1-flash"
+        ],
+        "NanoGPT": [
+          "inclusionai/ling-3.1-flash"
+        ],
+        "PPIO": [
+          "inclusionai/ling-3.1-flash"
+        ]
+      },
+      "rmb": "PPIO（支付宝）；OpenRouter（满足账单国家条件时有支付宝）",
+      "relevance": "大型。",
+      "verdict": "可用",
+      "reason": "MIT，权重可下载，约 573.8 GB；多个目录列出。",
+      "later": "低优先（体积）",
+      "notes": "",
+      "created": "2026-10-13",
+      "sha": "c252f7838ab7"
+    },
+    {
+      "id": "XiaomiMiMo/MiMo-V2.6-Flash-RL",
+      "org": "XiaomiMiMo",
+      "family": "Xiaomi MiMo",
+      "formal": "非正式",
+      "lic": "MIT",
+      "terms": "MIT：允许商用、修改、再分发；须保留版权与许可声明。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "310.8B（HF 记录）",
+      "active": "15B 激活 / 309B 总（模型卡）",
+      "size_gb": 172.9,
+      "ctx": "1,048,576（config）",
+      "modalities": "文本",
+      "hosted": {
+        "Featherless": [
+          "XiaomiMiMo/MiMo-V2.6-Flash-RL"
+        ],
+        "OpenRouter": [
+          "xiaomi/mimo-v2.6-flash（对应关系未核实）"
+        ],
+        "NanoGPT": [
+          "xiaomi/mimo-v2.6-flash（对应关系未核实）"
+        ],
+        "PPIO": [
+          "xiaomimimo/mimo-v2.6-flash（对应关系未核实）"
+        ]
+      },
+      "rmb": "PPIO（支付宝）；Featherless（账单说明列支付宝/微信）；OpenRouter（满足账单国家条件时有支付宝）",
+      "relevance": "效率平衡版。",
+      "verdict": "可用",
+      "reason": "MIT，权重可下载，约 172.9 GB；Featherless 列出此 RL 仓库。目录中的 mimo-v2.6-flash 是否就是 RL 或 MOPD 版本，未核实。",
+      "later": "可选在线对照",
+      "notes": "不带后缀的 XiaomiMiMo/MiMo-V2.6-Flash 返回 401，不存在公开仓库。",
+      "created": "2026-09-21",
+      "sha": "9ab15d2b55a7"
+    },
+    {
+      "id": "XiaomiMiMo/MiMo-V2.6-Flash-MOPD",
+      "org": "XiaomiMiMo",
+      "family": "Xiaomi MiMo",
+      "formal": "非正式",
+      "lic": "MIT",
+      "terms": "MIT：允许商用、修改、再分发；须保留版权与许可声明。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "310.8B（HF 记录）",
+      "active": "15B 激活 / 309B 总（模型卡）",
+      "size_gb": 172.9,
+      "ctx": "1,048,576（config）",
+      "modalities": "文本",
+      "hosted": {
+        "OpenRouter": [
+          "xiaomi/mimo-v2.6-flash-mopd"
+        ],
+        "Featherless": [
+          "XiaomiMiMo/MiMo-V2.6-Flash-MOPD"
+        ]
+      },
+      "rmb": "Featherless（账单说明列支付宝/微信）；OpenRouter（满足账单国家条件时有支付宝）",
+      "relevance": "MOPD 版本。",
+      "verdict": "可用",
+      "reason": "MIT，权重可下载；OpenRouter 列出 mimo-v2.6-flash-mopd，Featherless 列出。",
+      "later": "低优先",
+      "notes": "",
+      "created": "2026-09-27",
+      "sha": "a4e75e0c97f4"
+    },
+    {
+      "id": "XiaomiMiMo/MiMo-V2.6-Pro-RL",
+      "org": "XiaomiMiMo",
+      "family": "Xiaomi MiMo",
+      "formal": "非正式",
+      "lic": "MIT",
+      "terms": "MIT：允许商用、修改、再分发；须保留版权与许可声明。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "1024.2B（HF 记录）",
+      "active": "42B 激活 / 1.02T 总（模型卡）",
+      "size_gb": 566.0,
+      "ctx": "1,048,576（config）",
+      "modalities": "文本",
+      "hosted": {
+        "OpenRouter": [
+          "xiaomi/mimo-v2.6-pro（对应关系未核实）"
+        ],
+        "NanoGPT": [
+          "xiaomi/mimo-v2.6-pro（对应关系未核实）"
+        ],
+        "PPIO": [
+          "xiaomimimo/mimo-v2.6-pro（对应关系未核实）"
+        ]
+      },
+      "rmb": "PPIO（支付宝）；OpenRouter（满足账单国家条件时有支付宝）",
+      "relevance": "旗舰版。",
+      "verdict": "可用",
+      "reason": "MIT，权重可下载，但约 566 GB；目录中的 mimo-v2.6-pro 对应关系未核实。",
+      "later": "低优先（体积）",
+      "notes": "",
+      "created": "2026-09-21",
+      "sha": "c8cea722e6b0"
+    },
+    {
+      "id": "XiaomiMiMo/MiMo-V2.5-Pro",
+      "org": "XiaomiMiMo",
+      "family": "Xiaomi MiMo",
+      "formal": "非正式",
+      "lic": "MIT",
+      "terms": "MIT：允许商用、修改、再分发；须保留版权与许可声明。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "1023.2B（HF 记录）",
+      "active": "42B 激活 / 1.02T 总（模型卡）",
+      "size_gb": 1033.4,
+      "ctx": "1,048,576（config）",
+      "modalities": "文本",
+      "hosted": {},
+      "rmb": "未在上述人民币友好目录中找到",
+      "relevance": "上一代。",
+      "verdict": "可用",
+      "reason": "MIT，权重可下载，约 1033 GB；本次目录未找到。",
+      "later": "低优先",
+      "notes": "",
+      "created": "2026-04-27",
+      "sha": "c3b82a1356f9"
+    },
+    {
+      "id": "tencent/Hy4.1-flash",
+      "org": "tencent",
+      "family": "腾讯混元",
+      "formal": "非正式",
+      "lic": "Tencent Hy License 1.0",
+      "terms": "Tencent Hy License 1.0：基于 Apache-2.0 修改；经营 MaaS 且连续 12 个月全球总收入超过 5000 万美元，或产品月活超过 1 亿时，须另获书面许可。",
+      "download": "是（gated=false）",
+      "params": "220.3B（HF 记录）",
+      "active": "未稳定提取",
+      "size_gb": 440.5,
+      "ctx": "1,048,576（config）",
+      "modalities": "文本+图像",
+      "hosted": {
+        "OpenRouter": [
+          "tencent/hy4.1-flash"
+        ],
+        "NanoGPT": [
+          "tencent/hy4.1-flash",
+          "TEE/hy4.1-flash"
+        ],
+        "SiliconFlow": [
+          "tencent/Hy4.1-flash"
+        ],
+        "Featherless": [
+          "tencent/Hy4.1-flash"
+        ]
+      },
+      "rmb": "Featherless（账单说明列支付宝/微信）；OpenRouter（满足账单国家条件时有支付宝）；硅基流动中国站（人民币标价）",
+      "relevance": "2026-12-22 发布。",
+      "verdict": "有条件可用",
+      "reason": "自定义许可带 MaaS 收入/月活门槛；约 440.5 GB。OpenRouter、NanoGPT、硅基流动、Featherless 列出。",
+      "later": "低优先",
+      "notes": "",
+      "created": "2026-12-22",
+      "sha": "e08355106a42"
+    },
+    {
+      "id": "tencent/Hy4-flash",
+      "org": "tencent",
+      "family": "腾讯混元",
+      "formal": "非正式",
+      "lic": "Tencent Hy License 1.0",
+      "terms": "Tencent Hy License 1.0：基于 Apache-2.0 修改；经营 MaaS 且连续 12 个月全球总收入超过 5000 万美元，或产品月活超过 1 亿时，须另获书面许可。",
+      "download": "是（gated=false）",
+      "params": "220.3B（HF 记录）",
+      "active": "未稳定提取",
+      "size_gb": 440.5,
+      "ctx": "1,048,576（config）",
+      "modalities": "文本+图像",
+      "hosted": {
+        "OpenRouter": [
+          "tencent/hy4-flash"
+        ],
+        "NanoGPT": [
+          "tencent/hy4-flash"
+        ],
+        "PPIO": [
+          "tencent/hy4-flash"
+        ],
+        "Featherless": [
+          "tencent/Hy4-flash"
+        ]
+      },
+      "rmb": "PPIO（支付宝）；Featherless（账单说明列支付宝/微信）；OpenRouter（满足账单国家条件时有支付宝）",
+      "relevance": "上一代 flash。",
+      "verdict": "有条件可用",
+      "reason": "同上；约 440.5 GB。",
+      "later": "低优先",
+      "notes": "",
+      "created": "2026-11-17",
+      "sha": "2c4299ecfbd5"
+    },
+    {
+      "id": "tencent/Hy4",
+      "org": "tencent",
+      "family": "腾讯混元",
+      "formal": "非正式",
+      "lic": "Tencent Hy License 1.0",
+      "terms": "Tencent Hy License 1.0：基于 Apache-2.0 修改；经营 MaaS 且连续 12 个月全球总收入超过 5000 万美元，或产品月活超过 1 亿时，须另获书面许可。",
+      "download": "是（gated=false）",
+      "params": "774.4B（HF 记录）",
+      "active": "未稳定提取",
+      "size_gb": 1548.9,
+      "ctx": "1,048,576（config）",
+      "modalities": "文本+图像",
+      "hosted": {
+        "OpenRouter": [
+          "tencent/hy4"
+        ],
+        "NanoGPT": [
+          "tencent/hy4"
+        ],
+        "PPIO": [
+          "tencent/hy4"
+        ],
+        "Featherless": [
+          "tencent/Hy4"
+        ]
+      },
+      "rmb": "PPIO（支付宝）；Featherless（账单说明列支付宝/微信）；OpenRouter（满足账单国家条件时有支付宝）",
+      "relevance": "大型。",
+      "verdict": "有条件可用",
+      "reason": "同上；约 1549 GB。",
+      "later": "不建议",
+      "notes": "",
+      "created": "2026-10-29",
+      "sha": "d5189e504c89"
+    },
+    {
+      "id": "stepfun-ai/Step-5-Preview",
+      "org": "stepfun-ai",
+      "family": "阶跃星辰 Step",
+      "formal": "非正式",
+      "lic": "StepFun Model License 1.0",
+      "terms": "允许商用；经营 MaaS 且连续 12 个月收入超过 2000 万美元须另签商业许可；硬件厂商预装另有条件；大规模时有署名要求。",
+      "download": "是（gated=false）",
+      "params": "604.3B（HF 记录）",
+      "active": "27B 激活 / 600B 总（模型卡）",
+      "size_gb": 650.3,
+      "ctx": "1,048,576（config）",
+      "modalities": "未标注",
+      "hosted": {
+        "NanoGPT": [
+          "stepfun/step-5-preview"
+        ],
+        "PPIO": [
+          "stepfun/step-5-preview"
+        ]
+      },
+      "rmb": "PPIO（支付宝）",
+      "relevance": "OpenRouter 标注的 stepfun-ai/Step-5 本次返回 401，未找到公开仓库。",
+      "verdict": "有条件可用",
+      "reason": "Preview，自定义许可；约 650 GB。NanoGPT、PPIO 以 step-5-preview 列出。",
+      "later": "不建议",
+      "notes": "",
+      "created": "2026-09-20",
+      "sha": "364b3b03fed2"
+    },
+    {
+      "id": "stepfun-ai/Step-3.7-Flash",
+      "org": "stepfun-ai",
+      "family": "阶跃星辰 Step",
+      "formal": "非正式",
+      "lic": "Apache-2.0",
+      "terms": "Apache-2.0：允许商用、修改、再分发；须保留版权与许可声明，修改文件需标注。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "201.4B（HF 记录）",
+      "active": "未稳定提取",
+      "size_gb": 402.7,
+      "ctx": "262,144（config）",
+      "modalities": "文本+图像",
+      "hosted": {
+        "OpenRouter": [
+          "stepfun/step-3.7-flash"
+        ]
+      },
+      "rmb": "OpenRouter（满足账单国家条件时有支付宝）",
+      "relevance": "Apache 的 Step Flash。",
+      "verdict": "可用",
+      "reason": "Apache-2.0，权重可下载，约 402.7 GB；OpenRouter、NanoGPT 列出。",
+      "later": "可选在线对照",
+      "notes": "",
+      "created": "2026-05-23",
+      "sha": "5f6244077ac6"
+    },
+    {
+      "id": "baidu/ERNIE-5.5-Flash-Preview",
+      "org": "baidu",
+      "family": "百度 ERNIE",
+      "formal": "非正式",
+      "lic": "Apache-2.0",
+      "terms": "Apache-2.0：允许商用、修改、再分发；须保留版权与许可声明，修改文件需标注。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "299.6B（HF 记录）",
+      "active": "14B 激活 / 280B 总（模型卡）",
+      "size_gb": 165.9,
+      "ctx": "1,048,576（config）",
+      "modalities": "文本",
+      "hosted": {
+        "OpenRouter": [
+          "baidu/ernie-5.5-flash-preview"
+        ],
+        "NanoGPT": [
+          "baidu/ernie-5.5-flash-preview"
+        ]
+      },
+      "rmb": "OpenRouter（满足账单国家条件时有支付宝）",
+      "relevance": "Preview；有 base 版。",
+      "verdict": "可用",
+      "reason": "Apache-2.0，权重可下载，约 165.9 GB；OpenRouter、NanoGPT 列出。",
+      "later": "可选在线对照",
+      "notes": "",
+      "created": "2026-11-23",
+      "sha": "32b76b6af107"
+    },
+    {
+      "id": "LiquidAI/LFM2.5-24B-A2B",
+      "org": "LiquidAI",
+      "family": "Liquid AI",
+      "formal": "非正式",
+      "lic": "LFM Open License v1.0",
+      "terms": "LFM Open License v1.0：商业使用以年收入低于 1000 万美元为条件；超过门槛的商业使用不在授权范围内。",
+      "download": "是（gated=false）",
+      "params": "24.0B（HF 记录）",
+      "active": "2.45B 激活（模型卡）",
+      "size_gb": 47.9,
+      "ctx": "131,072（config）",
+      "modalities": "文本",
+      "hosted": {
+        "OpenRouter": [
+          "liquid/lfm-2.5-24b-a2b"
+        ],
+        "NanoGPT": [
+          "liquid/lfm-2.5-24b-a2b"
+        ]
+      },
+      "rmb": "OpenRouter（满足账单国家条件时有支付宝）",
+      "relevance": "面向端侧/快速 Agent。",
+      "verdict": "有条件可用",
+      "reason": "自定义许可带年收入门槛；OpenRouter、NanoGPT 列出。",
+      "later": "低优先",
+      "notes": "",
+      "created": "2026-10-12",
+      "sha": "4d5edc994e91"
+    },
+    {
+      "id": "LiquidAI/LFM3-1.7B",
+      "org": "LiquidAI",
+      "family": "Liquid AI",
+      "formal": "非正式",
+      "lic": "LFM Open License v1.0",
+      "terms": "LFM Open License v1.0：商业使用以年收入低于 1000 万美元为条件；超过门槛的商业使用不在授权范围内。",
+      "download": "是（gated=false）",
+      "params": "1.7B（HF 记录）",
+      "active": "稠密，约 1.7B",
+      "size_gb": 3.5,
+      "ctx": "262,144（config）",
+      "modalities": "文本",
+      "hosted": {
+        "OpenRouter": [
+          "liquid/lfm-3-1.7b"
+        ]
+      },
+      "rmb": "OpenRouter（满足账单国家条件时有支付宝）",
+      "relevance": "小模型。",
+      "verdict": "有条件可用",
+      "reason": "自定义许可带年收入门槛；OpenRouter 列出。",
+      "later": "不建议作 Core",
+      "notes": "",
+      "created": "2026-10-23",
+      "sha": "f72dfe953f53"
+    },
+    {
+      "id": "ibm-granite/granite-4.2-30b",
+      "org": "ibm-granite",
+      "family": "IBM Granite",
+      "formal": "非正式",
+      "lic": "Apache-2.0",
+      "terms": "Apache-2.0：允许商用、修改、再分发；须保留版权与许可声明，修改文件需标注。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "29.3B（HF 记录）",
+      "active": "稠密，约 29.3B",
+      "size_gb": 58.6,
+      "ctx": "131,072（config）",
+      "modalities": "文本",
+      "hosted": {},
+      "rmb": "未在上述人民币友好目录中找到",
+      "relevance": "企业向模型，中文能力未核实。",
+      "verdict": "可用",
+      "reason": "Apache-2.0，权重可下载，约 58.6 GB；本次目录未找到。",
+      "later": "低优先",
+      "notes": "",
+      "created": "2026-08-07",
+      "sha": "9e668ce1c538"
+    },
+    {
+      "id": "ibm-granite/granite-4.2-8b",
+      "org": "ibm-granite",
+      "family": "IBM Granite",
+      "formal": "非正式",
+      "lic": "Apache-2.0",
+      "terms": "Apache-2.0：允许商用、修改、再分发；须保留版权与许可声明，修改文件需标注。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "8.8B（HF 记录）",
+      "active": "稠密，约 8.8B",
+      "size_gb": 17.6,
+      "ctx": "131,072（config）",
+      "modalities": "文本",
+      "hosted": {
+        "OpenRouter": [
+          "ibm-granite/granite-4.2-8b"
+        ],
+        "NanoGPT": [
+          "ibm-granite/granite-4.2-8b"
+        ]
+      },
+      "rmb": "OpenRouter（满足账单国家条件时有支付宝）",
+      "relevance": "小模型。",
+      "verdict": "可用",
+      "reason": "Apache-2.0，权重可下载；OpenRouter、NanoGPT 列出。",
+      "later": "低优先",
+      "notes": "",
+      "created": "2026-08-07",
+      "sha": "a7042144125c"
+    },
+    {
+      "id": "allenai/Olmo-Research-Preview-72B-A4B-Base",
+      "org": "allenai",
+      "family": "Allen AI Olmo",
+      "formal": "非正式",
+      "lic": "Olmo Research Preview 条款",
+      "terms": "仅限非商业研究；禁止分发；公开发布前禁止公开结果（预计 2027-02-15 左右发布）。",
+      "download": "否：gated=manual，需申请，本次 401",
+      "params": "72.6B（HF 记录）",
+      "active": "名称标 A4B",
+      "size_gb": 145.2,
+      "ctx": "未取得",
+      "modalities": "文本",
+      "hosted": {},
+      "rmb": "未在上述人民币友好目录中找到",
+      "relevance": "发布后可再看。",
+      "verdict": "不可用",
+      "reason": "预发布研究预览，仅限非商业研究，不符合商业化和后训练要求。",
+      "later": "不建议",
+      "notes": "",
+      "created": "2026-12-15",
+      "sha": "0dc6c0fd965d"
+    },
+    {
+      "id": "ServiceNow-AI/Apriel-Agent-26B-A4B-Preview",
+      "org": "ServiceNow-AI",
+      "family": "ServiceNow Apriel",
+      "formal": "非正式",
+      "lic": "MIT",
+      "terms": "MIT：允许商用、修改、再分发；须保留版权与许可声明。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "25.8B（HF 记录）",
+      "active": "名称标 A4B",
+      "size_gb": 51.6,
+      "ctx": "262,144（config）",
+      "modalities": "文本+图像",
+      "hosted": {
+        "Featherless": [
+          "ServiceNow-AI/Apriel-Agent-26B-A4B-Preview"
+        ]
+      },
+      "rmb": "Featherless（账单说明列支付宝/微信）",
+      "relevance": "Preview；基于 google/gemma-4-26B-A4B-it 的 Agent/工具调用后训练版。",
+      "verdict": "可用",
+      "reason": "MIT，权重可下载，约 51.6 GB；Featherless 列出。",
+      "later": "可选 Agent 对照",
+      "notes": "",
+      "created": "2026-11-16",
+      "sha": "744fa2d243bc"
+    },
+    {
+      "id": "LGAI-EXAONE/K-EXAONE-2.0-750B-A37B",
+      "org": "LGAI-EXAONE",
+      "family": "LG EXAONE",
+      "formal": "非正式",
+      "lic": "Apache-2.0",
+      "terms": "Apache-2.0：允许商用、修改、再分发；须保留版权与许可声明，修改文件需标注。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "749.4B（HF 记录）",
+      "active": "名称标 A37B",
+      "size_gb": 1498.7,
+      "ctx": "262,144（config）",
+      "modalities": "文本",
+      "hosted": {},
+      "rmb": "未在上述人民币友好目录中找到",
+      "relevance": "大型，偏韩语/英语生态，中文未核实。",
+      "verdict": "可用",
+      "reason": "Apache-2.0，权重可下载，但约 1499 GB；本次目录未找到。",
+      "later": "不建议（体积）",
+      "notes": "",
+      "created": "2026-07-29",
+      "sha": "fec0c8dd25fd"
+    },
+    {
+      "id": "internlm/Sage-S2.1",
+      "org": "internlm",
+      "family": "上海 AI Lab",
+      "formal": "非正式",
+      "lic": "MIT（模型卡声明）",
+      "terms": "模型卡写明代码和权重按 MIT 发布；仓库未见 LICENSE 文件。",
+      "download": "是（gated=false）",
+      "params": "753.3B（HF 记录）",
+      "active": "未稳定提取",
+      "size_gb": 1506.7,
+      "ctx": "1,048,576（config）",
+      "modalities": "未标注",
+      "hosted": {},
+      "rmb": "未在上述人民币友好目录中找到",
+      "relevance": "模型卡标题为 Atria Dawn，称基于 GLM-5.2 的 744B MoE 做研究型 Agent。",
+      "verdict": "可用",
+      "reason": "模型卡声明 MIT；约 1507 GB。本次目录未找到。",
+      "later": "不建议（体积）",
+      "notes": "",
+      "created": "2026-10-23",
+      "sha": "b7d9d608206d"
+    },
+    {
+      "id": "CohereLabs/command-a-plus-05-2026-bf16",
+      "org": "CohereLabs",
+      "family": "Cohere",
+      "formal": "非正式",
+      "lic": "Apache-2.0",
+      "terms": "Apache-2.0：允许商用、修改、再分发；须保留版权与许可声明，修改文件需标注。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "218.8B（HF 记录）",
+      "active": "25B 激活 / 218B 总（模型卡）",
+      "size_gb": 437.5,
+      "ctx": "200,000（config）",
+      "modalities": "文本+图像",
+      "hosted": {
+        "OpenRouter": [
+          "cohere/command-a-plus"
+        ]
+      },
+      "rmb": "OpenRouter（满足账单国家条件时有支付宝）",
+      "relevance": "中文能力未核实。",
+      "verdict": "可用",
+      "reason": "Apache-2.0，权重可下载，约 437.5 GB；OpenRouter 以 cohere/command-a-plus 列出。",
+      "later": "低优先",
+      "notes": "",
+      "created": "2026-05-11",
+      "sha": "5fb6fde5fd12"
+    },
+    {
+      "id": "CohereLabs/North-Mini-Code-1.0",
+      "org": "CohereLabs",
+      "family": "Cohere",
+      "formal": "非正式",
+      "lic": "Apache-2.0",
+      "terms": "Apache-2.0：允许商用、修改、再分发；须保留版权与许可声明，修改文件需标注。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "30.5B（HF 记录）",
+      "active": "未稳定提取",
+      "size_gb": 61.0,
+      "ctx": "500,000（config）",
+      "modalities": "文本",
+      "hosted": {},
+      "rmb": "未在上述人民币友好目录中找到",
+      "relevance": "编程专用小模型。",
+      "verdict": "可用",
+      "reason": "Apache-2.0，权重可下载，约 61 GB；本次目录未找到。",
+      "later": "低优先",
+      "notes": "",
+      "created": "2026-06-05",
+      "sha": "d11e61a84261"
+    },
+    {
+      "id": "ByteDance-Seed/Seed-OSS-36B-Instruct",
+      "org": "ByteDance-Seed",
+      "family": "字节 Seed",
+      "formal": "非正式",
+      "lic": "Apache-2.0",
+      "terms": "Apache-2.0：允许商用、修改、再分发；须保留版权与许可声明，修改文件需标注。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "36.2B（HF 记录）",
+      "active": "稠密，约 36B",
+      "size_gb": 72.3,
+      "ctx": "524,288（config）",
+      "modalities": "文本",
+      "hosted": {
+        "SiliconFlow": [
+          "ByteDance-Seed/Seed-OSS-36B-Instruct"
+        ]
+      },
+      "rmb": "硅基流动中国站（人民币标价）",
+      "relevance": "2025-08 发布，较旧。",
+      "verdict": "可用",
+      "reason": "Apache-2.0，权重可下载；硅基流动列出。",
+      "later": "低优先",
+      "notes": "",
+      "created": "2025-08-20",
+      "sha": "811c816cef80"
+    },
+    {
+      "id": "meituan-longcat/LongCat-2.5",
+      "org": "meituan-longcat",
+      "family": "美团 LongCat",
+      "formal": "非正式",
+      "lic": "MIT",
+      "terms": "MIT：允许商用、修改、再分发；须保留版权与许可声明。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "1779.8B（HF 记录）",
+      "active": "未稳定提取",
+      "size_gb": 3562.0,
+      "ctx": "524,288（config）",
+      "modalities": "文本+图像",
+      "hosted": {
+        "NanoGPT": [
+          "meituan/longcat-2.5"
+        ]
+      },
+      "rmb": "未在上述人民币友好目录中找到",
+      "relevance": "超大。",
+      "verdict": "可用",
+      "reason": "MIT，权重可下载，但约 3562 GB；NanoGPT 列出。",
+      "later": "不建议（体积）",
+      "notes": "",
+      "created": "2026-11-04",
+      "sha": "60032d966e63"
+    },
+    {
+      "id": "meituan-longcat/LongCat-2.0",
+      "org": "meituan-longcat",
+      "family": "美团 LongCat",
+      "formal": "非正式",
+      "lic": "MIT",
+      "terms": "MIT：允许商用、修改、再分发；须保留版权与许可声明。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "1775.6B（HF 记录）",
+      "active": "未稳定提取",
+      "size_gb": 3551.7,
+      "ctx": "262,144（config）",
+      "modalities": "文本",
+      "hosted": {
+        "NanoGPT": [
+          "longcat-2.0"
+        ],
+        "SiliconFlow": [
+          "meituan-longcat/LongCat-2.0"
+        ]
+      },
+      "rmb": "硅基流动中国站（人民币标价）",
+      "relevance": "超大。",
+      "verdict": "可用",
+      "reason": "MIT，权重可下载，约 3552 GB；NanoGPT、硅基流动列出。",
+      "later": "不建议（体积）",
+      "notes": "",
+      "created": "2026-07-05",
+      "sha": "834bf5ffe304"
+    },
+    {
+      "id": "thinkingmachines/Inkling-2-Mini",
+      "org": "thinkingmachines",
+      "family": "Thinking Machines",
+      "formal": "非正式",
+      "lic": "Apache-2.0",
+      "terms": "Apache-2.0：允许商用、修改、再分发；须保留版权与许可声明，修改文件需标注。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "26.4B（HF 记录）",
+      "active": "未公布（HF 记录参数约 26.4B）",
+      "size_gb": 20.2,
+      "ctx": "1,048,576（config）",
+      "modalities": "文本+图像",
+      "hosted": {
+        "OpenRouter": [
+          "thinkingmachines/inkling-2-mini"
+        ],
+        "NanoGPT": [
+          "thinkingmachines/inkling-2-mini"
+        ]
+      },
+      "rmb": "OpenRouter（满足账单国家条件时有支付宝）",
+      "relevance": "模型卡称面向 Agent、工具调用和编程；有 base 版 Inkling-2-Mini-Base。",
+      "verdict": "可用",
+      "reason": "Apache-2.0，权重可下载，约 20.2 GB；OpenRouter、NanoGPT 以 inkling-2-mini 列出。",
+      "later": "值得后续对照",
+      "notes": "",
+      "created": "2026-11-17",
+      "sha": "5703cc202c34"
+    },
+    {
+      "id": "thinkingmachines/Inkling-2-Small",
+      "org": "thinkingmachines",
+      "family": "Thinking Machines",
+      "formal": "非正式",
+      "lic": "Apache-2.0",
+      "terms": "Apache-2.0：允许商用、修改、再分发；须保留版权与许可声明，修改文件需标注。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "594.1B（HF 记录）",
+      "active": "未稳定提取",
+      "size_gb": 393.5,
+      "ctx": "1,048,576（config）",
+      "modalities": "文本+图像",
+      "hosted": {
+        "OpenRouter": [
+          "thinkingmachines/inkling-2-small"
+        ],
+        "NanoGPT": [
+          "thinkingmachines/inkling-2-small"
+        ]
+      },
+      "rmb": "OpenRouter（满足账单国家条件时有支付宝）",
+      "relevance": "较大。",
+      "verdict": "可用",
+      "reason": "Apache-2.0，权重可下载，约 393.5 GB；OpenRouter、NanoGPT 列出。",
+      "later": "低优先",
+      "notes": "",
+      "created": "2026-11-04",
+      "sha": "885d78bfca61"
+    },
+    {
+      "id": "thinkingmachines/Inkling",
+      "org": "thinkingmachines",
+      "family": "Thinking Machines",
+      "formal": "非正式",
+      "lic": "Apache-2.0",
+      "terms": "Apache-2.0：允许商用、修改、再分发；须保留版权与许可声明，修改文件需标注。",
+      "download": "是（HF 元数据 gated=false）",
+      "params": "952.4B（HF 记录）",
+      "active": "未稳定提取",
+      "size_gb": 1904.8,
+      "ctx": "未取得",
+      "modalities": "文本+图像",
+      "hosted": {
+        "OpenRouter": [
+          "thinkingmachines/inkling"
+        ],
+        "NanoGPT": [
+          "thinkingmachines/inkling"
+        ]
+      },
+      "rmb": "OpenRouter（满足账单国家条件时有支付宝）",
+      "relevance": "超大。",
+      "verdict": "可用",
+      "reason": "Apache-2.0，权重可下载，但约 1905 GB；OpenRouter、NanoGPT 列出。",
+      "later": "不建议（体积）",
+      "notes": "",
+      "created": "2026-07-14",
+      "sha": "828496eeae4c"
+    }
+  ],
+  "closed_or_excluded": [
+    {
+      "id": "moonshotai/kimi-k3.2-flash（托管名）",
+      "reason": "OpenRouter 标 is_open_weight=false，HF 未找到官方权重；只有产品和 API。",
+      "hosted": "OpenRouter、NanoGPT"
+    },
+    {
+      "id": "minimax/minimax-m4（托管名）",
+      "reason": "OpenRouter 标 is_open_weight=false，HF 官方组织无此权重。",
+      "hosted": "OpenRouter、NanoGPT、PPIO"
+    },
+    {
+      "id": "qwen/qwen4-max、qwen/qwen3.8-max、qwen/qwen3.8-flash（托管名）",
+      "reason": "OpenRouter 标 is_open_weight=false 或无 HF id，未找到对应开放权重。",
+      "hosted": "OpenRouter、PPIO、NanoGPT"
+    },
+    {
+      "id": "stepfun/step-5（托管名）",
+      "reason": "OpenRouter 标 open weight 并指向 stepfun-ai/Step-5，但该 HF 仓库本次 401，官方组织列表只有 Step-5-Preview。",
+      "hosted": "OpenRouter、NanoGPT、PPIO"
+    },
+    {
+      "id": "HuggingFaceTB/SmolLM2-360M",
+      "reason": "权重开放，但是训练方法验证模型，按任务书明确排除出 Core 候选。",
+      "hosted": "未核对"
+    }
+  ]
+}
