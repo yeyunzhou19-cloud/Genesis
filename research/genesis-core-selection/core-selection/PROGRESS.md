@@ -47,3 +47,7 @@ git ls-remote origin refs/heads/research/genesis-core-benchmark-v1
 ## 其他会话
 
 - 本工作只在 `research/genesis-core-benchmark-v1` 的 `core-selection/` 下修改，未触碰 main、`research/genesis-core-selection` 和 Round4 训练。
+
+## 租赁去处复核（2026-12-29 03:27）
+
+- [x] `hardware/rental-where-2026-12-29.md`：仍需租卡；推荐 AutoDL RTX 4090 24GB 约 10 小时，预计约 18.8 元，最坏约 35–45 元；备选共绩算力 1.98 元/小时。只调研，未注册、未下单、未产生费用；库存未验证。
