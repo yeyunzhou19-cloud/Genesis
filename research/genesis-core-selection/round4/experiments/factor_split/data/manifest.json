@@ -1,0 +1,68 @@
+{
+  "factors": {
+    "explanation_vs_reference": {
+      "control": "A0",
+      "treatment": "F1"
+    },
+    "verified_teacher_vs_reference": {
+      "control": "A0",
+      "treatment": "E1"
+    },
+    "unfiltered_teacher_vs_reference": {
+      "control": "A0",
+      "treatment": "B1"
+    },
+    "multiplicity_in_verified_teacher": {
+      "control": "Ev",
+      "treatment": "E1"
+    }
+  },
+  "files": {
+    "A0": {
+      "path": "A0.jsonl",
+      "rows": 1000,
+      "sha256": "eecd727ae5084fd33758eb3fd7104acfcf12c30b3341f150d1a41a03ebd04252",
+      "source": "group_A.jsonl"
+    },
+    "F1": {
+      "path": "F1.jsonl",
+      "rows": 1000,
+      "sha256": "32c8d595395a7bc37d92f1d8f183df7b43709a4b8e6533fcf5a871bf74551b8c",
+      "source": "group_F.jsonl"
+    },
+    "E1": {
+      "path": "E1.jsonl",
+      "rows": 1387,
+      "sha256": "66243a17caa2a04443c6feffdb798d2c22cbe42e0fcba7f5adaedc62d7619ec4",
+      "source": "group_E.jsonl"
+    },
+    "B1": {
+      "path": "B1.jsonl",
+      "rows": 1000,
+      "sha256": "be99a3db3cbc5a61466f1eb84905a336847f2f37ead0c2966daf16bc2a4740af",
+      "source": "group_B.jsonl"
+    },
+    "Ev": {
+      "path": "Ev.jsonl",
+      "rows": 843,
+      "sha256": "18a490e5c40d158501b0316c9ca45809fadb22d3934e79e680231d5376e61dd7",
+      "source": "group_E.jsonl unique sample_id first",
+      "note": "single row per verified question; isolates multi-row weighting in E1"
+    }
+  },
+  "train_protocol": {
+    "student": "HuggingFaceTB/SmolLM2-360M-Instruct",
+    "mode": "T3",
+    "token_budget": 145288,
+    "seeds_pilot": [
+      42
+    ],
+    "seeds_replicate": [
+      42,
+      43,
+      44
+    ],
+    "device": "cuda",
+    "dtype": "bf16"
+  }
+}
