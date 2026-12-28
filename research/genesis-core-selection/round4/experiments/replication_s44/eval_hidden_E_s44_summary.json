@@ -1,0 +1,35 @@
+{
+ "experiment": "round4-360m-E-seed44-hidden-eval",
+ "label": "partial_replication_eval",
+ "group": "E",
+ "seed": 44,
+ "split": "hidden",
+ "note": "Full prediction text is not committed. Compare content scores when strict scores are lowered by missing Answer: lines.",
+ "n": 600,
+ "strict_correct": 30,
+ "content_correct": 413,
+ "strict_acc": 0.05,
+ "content_acc": 0.6883333333333334,
+ "has_answer_line": 32,
+ "content_ok_strict_fail": 383,
+ "invalid_empty": 0,
+ "seconds": 413.53,
+ "peak_vram_mb": 725.0,
+ "subgroups": {
+  "in_distribution": {
+   "strict": 21,
+   "content": 244,
+   "n": 400
+  },
+  "unseen_number_range": {
+   "strict": 9,
+   "content": 73,
+   "n": 100
+  },
+  "unseen_template": {
+   "strict": 0,
+   "content": 96,
+   "n": 100
+  }
+ }
+}
