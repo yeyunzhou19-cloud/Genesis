@@ -1,0 +1,579 @@
+{
+  "surveyed_at": "2026-12-29T06:25:00+08:00",
+  "timezone": "Asia/Shanghai",
+  "target_model": "openai/gpt-oss-120b",
+  "pinned_revision": "b5c939de8f754692c1647ca79fbf85e8c1e70f8a",
+  "pinned_revision_status": "exists_and_matches_current_hf_sha",
+  "evidence_label": "静态代码审计 + 厂商公开数据 + GitHub API HEAD",
+  "note": "兼容性字段未声称已在本环境跑通 120B；有证据写证据，无证据写尚未验证。",
+  "projects": [
+    {
+      "name": "openai/gpt-oss",
+      "github": "https://github.com/openai/gpt-oss",
+      "commit_sha": "277020131d524f06bed5f66b694a92ed7f6e5224",
+      "default_branch": "main",
+      "license": "Apache-2.0",
+      "gpt_oss_120b": "官方实现（厂商公开数据）",
+      "mxfp4": "官方权重路径支持；参考实现见 torch/triton（静态代码审计）",
+      "harmony": "强制；README 写明 must use harmony",
+      "key_paths": [
+        {
+          "path": "gpt_oss/torch/model.py",
+          "symbols": [
+            "Transformer",
+            "TokenGenerator",
+            "RotaryEmbedding"
+          ]
+        },
+        {
+          "path": "gpt_oss/torch/weights.py",
+          "symbols": [
+            "weight loading helpers"
+          ]
+        },
+        {
+          "path": "gpt_oss/triton/model.py",
+          "symbols": [
+            "Triton single-GPU path"
+          ]
+        },
+        {
+          "path": "gpt_oss/triton/moe.py",
+          "symbols": [
+            "MoE kernels"
+          ]
+        },
+        {
+          "path": "gpt_oss/responses_api/serve.py",
+          "symbols": [
+            "Responses API server"
+          ]
+        },
+        {
+          "path": "gpt_oss/responses_api/inference/vllm.py",
+          "symbols": [
+            "vLLM backend adapter"
+          ]
+        },
+        {
+          "path": "gpt_oss/tokenizer.py",
+          "symbols": [
+            "official tokenizer helpers"
+          ]
+        },
+        {
+          "path": "gpt_oss/chat.py",
+          "symbols": [
+            "chat entry"
+          ]
+        },
+        {
+          "path": "gpt_oss/generate.py",
+          "symbols": [
+            "generate entry"
+          ]
+        },
+        {
+          "path": "gpt_oss/evals/gpqa_eval.py",
+          "symbols": [
+            "GPQA eval"
+          ]
+        },
+        {
+          "path": "gpt_oss/evals/aime_eval.py",
+          "symbols": [
+            "AIME eval"
+          ]
+        },
+        {
+          "path": "gpt_oss/tools/tool.py",
+          "symbols": [
+            "Tool base"
+          ]
+        },
+        {
+          "path": "gpt_oss/tools/python_docker/docker_tool.py",
+          "symbols": [
+            "Docker Python tool"
+          ]
+        }
+      ],
+      "reusable": [
+        "参考推理、Responses API、官方 eval、工具协议、Harmony 约束说明"
+      ],
+      "needs_change": [
+        "生产服务优先 vLLM 而非参考 Triton；Genesis 评测仍用自有 Quick60/Full300"
+      ],
+      "port_plan": "不 fork 进仓库；部署脚本调用其文档推荐的 vLLM/transformers 路径；eval 可选对照官方 gpqa/aime",
+      "verify": "GPU 主机：加载 pinned revision → health → 单条 chat；CPU：仅文档与 dry-run"
+    },
+    {
+      "name": "openai/harmony",
+      "github": "https://github.com/openai/harmony",
+      "commit_sha": "abd677f7ac962629c808197caa1feb9e3e95d2b0",
+      "default_branch": "main",
+      "license": "Apache-2.0",
+      "gpt_oss_120b": "协议层必需",
+      "mxfp4": "无关（格式库）",
+      "harmony": "本库即协议实现",
+      "key_paths": [
+        {
+          "path": "python/openai_harmony/__init__.py",
+          "symbols": [
+            "load_harmony_encoding",
+            "HarmonyEncodingName",
+            "Role",
+            "Message",
+            "Conversation",
+            "ReasoningEffort",
+            "StreamableParser",
+            "render_conversation_for_completion"
+          ]
+        },
+        {
+          "path": "src/encoding.rs",
+          "symbols": [
+            "Rust encoding core"
+          ]
+        },
+        {
+          "path": "src/chat.rs",
+          "symbols": [
+            "chat types"
+          ]
+        },
+        {
+          "path": "docs/format.md",
+          "symbols": [
+            "format spec"
+          ]
+        },
+        {
+          "path": "docs/python.md",
+          "symbols": [
+            "Python API"
+          ]
+        },
+        {
+          "path": "tests/test_harmony.py",
+          "symbols": [
+            "Python tests"
+          ]
+        }
+      ],
+      "reusable": [
+        "消息渲染、reasoning effort、工具调用编码、流式解析"
+      ],
+      "needs_change": [
+        "Genesis adapter 需确认与 vLLM OpenAI 兼容层谁负责 Harmony（避免双重包装）"
+      ],
+      "port_plan": "依赖 openai-harmony PyPI/源码；适配层只传结构化消息",
+      "verify": "CPU：import openai_harmony；渲染简单对话；对照 test-data/*.txt"
+    },
+    {
+      "name": "huggingface.co/openai/gpt-oss-120b",
+      "github": "https://huggingface.co/openai/gpt-oss-120b",
+      "commit_sha": "b5c939de8f754692c1647ca79fbf85e8c1e70f8a",
+      "default_branch": "main",
+      "license": "Apache-2.0",
+      "gpt_oss_120b": "官方权重",
+      "mxfp4": "HF tags 含 mxfp4 / 8-bit；根目录 MXFP4 分片（厂商公开数据）",
+      "harmony": "chat_template.jinja + 文档要求 Harmony",
+      "key_paths": [
+        {
+          "path": "config.json",
+          "symbols": [
+            "model config"
+          ]
+        },
+        {
+          "path": "tokenizer.json",
+          "symbols": [
+            "tokenizer"
+          ]
+        },
+        {
+          "path": "tokenizer_config.json",
+          "symbols": [
+            "tokenizer config"
+          ]
+        },
+        {
+          "path": "chat_template.jinja",
+          "symbols": [
+            "chat template"
+          ]
+        },
+        {
+          "path": "model.safetensors.index.json",
+          "symbols": [
+            "shard index"
+          ]
+        },
+        {
+          "path": "generation_config.json",
+          "symbols": [
+            "generation defaults"
+          ]
+        }
+      ],
+      "reusable": [
+        "钉死 revision 下载、完整性校验、tokenizer"
+      ],
+      "needs_change": [
+        "本 box 无 GPU 且 /workspace 仅约 57G，不下载约 65GB 权重"
+      ],
+      "port_plan": "huggingface-cli / hf_hub_download resume；校验 index + 分片 sha",
+      "verify": "已用 HF API 确认 sha 存在；权重下载待合适 GPU/磁盘"
+    },
+    {
+      "name": "vllm-project/vllm",
+      "github": "https://github.com/vllm-project/vllm",
+      "commit_sha": "32a5b8bc8b30fc18d3874560309a08ce29b8eaa0",
+      "default_branch": "main",
+      "license": "Apache-2.0",
+      "gpt_oss_120b": "有专用模型与 recipe（静态代码审计）",
+      "mxfp4": "模型实现依赖 Transformers GptOssConfig；量化路径需实机验证 → 尚未验证",
+      "harmony": "vllm/parser/harmony.py；reasoning/tool parsers",
+      "key_paths": [
+        {
+          "path": "vllm/model_executor/models/gpt_oss.py",
+          "symbols": [
+            "GptOssForCausalLM (inferred from file)",
+            "uses transformers.GptOssConfig"
+          ]
+        },
+        {
+          "path": "vllm/reasoning/gptoss_reasoning_parser.py",
+          "symbols": [
+            "GPT-OSS reasoning parser"
+          ]
+        },
+        {
+          "path": "vllm/tool_parsers/gptoss_tool_parser.py",
+          "symbols": [
+            "GPT-OSS tool parser"
+          ]
+        },
+        {
+          "path": "vllm/parser/harmony.py",
+          "symbols": [
+            "Harmony parser"
+          ]
+        },
+        {
+          "path": "recipes/models/openai/gpt-oss-120b.yaml",
+          "symbols": [
+            "120B serving recipe"
+          ]
+        },
+        {
+          "path": "recipes/models/openai/gpt-oss-20b.yaml",
+          "symbols": [
+            "20B recipe — 仅工程冒烟，不得作正式成绩"
+          ]
+        }
+      ],
+      "reusable": [
+        "OpenAI 兼容服务、TP、流式、工具/推理解析、120B recipe"
+      ],
+      "needs_change": [
+        "按本机 GPU 数改 TP/量化；钉 revision；关掉与 Genesis 冲突的默认采样"
+      ],
+      "port_plan": "deploy 工具生成 vllm serve 命令；默认模型 openai/gpt-oss-120b@pinned",
+      "verify": "GPU：vllm serve + /v1/models + 一条 chat；CPU：dry-run 命令打印"
+    },
+    {
+      "name": "huggingface/transformers",
+      "github": "https://github.com/huggingface/transformers",
+      "commit_sha": "4c65d3e7283797846c02152f6fcec1d8bc86823c",
+      "default_branch": "main",
+      "license": "Apache-2.0",
+      "gpt_oss_120b": "含 models/gpt_oss（raw 文件 200）",
+      "mxfp4": "加载路径存在；本环境无 GPU/torch → 加载尚未验证",
+      "harmony": "chat_template；完整 Harmony 仍建议 openai-harmony",
+      "key_paths": [
+        {
+          "path": "src/transformers/models/gpt_oss/modeling_gpt_oss.py",
+          "symbols": [
+            "GptOssRMSNorm",
+            "GptOssConfig import",
+            "MoeCausalLMOutputWithPast",
+            "GenerationMixin"
+          ]
+        },
+        {
+          "path": "src/transformers/models/gpt_oss/configuration_gpt_oss.py",
+          "symbols": [
+            "GptOssConfig"
+          ]
+        },
+        {
+          "path": "src/transformers/models/gpt_oss/modular_gpt_oss.py",
+          "symbols": [
+            "source of generated modeling file"
+          ]
+        }
+      ],
+      "reusable": [
+        "AutoModel/AutoTokenizer、训练侧模型定义"
+      ],
+      "needs_change": [
+        "训练时注意 MoE 专家/路由器与量化 dtype"
+      ],
+      "port_plan": "推理优先 vLLM；训练/PEFT 走 transformers+peft",
+      "verify": "有 GPU 后 from_pretrained(revision=pinned)；CPU 仅检查文件存在"
+    },
+    {
+      "name": "huggingface/trl",
+      "github": "https://github.com/huggingface/trl",
+      "commit_sha": "89afe5836f5e07b472bdff55ceeeb4fa8486e319",
+      "default_branch": "main",
+      "license": "Apache-2.0",
+      "gpt_oss_120b": "通用 SFT/DPO/GRPO；对 120B MoE+MXFP4 兼容性尚未验证",
+      "mxfp4": "尚未验证",
+      "harmony": "数据需预先按 Harmony/chat template 编码；库本身不替代 Harmony",
+      "key_paths": [
+        {
+          "path": "trl/trainer/sft_trainer.py",
+          "symbols": [
+            "SFTTrainer"
+          ]
+        },
+        {
+          "path": "trl/trainer/dpo_trainer.py",
+          "symbols": [
+            "DPOTrainer"
+          ]
+        },
+        {
+          "path": "trl/trainer/grpo_trainer.py",
+          "symbols": [
+            "GRPOTrainer"
+          ]
+        }
+      ],
+      "reusable": [
+        "SFT/DPO/GRPO 训练环；Stage1 已在 SmolLM2 上用过 SFTTrainer"
+      ],
+      "needs_change": [
+        "120B 必须 PEFT；验证 completion-only loss + MoE",
+        "禁止覆盖原权重"
+      ],
+      "port_plan": "第一轮真实训练：TRL SFTTrainer + PEFT LoRA/QLoRA；独立 adapter 目录",
+      "verify": "小模型冒烟（已有）≠ 120B；120B 待 GPU"
+    },
+    {
+      "name": "huggingface/peft",
+      "github": "https://github.com/huggingface/peft",
+      "commit_sha": "ffbece50fa9bb146853a28e92e5cc4cb9f4a31af",
+      "default_branch": "main",
+      "license": "Apache-2.0",
+      "gpt_oss_120b": "LoRA 目标模块需按 GptOss 层名配置；尚未验证",
+      "mxfp4": "QLoRA+MXFP4 组合尚未验证",
+      "harmony": "无关",
+      "key_paths": [
+        {
+          "path": "src/peft/mapping_func.py",
+          "symbols": [
+            "get_peft_model"
+          ]
+        },
+        {
+          "path": "src/peft/tuners/lora",
+          "symbols": [
+            "LoraConfig",
+            "LoraModel"
+          ]
+        }
+      ],
+      "reusable": [
+        "可回滚 adapter；禁止写回 base"
+      ],
+      "needs_change": [
+        "确认可注入模块名（q/k/v/o/experts 等）"
+      ],
+      "port_plan": "posttrain_compat_check 列出模块名供人工确认",
+      "verify": "GPU：attach LoRA → forward；保存 adapter 不影响 base 文件"
+    },
+    {
+      "name": "unslothai/unsloth",
+      "github": "https://github.com/unslothai/unsloth",
+      "commit_sha": "2e19d69994ae2484c6ced3f240cbf3ae9d7d1dff",
+      "default_branch": "main",
+      "license": "Apache-2.0",
+      "gpt_oss_120b": "code search 命中若干 gpt-oss 相关文件（rate-limit 前见 unsloth/lora_server.py 等）；端到端 120B 尚未验证",
+      "mxfp4": "尚未验证",
+      "harmony": "尚未验证",
+      "key_paths": [
+        {
+          "path": "unsloth/lora_server.py",
+          "symbols": [
+            "LoRA server (search hit)"
+          ]
+        }
+      ],
+      "reusable": [
+        "若实机证明支持，可作为加速 SFT/LoRA 备选",
+        "不得未验证就当作默认训练栈"
+      ],
+      "needs_change": [
+        "完整兼容矩阵待补"
+      ],
+      "port_plan": "备选；默认仍 TRL+PEFT",
+      "verify": "查阅官方 gpt-oss notebook 后再 GPU 冒烟"
+    },
+    {
+      "name": "axolotl-ai-cloud/axolotl",
+      "github": "https://github.com/axolotl-ai-cloud/axolotl",
+      "commit_sha": "96b794baccc552f3956a3a015692c20e5ac9f618",
+      "default_branch": "main",
+      "license": "Apache-2.0",
+      "gpt_oss_120b": "GitHub code search 在本轮 rate limit 前未完成确认 → 兼容性标记为尚未验证",
+      "mxfp4": "尚未验证",
+      "harmony": "尚未验证",
+      "key_paths": [],
+      "reusable": [
+        "YAML 训练配置生态（若后续确认支持）"
+      ],
+      "needs_change": [
+        "先确认模型类型注册"
+      ],
+      "port_plan": "调研项，不默认依赖",
+      "verify": "搜索 docs/examples 中 gpt-oss；无则不用"
+    },
+    {
+      "name": "hiyouga/LLaMA-Factory",
+      "github": "https://github.com/hiyouga/LLaMA-Factory",
+      "commit_sha": "6f0ec85c4aca070985c00aaf9f4984f6d84bc759",
+      "note_rename": "GitHub full_name 现为 hiyouga/LlamaFactory",
+      "default_branch": "main",
+      "license": "Apache-2.0",
+      "gpt_oss_120b": "本轮 code search 遇 rate limit → 尚未验证",
+      "mxfp4": "尚未验证",
+      "harmony": "尚未验证",
+      "key_paths": [],
+      "reusable": [
+        "若支持则作低门槛 SFT UI/CLI 备选"
+      ],
+      "needs_change": [
+        "确认模板与 MoE"
+      ],
+      "port_plan": "备选",
+      "verify": "docs 模型列表含 gpt-oss-120b 后再试"
+    },
+    {
+      "name": "verl-project/verl",
+      "github": "https://github.com/verl-project/verl",
+      "commit_sha": "5b337616684d54adbecea4186599725c6c9ce13b",
+      "note": "入口原写 volcengine/verl，实际仓库 verl-project/verl",
+      "default_branch": "main",
+      "license": "Apache-2.0",
+      "gpt_oss_120b": "RL 阶段候选；120B 兼容尚未验证",
+      "mxfp4": "尚未验证",
+      "harmony": "尚未验证",
+      "key_paths": [],
+      "reusable": [
+        "GRPO/RLHF 编排（后置阶段）"
+      ],
+      "needs_change": [
+        "等 SFT/蒸馏有效后再接入"
+      ],
+      "port_plan": "第八阶段再评估",
+      "verify": "小模型 RL 冒烟 ≠ 120B"
+    },
+    {
+      "name": "OpenRLHF/OpenRLHF",
+      "github": "https://github.com/OpenRLHF/OpenRLHF",
+      "commit_sha": "69686e5d108af8dfa7f8bcdbd9b5f741b1591a71",
+      "default_branch": "main",
+      "license": "Apache-2.0",
+      "gpt_oss_120b": "尚未验证",
+      "mxfp4": "尚未验证",
+      "harmony": "尚未验证",
+      "key_paths": [],
+      "reusable": [
+        "备选 RLHF 栈"
+      ],
+      "needs_change": [
+        "与 verl 二选一，避免双栈"
+      ],
+      "port_plan": "RL 阶段对比后再定",
+      "verify": "文档+小模型"
+    },
+    {
+      "name": "EleutherAI/lm-evaluation-harness",
+      "github": "https://github.com/EleutherAI/lm-evaluation-harness",
+      "commit_sha": "65a25f43a712bceced763bcb2a1e31e16936253f",
+      "default_branch": "main",
+      "license": "MIT",
+      "gpt_oss_120b": "可通过本地 OpenAI-compatible endpoint 评；任务许可需逐项核",
+      "mxfp4": "无关（调用服务）",
+      "harmony": "依赖服务端正确处理",
+      "key_paths": [
+        {
+          "path": "lm_eval/__main__.py",
+          "symbols": [
+            "CLI"
+          ]
+        },
+        {
+          "path": "lm_eval/models/openai_completions.py",
+          "symbols": [
+            "OpenAI-compatible model wrapper (typical)"
+          ]
+        }
+      ],
+      "reusable": [
+        "MMLU-Pro/GPQA 等公开集补充评测"
+      ],
+      "needs_change": [
+        "Genesis 专项题仍用自有 checker；公开集不作训练"
+      ],
+      "port_plan": "基线阶段可选补充，不替代 Quick60/Full300",
+      "verify": "对 stub endpoint 跑 1 task dry"
+    },
+    {
+      "name": "deepspeedai/DeepSpeed",
+      "github": "https://github.com/deepspeedai/DeepSpeed",
+      "commit_sha": "be6e3cce7fa251ddeec759ddd3415981a56a5725",
+      "default_branch": "master",
+      "license": "Apache-2.0",
+      "gpt_oss_120b": "多卡训练可能需要；与 GPT-OSS MoE 组合尚未验证",
+      "mxfp4": "尚未验证",
+      "harmony": "无关",
+      "key_paths": [
+        {
+          "path": "deepspeed/runtime/engine.py",
+          "symbols": [
+            "DeepSpeedEngine"
+          ]
+        },
+        {
+          "path": "deepspeed/runtime/zero/",
+          "symbols": [
+            "ZeRO"
+          ]
+        }
+      ],
+      "reusable": [
+        "ZeRO/多卡；全参训练显存估算依赖它"
+      ],
+      "needs_change": [
+        "第一轮优先 LoRA，未必启用 DeepSpeed"
+      ],
+      "port_plan": "全参或大 batch 时再引入",
+      "verify": "ds_report；小模型 ZeRO-2 冒烟"
+    }
+  ],
+  "extra_search": {
+    "method": "gh search repos/code + official README",
+    "rate_limit_hit": true,
+    "note": "2026-12-29 调研中后半段 GitHub code search 返回 403 rate limit；未完成的项目兼容性一律标尚未验证，不编造。",
+    "other_projects_to_revisit": [
+      "OpenAI gpt-oss awesome list (awesome-gpt-oss.md in openai/gpt-oss)",
+      "Unsloth gpt-oss notebooks",
+      "community vLLM GPT-OSS deployment notes"
+    ]
+  }
+}
