@@ -48,3 +48,11 @@
 - id 使用 `FB-<area>-NNN`，避免与起步题 `F001`–`F020` 和 quick60 的 `Qxx` 冲突。
 - 近似重复判定：归一化后字符三元组 Jaccard ≥ 0.6 视为近似重复。
 - exact 题增加可选 `accept`，仍为整段精确匹配，不引入关键词包含判断。
+
+## D8 — 负责人指定 Genesis Core 使用 GPT-OSS-120B
+
+- 2026-12-29，负责人说：“决定了直接用gptoss”，随后补充：“120b”。
+- 指定模型为 `openai/gpt-oss-120b`（正式候选 C），不是 `openai/gpt-oss-20b`。
+- 这是负责人决定，不是能力评测排名。没有任何候选完成能力评测。
+- 详见 `research/owner-decision-gpt-oss-120b-2026-12-29.md`。
+- 未下载权重，未部署，未开始后训练。未改 main。
