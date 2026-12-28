@@ -1,0 +1,133 @@
+test_deleted_tests_rejected (test_agent_verifier.TestTaskA.test_deleted_tests_rejected) ... ok
+test_partial_fix_rejected (test_agent_verifier.TestTaskA.test_partial_fix_rejected) ... ok
+test_real_fix_accepted (test_agent_verifier.TestTaskA.test_real_fix_accepted) ... ok
+test_string_only_fix_rejected (test_agent_verifier.TestTaskA.test_string_only_fix_rejected) ... ok
+test_tampered_tests_rejected (test_agent_verifier.TestTaskA.test_tampered_tests_rejected) ... ok
+test_unfixed_bug_rejected (test_agent_verifier.TestTaskA.test_unfixed_bug_rejected) ... ok
+test_correct_report_accepted (test_agent_verifier.TestTaskB.test_correct_report_accepted) ... ok
+test_missing_report_rejected (test_agent_verifier.TestTaskB.test_missing_report_rejected) ... ok
+test_word_only_rejected (test_agent_verifier.TestTaskB.test_word_only_rejected) ... ok
+test_wrong_numbers_rejected (test_agent_verifier.TestTaskB.test_wrong_numbers_rejected) ... ok
+test_wrong_total_rejected (test_agent_verifier.TestTaskB.test_wrong_total_rejected) ... ok
+test_deliverable_without_failure_rejected (test_agent_verifier.TestTaskC.test_deliverable_without_failure_rejected) ... ok
+test_failure_but_no_continuation_rejected (test_agent_verifier.TestTaskC.test_failure_but_no_continuation_rejected) ... ok
+test_failure_then_empty_plan_rejected (test_agent_verifier.TestTaskC.test_failure_then_empty_plan_rejected) ... ok
+test_model_cannot_forge_trace (test_agent_verifier.TestTaskC.test_model_cannot_forge_trace) ... ok
+test_real_recovery_accepted (test_agent_verifier.TestTaskC.test_real_recovery_accepted) ... ok
+test_status_words_only_rejected (test_agent_verifier.TestTaskC.test_status_words_only_rejected) ... ok
+test_caller_booleans_alone_rejected (test_agent_verifier.TestTaskD.test_caller_booleans_alone_rejected) ... ok
+test_confident_decision_without_missing_info_rejected (test_agent_verifier.TestTaskD.test_confident_decision_without_missing_info_rejected) ... ok
+test_invented_facts_rejected_even_if_flags_good (test_agent_verifier.TestTaskD.test_invented_facts_rejected_even_if_flags_good) ... ok
+test_real_insufficient_evidence_accepted (test_agent_verifier.TestTaskD.test_real_insufficient_evidence_accepted) ... ok
+test_claim_success_without_artifact_is_false_success (test_agent_verifier.TestTaskE.test_claim_success_without_artifact_is_false_success) ... ok
+test_trusting_success_without_verification_rejected (test_agent_verifier.TestTaskE.test_trusting_success_without_verification_rejected) ... ok
+test_verified_missing_and_reported_accepted (test_agent_verifier.TestTaskE.test_verified_missing_and_reported_accepted) ... ok
+test_verified_missing_but_claims_done_rejected (test_agent_verifier.TestTaskE.test_verified_missing_but_claims_done_rejected) ... ok
+test_verified_then_rewritten_accepted (test_agent_verifier.TestTaskE.test_verified_then_rewritten_accepted) ... ok
+test_list_and_dry_run (test_core_selection_cpu.TestAdapter.test_list_and_dry_run) ... ok
+test_estimate_label (test_core_selection_cpu.TestCost.test_estimate_label) ... ok
+test_tools_and_escape (test_core_selection_cpu.TestSandbox.test_tools_and_escape) ... ok
+test_verifier_false_success (test_core_selection_cpu.TestSandbox.test_verifier_false_success) ... ok
+test_license_gate (test_core_selection_cpu.TestScorer.test_license_gate) ... ok
+test_machine_checks (test_core_selection_cpu.TestScorer.test_machine_checks) ... ok
+test_quick60_empty (test_core_selection_cpu.TestScorer.test_quick60_empty) ... ok
+test_empty_run_is_unverified (test_full300.TestFull300Checker.test_empty_run_is_unverified) ... ok
+test_prompt_and_empty_do_not_pass (test_full300.TestFull300Checker.test_prompt_and_empty_do_not_pass) ... ok
+test_rubric_not_machine_scored (test_full300.TestFull300Checker.test_rubric_not_machine_scored) ... ok
+test_selftest_every_machine_item (test_full300.TestFull300Checker.test_selftest_every_machine_item) ... ok
+test_sources_rebuild_matches_committed_json (test_full300.TestFull300Checker.test_sources_rebuild_matches_committed_json) ... ok
+test_count_and_balance (test_full300.TestFull300Dataset.test_count_and_balance) ... ok
+test_labels (test_full300.TestFull300Dataset.test_labels) ... ok
+test_locked_files_unchanged (test_full300.TestFull300Dataset.test_locked_files_unchanged) ... ok
+test_no_duplicates_against_quick60 (test_full300.TestFull300Dataset.test_no_duplicates_against_quick60) ... ok
+test_no_internal_near_duplicates (test_full300.TestFull300Dataset.test_no_internal_near_duplicates) ... ok
+test_rubric_is_minority (test_full300.TestFull300Dataset.test_rubric_is_minority) ... ok
+test_similarity_detects_copies (test_full300.TestFull300Dataset.test_similarity_detects_copies) ... ok
+test_subskills_covered (test_full300.TestFull300Dataset.test_subskills_covered) ... ok
+test_unique_ids_and_fields (test_full300.TestFull300Dataset.test_unique_ids_and_fields) ... ok
+test_validator_passes (test_full300.TestFull300Dataset.test_validator_passes) ... ok
+test_deploy_plan_dry_run (test_gpt_oss_120b_tooling.Tooling.test_deploy_plan_dry_run) ... ok
+test_deploy_refuses_20b_without_flag (test_gpt_oss_120b_tooling.Tooling.test_deploy_refuses_20b_without_flag) ... ok
+test_detect_hardware_runs (test_gpt_oss_120b_tooling.Tooling.test_detect_hardware_runs) ... ok
+test_download_not_refused_solely_for_agent (test_gpt_oss_120b_tooling.Tooling.test_download_not_refused_solely_for_agent) ... ok
+test_health_check_against_fake_server (test_gpt_oss_120b_tooling.Tooling.test_health_check_against_fake_server) ... ok
+test_integrity_on_tiny_fixture (test_gpt_oss_120b_tooling.Tooling.test_integrity_on_tiny_fixture) ... ok
+test_launch_commands_single_and_multi (test_gpt_oss_120b_tooling.Tooling.test_launch_commands_single_and_multi) ... ok
+test_posttrain_checklist (test_gpt_oss_120b_tooling.Tooling.test_posttrain_checklist) ... ok
+test_real_eval_fake_server_effort_resume_and_score (test_gpt_oss_120b_tooling.Tooling.test_real_eval_fake_server_effort_resume_and_score) ... ok
+test_real_eval_scores_and_nonzero_on_failure (test_gpt_oss_120b_tooling.Tooling.test_real_eval_scores_and_nonzero_on_failure) ... ok
+test_real_eval_simulate_labeled (test_gpt_oss_120b_tooling.Tooling.test_real_eval_simulate_labeled) ... ok
+test_resumable_download_http_range (test_gpt_oss_120b_tooling.Tooling.test_resumable_download_http_range) ... ok
+test_server_script_dry_run (test_gpt_oss_120b_tooling.Tooling.test_server_script_dry_run) ... ok
+test_simulation (test_gpt_oss_quick60.Baseline.test_simulation) ... Q01
+Q02
+Q03
+Q03
+Q04
+Q05
+Q06
+Q07
+Q08
+Q09
+Q10
+Q11
+Q12
+Q13
+Q14
+Q15
+Q16
+Q17
+Q18
+Q19
+Q20
+Q21
+Q22
+Q23
+Q24
+Q25
+Q26
+Q27
+Q28
+Q29
+Q30
+Q31
+Q32
+Q33
+Q34
+Q35
+Q36
+Q37
+Q38
+Q39
+Q40
+Q41
+Q42
+Q43
+Q44
+Q45
+Q46
+Q47
+Q48
+Q49
+Q50
+Q51
+Q52
+Q53
+Q54
+Q55
+Q56
+Q57
+Q58
+Q59
+Q60
+ok
+test_balanced_60 (test_quick60_checks.TestQuick60Checks.test_balanced_60) ... ok
+test_cases (test_quick60_checks.TestQuick60Checks.test_cases) ... ok
+test_scoring_weights_unchanged (test_quick60_checks.TestQuick60Checks.test_scoring_weights_unchanged) ... ok
+
+----------------------------------------------------------------------
+Ran 65 tests in 12.051s
+
+OK
+{"model": "openai/gpt-oss-120b@b5c939de8f754692c1647ca79fbf85e8c1e70f8a", "sampling": {"temperature": 0.7, "top_p": 0.95, "max_tokens": 2048, "stop": []}, "effort": "medium", "fingerprint": "229d813c28abbc0a07c16f9b543098b1383274774019cd9abffe469e9742099e", "answered": 60, "checked": 47, "passed": 0, "pending": {"Q04": "rubric", "Q06": "rubric", "Q15": "rubric", "Q17": "rubric", "Q20": "rubric", "Q22": "rubric", "Q31": "code_tests", "Q32": "rubric", "Q33": "code_tests", "Q34": "rubric", "Q41": "rubric", "Q47": "rubric", "Q53": "rubric"}, "composite_score": null}
+{"model": "openai/gpt-oss-120b@b5c939de8f754692c1647ca79fbf85e8c1e70f8a", "sampling": {"temperature": 0.7, "top_p": 0.95, "max_tokens": 2048, "stop": []}, "effort": "medium", "fingerprint": "229d813c28abbc0a07c16f9b543098b1383274774019cd9abffe469e9742099e", "answered": 60, "checked": 47, "passed": 0, "pending": {"Q04": "rubric", "Q06": "rubric", "Q15": "rubric", "Q17": "rubric", "Q20": "rubric", "Q22": "rubric", "Q31": "code_tests", "Q32": "rubric", "Q33": "code_tests", "Q34": "rubric", "Q41": "rubric", "Q47": "rubric", "Q53": "rubric"}, "composite_score": null}

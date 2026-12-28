@@ -1,11 +1,11 @@
 {
-  "surveyed_at": "2026-12-29T06:25:00+08:00",
+  "surveyed_at": "2026-12-29T07:00:00+08:00",
   "timezone": "Asia/Shanghai",
   "target_model": "openai/gpt-oss-120b",
   "pinned_revision": "b5c939de8f754692c1647ca79fbf85e8c1e70f8a",
   "pinned_revision_status": "exists_and_matches_current_hf_sha",
   "evidence_label": "静态代码审计 + 厂商公开数据 + GitHub API HEAD",
-  "note": "兼容性字段未声称已在本环境跑通 120B；有证据写证据，无证据写尚未验证。",
+  "note": "兼容性字段未声称已在本环境跑通 120B；有证据写证据，无证据写尚未验证。 | 2026-12-29 补齐 axolotl / LLaMA-Factory / verl / OpenRLHF 的 key_paths 与符号（静态审计，无运行时兼容结论）。",
   "projects": [
     {
       "name": "openai/gpt-oss",
@@ -429,58 +429,303 @@
       "commit_sha": "96b794baccc552f3956a3a015692c20e5ac9f618",
       "default_branch": "main",
       "license": "Apache-2.0",
-      "gpt_oss_120b": "GitHub code search 在本轮 rate limit 前未完成确认 → 兼容性标记为尚未验证",
-      "mxfp4": "尚未验证",
-      "harmony": "尚未验证",
-      "key_paths": [],
+      "gpt_oss_120b": "尚未验证端到端。model_support/registry 在该 SHA 无 gpt-oss 专用目录；integrations/kernels/README.md 提及 gpt_oss/GptOss ExpertsInterface（静态代码审计）。",
+      "mxfp4": "尚未验证；loaders 有 nf4 / native nvfp4 相关函数，不等于 MXFP4 120B 可用",
+      "harmony": "尚未验证；无独立 Harmony 渲染模块命中",
+      "key_paths": [
+        {
+          "path": "src/axolotl/train.py",
+          "symbols": [
+            "setup_model_and_tokenizer",
+            "setup_model_and_trainer",
+            "train",
+            "execute_training",
+            "save_trained_model"
+          ]
+        },
+        {
+          "path": "src/axolotl/cli/train.py",
+          "symbols": [
+            "do_train",
+            "do_cli",
+            "ray_train_func"
+          ]
+        },
+        {
+          "path": "src/axolotl/cli/main.py",
+          "symbols": [
+            "CLI entry"
+          ]
+        },
+        {
+          "path": "src/axolotl/loaders/model.py",
+          "symbols": [
+            "ModelLoader",
+            "check_tensor_parallel_adapter_support",
+            "_is_native_nvfp4_quantization_config"
+          ]
+        },
+        {
+          "path": "src/axolotl/loaders/adapter.py",
+          "symbols": [
+            "load_lora",
+            "load_adapter",
+            "find_all_linear_names",
+            "_build_peft_lora_config"
+          ]
+        },
+        {
+          "path": "src/axolotl/loaders/nf4.py",
+          "symbols": [
+            "NF4 / QLoRA loading helpers"
+          ]
+        },
+        {
+          "path": "src/axolotl/model_support/registry.py",
+          "symbols": [
+            "register_model_support",
+            "get_model_support",
+            "get_model_support_for_cfg"
+          ]
+        },
+        {
+          "path": "src/axolotl/core/trainers/base.py",
+          "symbols": [
+            "base trainer wrappers"
+          ]
+        },
+        {
+          "path": "src/axolotl/core/trainers/trl.py",
+          "symbols": [
+            "TRL integration"
+          ]
+        },
+        {
+          "path": "src/axolotl/core/trainers/dpo/trainer.py",
+          "symbols": [
+            "DPO trainer"
+          ]
+        },
+        {
+          "path": "src/axolotl/core/trainers/grpo/trainer.py",
+          "symbols": [
+            "GRPO trainer"
+          ]
+        },
+        {
+          "path": "src/axolotl/integrations/kernels/README.md",
+          "symbols": [
+            "ExpertsInterface",
+            "gpt_oss / GptOss mentions"
+          ]
+        }
+      ],
       "reusable": [
-        "YAML 训练配置生态（若后续确认支持）"
+        "YAML 配置化 SFT/DPO/GRPO 编排",
+        "ModelLoader + load_lora / load_adapter",
+        "model_support 注册机制（若后续为 gpt-oss 增加支持类）"
       ],
       "needs_change": [
-        "先确认模型类型注册"
+        "确认 GptOssConfig / MoE 专家层能否经 ModelLoader 加载",
+        "Harmony chat template 与 reasoning_effort 字段",
+        "MXFP4 权重训练路径（可能需先反量化或专用 kernel）"
       ],
-      "port_plan": "调研项，不默认依赖",
-      "verify": "搜索 docs/examples 中 gpt-oss；无则不用"
+      "port_plan": "不默认依赖；优先 TRL+PEFT。若 YAML 生态能缩短配置时间，再写 gpt-oss 专用 model_support 插件并小模型冒烟。",
+      "verify": "在登记 SHA checkout：搜索 model_support 无 gpt-oss 目录；读 kernels README；GPU 主机用 20B 工程冒烟（明确标记）≠ 120B 正式成绩",
+      "verification_method": "静态代码审计 @ 96b794ba；GitHub get_file_contents 按 SHA 列目录与抽符号；无运行时加载证据"
     },
     {
       "name": "hiyouga/LLaMA-Factory",
       "github": "https://github.com/hiyouga/LLaMA-Factory",
       "commit_sha": "6f0ec85c4aca070985c00aaf9f4984f6d84bc759",
-      "note_rename": "GitHub full_name 现为 hiyouga/LlamaFactory",
+      "note_rename": "GitHub full_name 现为 hiyouga/LlamaFactory；该 SHA 下两入口指向同一树",
       "default_branch": "main",
       "license": "Apache-2.0",
-      "gpt_oss_120b": "本轮 code search 遇 rate limit → 尚未验证",
+      "gpt_oss_120b": "尚未验证。该 SHA 的 src/llamafactory 无 gpt-oss 专用命中；loader 有 Qwen4 分支，不代表 GptOss。",
       "mxfp4": "尚未验证",
       "harmony": "尚未验证",
-      "key_paths": [],
+      "key_paths": [
+        {
+          "path": "src/train.py",
+          "symbols": [
+            "main",
+            "_mp_fn"
+          ]
+        },
+        {
+          "path": "src/llamafactory/train/tuner.py",
+          "symbols": [
+            "run_exp",
+            "export_model",
+            "_training_function"
+          ]
+        },
+        {
+          "path": "src/llamafactory/train/sft/trainer.py",
+          "symbols": [
+            "CustomSeq2SeqTrainer"
+          ]
+        },
+        {
+          "path": "src/llamafactory/train/dpo",
+          "symbols": [
+            "DPO training package"
+          ]
+        },
+        {
+          "path": "src/llamafactory/train/ppo",
+          "symbols": [
+            "PPO training package"
+          ]
+        },
+        {
+          "path": "src/llamafactory/model/loader.py",
+          "symbols": [
+            "load_model",
+            "load_tokenizer",
+            "load_config",
+            "_load_qwen4_with_shared_ple"
+          ]
+        },
+        {
+          "path": "src/llamafactory/model/adapter.py",
+          "symbols": [
+            "init_adapter",
+            "_setup_lora_tuning",
+            "_setup_full_tuning",
+            "_setup_freeze_tuning"
+          ]
+        },
+        {
+          "path": "src/llamafactory/model/patcher.py",
+          "symbols": [
+            "model patch helpers"
+          ]
+        },
+        {
+          "path": "src/webui.py",
+          "symbols": [
+            "Web UI entry"
+          ]
+        },
+        {
+          "path": "src/api.py",
+          "symbols": [
+            "API entry"
+          ]
+        }
+      ],
       "reusable": [
-        "若支持则作低门槛 SFT UI/CLI 备选"
+        "低门槛 SFT/LoRA CLI 与 WebUI（若模型注册成功）",
+        "init_adapter / load_model 流程可对照"
       ],
       "needs_change": [
-        "确认模板与 MoE"
+        "模板与 tokenizer：Harmony 协议",
+        "MoE / MXFP4 加载与目标模块名",
+        "确认 constants / 模型列表是否收录 gpt-oss-120b"
       ],
-      "port_plan": "备选",
-      "verify": "docs 模型列表含 gpt-oss-120b 后再试"
+      "port_plan": "备选；正式第一轮后训练仍以 TRL+PEFT 为准。仅在文档明确支持 gpt-oss 后再试。",
+      "verify": "checkout 6f0ec85c；确认 loader/adapter 符号；搜 gpt-oss 无命中；小模型冒烟 ≠ 120B",
+      "verification_method": "静态代码审计 @ 6f0ec85c via GitHub contents API；code search 无 gpt-oss 命中"
     },
     {
       "name": "verl-project/verl",
       "github": "https://github.com/verl-project/verl",
       "commit_sha": "5b337616684d54adbecea4186599725c6c9ce13b",
-      "note": "入口原写 volcengine/verl，实际仓库 verl-project/verl",
+      "note": "入口原写 volcengine/verl，实际仓库已解析/迁移为 verl-project/verl（已核实）",
       "default_branch": "main",
       "license": "Apache-2.0",
-      "gpt_oss_120b": "RL 阶段候选；120B 兼容尚未验证",
+      "gpt_oss_120b": "RL 阶段候选。存在 GptOssToolParser 与 test_gpt_oss_tool_parser（工具协议相关），≠ 已验证 120B 训练/推理兼容。",
       "mxfp4": "尚未验证",
-      "harmony": "尚未验证",
-      "key_paths": [],
+      "harmony": "工具解析有 gpt-oss 路径；完整 Harmony 渲染/ReasoningEffort 训练闭环尚未验证",
+      "key_paths": [
+        {
+          "path": "verl/trainer/main_ppo.py",
+          "symbols": [
+            "run_ppo",
+            "TaskRunnerV1",
+            "main"
+          ]
+        },
+        {
+          "path": "verl/trainer/sft_trainer.py",
+          "symbols": [
+            "SFTTrainer",
+            "run_sft",
+            "create_sft_dataset"
+          ]
+        },
+        {
+          "path": "verl/trainer/sft_trainer_ray.py",
+          "symbols": [
+            "Ray SFT entry"
+          ]
+        },
+        {
+          "path": "verl/trainer/ppo/core_algos.py",
+          "symbols": [
+            "PPO/GRPO core algorithms"
+          ]
+        },
+        {
+          "path": "verl/trainer/ppo/v1/trainer_base.py",
+          "symbols": [
+            "PPO trainer base"
+          ]
+        },
+        {
+          "path": "verl/trainer/config/ppo_trainer.yaml",
+          "symbols": [
+            "PPO trainer config"
+          ]
+        },
+        {
+          "path": "verl/trainer/config/algorithm.py",
+          "symbols": [
+            "algorithm config incl. GRPO-related"
+          ]
+        },
+        {
+          "path": "verl/experimental/agent_loop/tool_parser.py",
+          "symbols": [
+            "ToolParser",
+            "GptOssToolParser",
+            "HermesToolParser",
+            "FunctionCall"
+          ]
+        },
+        {
+          "path": "tests/experimental/agent_loop/test_gpt_oss_tool_parser.py",
+          "symbols": [
+            "test_gpt_oss_tool_parser"
+          ]
+        },
+        {
+          "path": "verl/workers/engine_workers.py",
+          "symbols": [
+            "engine workers"
+          ]
+        },
+        {
+          "path": "verl/workers/rollout",
+          "symbols": [
+            "rollout workers package"
+          ]
+        }
+      ],
       "reusable": [
-        "GRPO/RLHF 编排（后置阶段）"
+        "PPO/GRPO 编排与 Ray worker",
+        "GptOssToolParser（agent tool 解析参考）",
+        "SFTTrainer 作为 RL 前的监督阶段入口"
       ],
       "needs_change": [
-        "等 SFT/蒸馏有效后再接入"
+        "等 SFT/蒸馏有效性验证后再接入",
+        "120B 多卡 rollout + MXFP4 actor 资源规划",
+        "奖励作弊防护与独立测试集"
       ],
-      "port_plan": "第八阶段再评估",
-      "verify": "小模型 RL 冒烟 ≠ 120B"
+      "port_plan": "第八阶段再评估；与 OpenRLHF 二选一，避免双栈。工具解析可先对照测试。",
+      "verify": "跑 test_gpt_oss_tool_parser（CPU 可）；120B RL 需独立 GPU 证据；小模型 RL 冒烟 ≠ 120B",
+      "verification_method": "静态代码审计 @ 5b337616；确认 volcengine/verl → verl-project/verl；文件级符号已抽"
     },
     {
       "name": "OpenRLHF/OpenRLHF",
@@ -488,18 +733,99 @@
       "commit_sha": "69686e5d108af8dfa7f8bcdbd9b5f741b1591a71",
       "default_branch": "main",
       "license": "Apache-2.0",
-      "gpt_oss_120b": "尚未验证",
+      "gpt_oss_120b": "尚未验证；该 SHA code search 无 gpt-oss 命中",
       "mxfp4": "尚未验证",
       "harmony": "尚未验证",
-      "key_paths": [],
+      "key_paths": [
+        {
+          "path": "openrlhf/cli/train_sft.py",
+          "symbols": [
+            "SFT CLI entry"
+          ]
+        },
+        {
+          "path": "openrlhf/cli/train_dpo.py",
+          "symbols": [
+            "DPO CLI entry"
+          ]
+        },
+        {
+          "path": "openrlhf/cli/train_ppo_ray.py",
+          "symbols": [
+            "PPO Ray CLI entry"
+          ]
+        },
+        {
+          "path": "openrlhf/cli/train_rm.py",
+          "symbols": [
+            "reward model CLI"
+          ]
+        },
+        {
+          "path": "openrlhf/cli/lora_combiner.py",
+          "symbols": [
+            "LoRA combiner"
+          ]
+        },
+        {
+          "path": "openrlhf/trainer/sft_trainer.py",
+          "symbols": [
+            "SFTTrainer"
+          ]
+        },
+        {
+          "path": "openrlhf/trainer/dpo_trainer.py",
+          "symbols": [
+            "DPOTrainer"
+          ]
+        },
+        {
+          "path": "openrlhf/trainer/ppo_trainer.py",
+          "symbols": [
+            "BasePPOTrainer",
+            "PPOTrainer",
+            "prepare_datasets",
+            "compute_eval_metrics"
+          ]
+        },
+        {
+          "path": "openrlhf/trainer/rm_trainer.py",
+          "symbols": [
+            "reward model trainer"
+          ]
+        },
+        {
+          "path": "openrlhf/models/actor.py",
+          "symbols": [
+            "Actor"
+          ]
+        },
+        {
+          "path": "openrlhf/models/model.py",
+          "symbols": [
+            "get_llm_for_sequence_regression",
+            "_get_reward_model",
+            "_get_critic_model"
+          ]
+        },
+        {
+          "path": "openrlhf/models/loss.py",
+          "symbols": [
+            "loss helpers"
+          ]
+        }
+      ],
       "reusable": [
-        "备选 RLHF 栈"
+        "备选 RLHF/SFT/DPO 栈与 Ray PPO",
+        "Actor / reward / critic 模型封装对照"
       ],
       "needs_change": [
-        "与 verl 二选一，避免双栈"
+        "与 verl 二选一，避免双栈",
+        "gpt-oss MoE + MXFP4 + Harmony 适配"
       ],
-      "port_plan": "RL 阶段对比后再定",
-      "verify": "文档+小模型"
+      "port_plan": "RL 阶段与 verl 对比文档与小模型冒烟后再定；默认不并行维护",
+      "verify": "文档+小模型；确认无 gpt-oss 专用代码后再谈 120B",
+      "verification_method": "静态代码审计 @ 69686e5d；GitHub contents 抽 CLI/trainer/models 符号；code search gpt-oss=0"
     },
     {
       "name": "EleutherAI/lm-evaluation-harness",
