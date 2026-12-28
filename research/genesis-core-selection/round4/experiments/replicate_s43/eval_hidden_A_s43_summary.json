@@ -1,0 +1,35 @@
+{
+ "experiment": "round4-360m-A-seed43-hidden-eval",
+ "label": "partial_replication_eval",
+ "group": "A",
+ "seed": 43,
+ "split": "hidden",
+ "note": "Hidden-test evaluation finished. Legacy test for A seed 43 and other replication evals were still running when this was saved. Full prediction text is not committed.",
+ "n": 600,
+ "strict_correct": 310,
+ "content_correct": 404,
+ "strict_acc": 0.5166666666666667,
+ "content_acc": 0.6733333333333333,
+ "has_answer_line": 470,
+ "content_ok_strict_fail": 94,
+ "invalid_empty": 0,
+ "seconds": 174.3,
+ "peak_vram_mb": 718.6,
+ "subgroups": {
+  "in_distribution": {
+   "strict": 166,
+   "content": 260,
+   "n": 400
+  },
+  "unseen_number_range": {
+   "strict": 62,
+   "content": 62,
+   "n": 100
+  },
+  "unseen_template": {
+   "strict": 82,
+   "content": 82,
+   "n": 100
+  }
+ }
+}
