@@ -1,17 +1,14 @@
 # Genesis Round 4 Progress
 
-Updated: 2026-12-28 21:00 Asia/Shanghai
+Updated: 2026-12-28 23:42 Asia/Shanghai
 
 ## Done
-- 360M T3 pilot seed 42 for A, E, F trained and evaluated on hidden 600 and legacy 1080.
-- Metrics recorded in experiments/pilot_aef_s42/metrics.json.
-- Chinese report updated from real numbers.
+- 360M T3 A/E/F seed 42 trained and evaluated. Commit 6438b69.
+- Factor split B1 and Ev seed 42 trained and evaluated on hidden and legacy tests.
 
 ## Running
-- Factor group B1 seed 42 started 20:52 on RTX 5060. Do not duplicate.
-- Factor watcher should then train Ev seed 42.
+- Replication seed 43 group A started 23:39 via replicate_watcher. Then E/F seed 43 and seeds 44.
+- Do not start duplicates.
 
-## Next
-- Collect B1/Ev results.
-- Replicate seeds without rerunning identical A/E/F under new names.
-- Gemma 4 12B only after factor split has real results.
+## Later
+- Gemma 4 12B feasibility after replication progress. BF16 weights are about 23.9 GB, so full fine-tune cannot fit in 8 GB. bitsandbytes was missing. No Gemma result yet.

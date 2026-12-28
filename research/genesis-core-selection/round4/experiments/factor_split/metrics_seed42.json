@@ -1,0 +1,157 @@
+{
+  "experiment": "round4-factor-split-seed42",
+  "label": "pilot_single_seed_not_final",
+  "student": "HuggingFaceTB/SmolLM2-360M-Instruct",
+  "train_mode": "T3_full",
+  "seed": 42,
+  "device": "NVIDIA GeForce RTX 5060",
+  "note": "B1 is unfiltered single-teacher answers, including wrong answers. Ev is one verified teacher output per covered question, isolating repeated rows in E. A0/E1/F1 are the already trained A/E/F and were not rerun.",
+  "groups": {
+    "B1": {
+      "meaning": "single-teacher answer only, unfiltered",
+      "train": {
+        "rows": 1000,
+        "unique_questions": 1000,
+        "global_step": 1934,
+        "epochs_completed_equiv": 1.934,
+        "nonpad_tokens_seen_est": 145272,
+        "completion_tokens_seen_est": 19707,
+        "train_seconds": 4248.2,
+        "peak_vram_mb": 3097.1,
+        "train_loss": 0.08839118733401136,
+        "n_params": 361821120,
+        "n_trainable": 361821120,
+        "data_sha256": "be99a3db3cbc5a61466f1eb84905a336847f2f37ead0c2966daf16bc2a4740af"
+      },
+      "hidden": {
+        "n": 600,
+        "strict_correct": 320,
+        "content_correct": 336,
+        "strict_acc": 0.5333333333333333,
+        "content_acc": 0.56,
+        "has_answer_line": 543,
+        "content_ok_strict_fail": 16,
+        "seconds": 208.13,
+        "peak_vram_mb": 718.6,
+        "subgroups": {
+          "in_distribution": {
+            "strict": 174,
+            "content": 189,
+            "n": 400
+          },
+          "unseen_number_range": {
+            "strict": 67,
+            "content": 67,
+            "n": 100
+          },
+          "unseen_template": {
+            "strict": 79,
+            "content": 80,
+            "n": 100
+          }
+        }
+      },
+      "legacy_test": {
+        "n": 1080,
+        "strict_correct": 483,
+        "content_correct": 483,
+        "strict_acc": 0.44722222222222224,
+        "content_acc": 0.44722222222222224,
+        "has_answer_line": 1080,
+        "content_ok_strict_fail": 0,
+        "seconds": 542.75,
+        "peak_vram_mb": 718.5,
+        "subgroups": {
+          "new_family": {
+            "strict": 64,
+            "content": 64,
+            "n": 200
+          },
+          "same_family_more": {
+            "strict": 334,
+            "content": 334,
+            "n": 685
+          },
+          "stage1_195": {
+            "strict": 85,
+            "content": 85,
+            "n": 195
+          }
+        }
+      }
+    },
+    "Ev": {
+      "meaning": "verified teacher output, one row per covered question",
+      "train": {
+        "rows": 843,
+        "unique_questions": 843,
+        "global_step": 1846,
+        "epochs_completed_equiv": 2.1898,
+        "nonpad_tokens_seen_est": 145278,
+        "completion_tokens_seen_est": 27011,
+        "train_seconds": 3985.8,
+        "peak_vram_mb": 3153,
+        "train_loss": 0.09052177375729396,
+        "n_params": 361821120,
+        "n_trainable": 361821120,
+        "data_sha256": "18a490e5c40d158501b0316c9ca45809fadb22d3934e79e680231d5376e61dd7"
+      },
+      "hidden": {
+        "n": 600,
+        "strict_correct": 153,
+        "content_correct": 402,
+        "strict_acc": 0.255,
+        "content_acc": 0.67,
+        "has_answer_line": 200,
+        "content_ok_strict_fail": 249,
+        "seconds": 321.79,
+        "peak_vram_mb": 719.1,
+        "subgroups": {
+          "in_distribution": {
+            "strict": 85,
+            "content": 241,
+            "n": 400
+          },
+          "unseen_number_range": {
+            "strict": 64,
+            "content": 65,
+            "n": 100
+          },
+          "unseen_template": {
+            "strict": 4,
+            "content": 96,
+            "n": 100
+          }
+        }
+      },
+      "legacy_test": {
+        "n": 1080,
+        "strict_correct": 603,
+        "content_correct": 611,
+        "strict_acc": 0.5583333333333333,
+        "content_acc": 0.5657407407407408,
+        "has_answer_line": 1037,
+        "content_ok_strict_fail": 8,
+        "seconds": 673.2,
+        "peak_vram_mb": 721,
+        "subgroups": {
+          "new_family": {
+            "strict": 85,
+            "content": 91,
+            "n": 200
+          },
+          "same_family_more": {
+            "strict": 415,
+            "content": 417,
+            "n": 685
+          },
+          "stage1_195": {
+            "strict": 103,
+            "content": 103,
+            "n": 195
+          }
+        }
+      }
+    }
+  }
+}
