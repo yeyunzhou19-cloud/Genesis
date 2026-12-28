@@ -1,0 +1,111 @@
+{
+  "model_id": "openai/gpt-oss-120b",
+  "fetched_at": "2026-12-29T03:07:38+08:00",
+  "source": "https://huggingface.co/api/models/openai/gpt-oss-120b?blobs=true",
+  "sha": "b5c939de8f754692c1647ca79fbf85e8c1e70f8a",
+  "lastModified": "2025-08-26T17:25:03.000Z",
+  "createdAt": "2025-08-04T22:33:06.000Z",
+  "gated": false,
+  "card_license": "apache-2.0",
+  "weight_files": [
+    {
+      "path": "metal/model.bin",
+      "size": 65238253568
+    },
+    {
+      "path": "model-00000-of-00014.safetensors",
+      "size": 4625017896
+    },
+    {
+      "path": "model-00001-of-00014.safetensors",
+      "size": 4115586736
+    },
+    {
+      "path": "model-00002-of-00014.safetensors",
+      "size": 4625017888
+    },
+    {
+      "path": "model-00003-of-00014.safetensors",
+      "size": 4115586752
+    },
+    {
+      "path": "model-00004-of-00014.safetensors",
+      "size": 4625017896
+    },
+    {
+      "path": "model-00005-of-00014.safetensors",
+      "size": 4115586696
+    },
+    {
+      "path": "model-00006-of-00014.safetensors",
+      "size": 4625017856
+    },
+    {
+      "path": "model-00007-of-00014.safetensors",
+      "size": 4060267176
+    },
+    {
+      "path": "model-00008-of-00014.safetensors",
+      "size": 4625017896
+    },
+    {
+      "path": "model-00009-of-00014.safetensors",
+      "size": 4170906304
+    },
+    {
+      "path": "model-00010-of-00014.safetensors",
+      "size": 4625017896
+    },
+    {
+      "path": "model-00011-of-00014.safetensors",
+      "size": 4115586752
+    },
+    {
+      "path": "model-00012-of-00014.safetensors",
+      "size": 4064660808
+    },
+    {
+      "path": "model-00013-of-00014.safetensors",
+      "size": 4625017896
+    },
+    {
+      "path": "model-00014-of-00014.safetensors",
+      "size": 4115586736
+    },
+    {
+      "path": "original/model--00001-of-00007.safetensors",
+      "size": 10544040680
+    },
+    {
+      "path": "original/model--00002-of-00007.safetensors",
+      "size": 10488721680
+    },
+    {
+      "path": "original/model--00003-of-00007.safetensors",
+      "size": 10488721688
+    },
+    {
+      "path": "original/model--00004-of-00007.safetensors",
+      "size": 10488721672
+    },
+    {
+      "path": "original/model--00005-of-00007.safetensors",
+      "size": 10488721680
+    },
+    {
+      "path": "original/model--00006-of-00007.safetensors",
+      "size": 10433402600
+    },
+    {
+      "path": "original/model--00007-of-00007.safetensors",
+      "size": 2316539800
+    }
+  ],
+  "bytes_by_dir": {
+    "metal": 65238253568,
+    "(root)": 65248893184,
+    "original": 65248869800
+  },
+  "serving_weight_bytes_root_safetensors": 65248893184,
+  "evidence_label": "已实际执行（仅元数据，未下载权重）"
+}

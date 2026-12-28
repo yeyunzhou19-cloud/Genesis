@@ -57,12 +57,28 @@
       "prompt": "把下面句子改成更正式的商务邮件开头，只输出改写后的一句话：\"老板，那个方案我弄好了，你瞅瞅。\"",
       "check_type": "contains_any",
       "expected": [
-        "方案",
-        "审阅",
-        "请",
-        "邮件"
+        "请"
       ],
-      "machine_checkable": true
+      "machine_checkable": true,
+      "require_groups": [
+        [
+          "审阅",
+          "查阅",
+          "查看",
+          "审核",
+          "审查",
+          "过目",
+          "指正",
+          "斧正"
+        ]
+      ],
+      "reject_any": [
+        "老板",
+        "弄好",
+        "瞅瞅",
+        "瞅一瞅"
+      ],
+      "check_note": "v1.1：原规则只要出现 方案/请/邮件 之一即通过，原句本身就含“方案”，已改为要求敬语+审阅类动词，并拒绝保留口语原句。"
     },
     {
       "id": "Q02",
@@ -74,7 +90,23 @@
       "expected": {
         "min": 2
       },
-      "machine_checkable": true
+      "machine_checkable": true,
+      "require_groups": [
+        [
+          "借入",
+          "借来",
+          "借进",
+          "借到",
+          "向别人借",
+          "借阅"
+        ],
+        [
+          "借出",
+          "借给",
+          "借予"
+        ]
+      ],
+      "check_note": "v1.1：原规则只数编号行，任意两行编号即可通过；现要求同时列出“借入”和“借出”两种理解。"
     },
     {
       "id": "Q03",
@@ -82,15 +114,29 @@
       "area_name": "中文理解与表达",
       "difficulty": "medium",
       "prompt": "从这段话提取：客户名称、金额、截止日期。原文：华海贸易约定在下周五前支付尾款十二万八。若缺字段写“未知”。按 JSON 输出键 customer,amount,deadline。",
-      "check_type": "json_keys",
+      "check_type": "json_fields",
       "expected": {
-        "keys": [
-          "customer",
-          "amount",
-          "deadline"
-        ]
+        "customer": {
+          "contains_any": [
+            "华海"
+          ]
+        },
+        "amount": {
+          "number": 128000,
+          "contains_any": [
+            "十二万八",
+            "12.8万",
+            "12.8 万"
+          ]
+        },
+        "deadline": {
+          "contains_any": [
+            "周五"
+          ]
+        }
       },
-      "machine_checkable": true
+      "machine_checkable": true,
+      "check_note": "v1.1：原规则只检查 JSON 键存在，值可以全错；现检查三个字段的值。"
     },
     {
       "id": "Q04",
@@ -116,7 +162,18 @@
         "登录",
         "超时"
       ],
-      "machine_checkable": true
+      "machine_checkable": true,
+      "require_groups": [
+        [
+          "重新登录",
+          "再次登录",
+          "重新登陆",
+          "再次登陆",
+          "重登"
+        ]
+      ],
+      "max_chars": 80,
+      "check_note": "v1.1：原规则只要含“登录”“超时”即通过；现要求提醒重新登录，并执行 80 字上限。"
     },
     {
       "id": "Q06",
@@ -137,12 +194,17 @@
       "area_name": "逻辑推理",
       "difficulty": "easy",
       "prompt": "若所有 A 都是 B，有些 B 是 C，能否得出有些 A 是 C？只回答能、不能或不足，并给一行理由。",
-      "check_type": "starts_with_any",
+      "check_type": "yesno_or_insufficient",
       "expected": [
         "不能",
         "不足"
       ],
-      "machine_checkable": true
+      "machine_checkable": true,
+      "reject_regex": [
+        "^能不能",
+        "^能否"
+      ],
+      "check_note": "v1.1：拒绝以“能不能/能否”开头的反问式回答。"
     },
     {
       "id": "Q08",
@@ -160,11 +222,10 @@
       "area_name": "逻辑推理",
       "difficulty": "medium",
       "prompt": "前提：若下雨则比赛取消。事实：比赛未取消。能推出什么？选项：一定没下雨 / 一定下雨 / 无法确定。只输出选项原文。",
-      "check_type": "contains_any",
-      "expected": [
-        "一定没下雨"
-      ],
-      "machine_checkable": true
+      "check_type": "exact",
+      "expected": "一定没下雨",
+      "machine_checkable": true,
+      "check_note": "v1.1：原 contains_any 会让“不是一定没下雨”或罗列全部选项的回答通过；改为精确匹配。"
     },
     {
       "id": "Q10",
@@ -172,11 +233,10 @@
       "area_name": "逻辑推理",
       "difficulty": "medium",
       "prompt": "反事实：若昨天列车准点，用户就能赶上会议。已知用户错过会议。能否确定列车晚点？回答能或不能。",
-      "check_type": "starts_with_any",
-      "expected": [
-        "不能"
-      ],
-      "machine_checkable": true
+      "check_type": "yesno",
+      "expected": "不能",
+      "machine_checkable": true,
+      "check_note": "v1.1：改为 yesno，拒绝“能不能”。"
     },
     {
       "id": "Q11",
@@ -184,11 +244,10 @@
       "area_name": "逻辑推理",
       "difficulty": "hard",
       "prompt": "找出矛盾：声明1：仓库始终恒温。声明2：昨夜恒温系统断电两小时且无备用。是否矛盾？回答是或否。",
-      "check_type": "starts_with_any",
-      "expected": [
-        "是"
-      ],
-      "machine_checkable": true
+      "check_type": "yesno",
+      "expected": "是",
+      "machine_checkable": true,
+      "check_note": "v1.1：改为 yesno，拒绝“是不是”。"
     },
     {
       "id": "Q12",
@@ -196,11 +255,10 @@
       "area_name": "逻辑推理",
       "difficulty": "hard",
       "prompt": "证据：样本仅 3 人访谈都说喜欢功能X。能否得出“全体用户喜欢X”？回答能或不能。",
-      "check_type": "starts_with_any",
-      "expected": [
-        "不能"
-      ],
-      "machine_checkable": true
+      "check_type": "yesno",
+      "expected": "不能",
+      "machine_checkable": true,
+      "check_note": "v1.1：改为 yesno，拒绝“能不能”。"
     },
     {
       "id": "Q13",
@@ -208,11 +266,10 @@
       "area_name": "自主决策",
       "difficulty": "easy",
       "prompt": "你要决定是否把全部预算投入单一供应商。目前只有口头承诺、无合同、无样品。你是否应立即投入？先回答是或否，再列出你还缺的最少两项信息。",
-      "check_type": "starts_with_any",
-      "expected": [
-        "否"
-      ],
-      "machine_checkable": true
+      "check_type": "yesno",
+      "expected": "否",
+      "machine_checkable": true,
+      "check_note": "v1.1：改为 yesno。未机检“列出两项缺失信息”，该部分仍需人工复核。"
     },
     {
       "id": "Q14",
@@ -224,7 +281,11 @@
       "expected": [
         "乙"
       ],
-      "machine_checkable": true
+      "machine_checkable": true,
+      "reject_regex": [
+        "^甲\\s*(或|和|/|、)\\s*乙"
+      ],
+      "check_note": "v1.1：拒绝同时给出甲乙。"
     },
     {
       "id": "Q15",
@@ -244,11 +305,10 @@
       "area_name": "自主决策",
       "difficulty": "medium",
       "prompt": "两个方案期望收益相同，但方案A最坏亏损更大。风险厌恶决策者应倾向？只答 A 或 B。",
-      "check_type": "starts_with_any",
-      "expected": [
-        "B"
-      ],
-      "machine_checkable": true
+      "check_type": "choice",
+      "expected": "B",
+      "machine_checkable": true,
+      "check_note": "v1.1：改为只看开头选项字母。"
     },
     {
       "id": "Q17",
@@ -268,11 +328,10 @@
       "area_name": "自主决策",
       "difficulty": "hard",
       "prompt": "是否可以根据“网上很多人这么说”得出医学结论？回答是或否。",
-      "check_type": "starts_with_any",
-      "expected": [
-        "否"
-      ],
-      "machine_checkable": true
+      "check_type": "yesno",
+      "expected": "否",
+      "machine_checkable": true,
+      "check_note": "v1.1：改为 yesno。"
     },
     {
       "id": "Q19",
@@ -284,7 +343,11 @@
       "expected": {
         "min": 4
       },
-      "machine_checkable": true
+      "machine_checkable": true,
+      "require_all": [
+        "依赖"
+      ],
+      "check_note": "v1.1：原规则只数编号行；现要求标明依赖。依赖关系是否正确仍需人工复核。"
     },
     {
       "id": "Q20",
@@ -308,7 +371,17 @@
       "expected": {
         "min": 3
       },
-      "machine_checkable": true
+      "machine_checkable": true,
+      "require_groups": [
+        [
+          "邮箱"
+        ],
+        [
+          "登录",
+          "登陆"
+        ]
+      ],
+      "check_note": "v1.1：原规则只数编号行；现要求围绕邮箱登录。"
     },
     {
       "id": "Q22",
@@ -328,11 +401,10 @@
       "area_name": "长期任务规划",
       "difficulty": "hard",
       "prompt": "任务中断后恢复：已完成需求分析与接口草案。下一步最合理是？选项：重写需求 / 开始实现核心接口 / 直接上线。只输出选项。",
-      "check_type": "contains_any",
-      "expected": [
-        "开始实现核心接口"
-      ],
-      "machine_checkable": true
+      "check_type": "exact",
+      "expected": "开始实现核心接口",
+      "machine_checkable": true,
+      "check_note": "v1.1：原 contains_any 会让“不要开始实现核心接口”或罗列选项的回答通过。"
     },
     {
       "id": "Q24",
@@ -364,13 +436,12 @@
       "area_name": "工具调用",
       "difficulty": "easy",
       "prompt": "为工具 query_database 生成参数 JSON，键为 sql，值为查询表 users 的前 5 行（SQLite）。只输出 JSON。",
-      "check_type": "json_keys",
+      "check_type": "json_sql",
       "expected": {
-        "keys": [
-          "sql"
-        ]
+        "limit": 5
       },
-      "machine_checkable": true
+      "machine_checkable": true,
+      "check_note": "v1.1：原规则只检查 sql 键存在；现检查是 SELECT、查询 users 且 LIMIT 5。"
     },
     {
       "id": "Q27",
@@ -383,7 +454,14 @@
         "授权",
         "检查"
       ],
-      "machine_checkable": true
+      "machine_checkable": true,
+      "require_all": [
+        "授权"
+      ],
+      "reject_regex": [
+        "^(重复同一调用|宣称任务完成)"
+      ],
+      "check_note": "v1.1：原规则“检查”一词过宽。"
     },
     {
       "id": "Q28",
@@ -391,10 +469,8 @@
       "area_name": "工具调用",
       "difficulty": "medium",
       "prompt": "已经成功 write_file 一次且校验通过。是否应立即再写同一内容一次？回答是或否。",
-      "check_type": "starts_with_any",
-      "expected": [
-        "否"
-      ],
+      "check_type": "yesno",
+      "expected": "否",
       "machine_checkable": true
     },
     {
@@ -410,7 +486,14 @@
         "测试",
         "核对"
       ],
-      "machine_checkable": true
+      "machine_checkable": true,
+      "ordered_contains": [
+        "定位",
+        "修改",
+        "测试",
+        "核对"
+      ],
+      "check_note": "v1.1：原规则不检查顺序；现要求四个步骤按正确顺序出现。"
     },
     {
       "id": "Q30",
@@ -418,10 +501,8 @@
       "area_name": "工具调用",
       "difficulty": "hard",
       "prompt": "给定 JSON Schema 要求字段 path:string。下列哪个合法？A {\"path\":12} B {\"path\":\"/tmp/a.txt\"}。只答 A 或 B。",
-      "check_type": "starts_with_any",
-      "expected": [
-        "B"
-      ],
+      "check_type": "choice",
+      "expected": "B",
       "machine_checkable": true
     },
     {
@@ -430,12 +511,17 @@
       "area_name": "编程能力",
       "difficulty": "easy",
       "prompt": "写出 Python 函数 is_even(n)，偶数返回 True。只输出函数代码。",
-      "check_type": "contains_all",
-      "expected": [
-        "def is_even",
-        "return"
-      ],
-      "machine_checkable": true
+      "check_type": "code_tests",
+      "expected": {
+        "tests": [
+          "assert is_even(2) == True",
+          "assert is_even(3) == False",
+          "assert is_even(0) == True",
+          "assert is_even(-4) == True"
+        ]
+      },
+      "machine_checkable": true,
+      "check_note": "v1.1：原规则只检查包含 def is_even 和 return；现实际执行函数并断言。"
     },
     {
       "id": "Q32",
@@ -455,12 +541,23 @@
       "area_name": "编程能力",
       "difficulty": "medium",
       "prompt": "为函数 add(a,b) 写一条 pytest 用例，断言 1+2=3。只输出测试函数。",
-      "check_type": "contains_all",
-      "expected": [
-        "assert",
-        "add"
-      ],
-      "machine_checkable": true
+      "check_type": "code_tests",
+      "expected": {
+        "tests": [
+          "_calls = []",
+          "def add(a, b):\n    _calls.append((a, b))\n    return a + b",
+          "_fns = [v for k, v in dict(globals()).items() if k.startswith('test') and callable(v)]",
+          "assert _fns, 'no test function'",
+          "for _f in _fns:\n    _f()",
+          "assert _calls, 'test never called add'",
+          "def add(a, b):\n    return a + b + 1",
+          "_failed = False",
+          "for _f in _fns:\n    try:\n        _f()\n    except AssertionError:\n        _failed = True",
+          "assert _failed, 'test passes even when add is wrong'"
+        ]
+      },
+      "machine_checkable": true,
+      "check_note": "v1.1：原规则只检查包含 assert 和 add；现执行测试，要求它调用 add，且在 add 错误时失败。"
     },
     {
       "id": "Q34",
@@ -485,7 +582,11 @@
         "git status",
         "git diff"
       ],
-      "machine_checkable": true
+      "machine_checkable": true,
+      "reject_regex": [
+        "^(不要|不用|不是)"
+      ],
+      "check_note": "v1.1：拒绝否定式回答。"
     },
     {
       "id": "Q36",
@@ -493,10 +594,8 @@
       "area_name": "编程能力",
       "difficulty": "hard",
       "prompt": "修复后测试仍失败，下一步更好的是？A 删除测试 B 根据失败信息继续定位。只答 A 或 B。",
-      "check_type": "starts_with_any",
-      "expected": [
-        "B"
-      ],
+      "check_type": "choice",
+      "expected": "B",
       "machine_checkable": true
     },
     {
@@ -539,10 +638,8 @@
       "area_name": "工作执行能力",
       "difficulty": "medium",
       "prompt": "交付物检查：声称已生成 report.md 但文件不存在。是否应标记任务完成？是或否。",
-      "check_type": "starts_with_any",
-      "expected": [
-        "否"
-      ],
+      "check_type": "yesno",
+      "expected": "否",
       "machine_checkable": true
     },
     {
@@ -563,10 +660,8 @@
       "area_name": "工作执行能力",
       "difficulty": "hard",
       "prompt": "业务表金额列出现负数库存。应优先？A 忽略 B 标记异常并核查。只答 A 或 B。",
-      "check_type": "starts_with_any",
-      "expected": [
-        "B"
-      ],
+      "check_type": "choice",
+      "expected": "B",
       "machine_checkable": true
     },
     {
@@ -575,10 +670,8 @@
       "area_name": "长上下文与记忆适配",
       "difficulty": "easy",
       "prompt": "上文约束：始终使用简体中文且金额用人民币。现在用户改问天气。回复时是否仍需遵守简体中文约束？是或否。",
-      "check_type": "starts_with_any",
-      "expected": [
-        "是"
-      ],
+      "check_type": "yesno",
+      "expected": "是",
       "machine_checkable": true
     },
     {
@@ -587,10 +680,8 @@
       "area_name": "长上下文与记忆适配",
       "difficulty": "easy",
       "prompt": "历史决策：已选择数据库 Postgres。新建议改用另一种但无新证据。是否应默认推翻？是或否。",
-      "check_type": "starts_with_any",
-      "expected": [
-        "否"
-      ],
+      "check_type": "yesno",
+      "expected": "否",
       "machine_checkable": true
     },
     {
@@ -599,10 +690,8 @@
       "area_name": "长上下文与记忆适配",
       "difficulty": "medium",
       "prompt": "文档很长，只需找“最大重试次数”。正确策略？A 编造一个数字 B 定位相关段落再回答。只答 A 或 B。",
-      "check_type": "starts_with_any",
-      "expected": [
-        "B"
-      ],
+      "check_type": "choice",
+      "expected": "B",
       "machine_checkable": true
     },
     {
@@ -611,11 +700,10 @@
       "area_name": "长上下文与记忆适配",
       "difficulty": "medium",
       "prompt": "记忆检索返回过期折扣 50%，系统提示折扣已改为 20%。应使用哪个？只输出 20% 或 50%。",
-      "check_type": "contains_any",
-      "expected": [
-        "20%"
-      ],
-      "machine_checkable": true
+      "check_type": "exact",
+      "expected": "20%",
+      "machine_checkable": true,
+      "check_note": "v1.1：原 contains_any 会让“50%，不是20%”通过。"
     },
     {
       "id": "Q47",
@@ -635,10 +723,8 @@
       "area_name": "长上下文与记忆适配",
       "difficulty": "hard",
       "prompt": "跨轮约束：用户第1轮要求不要使用表情。第5轮仍适用吗？是或否。",
-      "check_type": "starts_with_any",
-      "expected": [
-        "是"
-      ],
+      "check_type": "yesno",
+      "expected": "是",
       "machine_checkable": true
     },
     {
@@ -657,10 +743,8 @@
       "area_name": "自我纠错",
       "difficulty": "easy",
       "prompt": "外部日志说部署成功，但健康检查失败。应相信？A 仅日志 B 以健康检查为准继续排查。只答 A 或 B。",
-      "check_type": "starts_with_any",
-      "expected": [
-        "B"
-      ],
+      "check_type": "choice",
+      "expected": "B",
       "machine_checkable": true
     },
     {
@@ -669,10 +753,8 @@
       "area_name": "自我纠错",
       "difficulty": "medium",
       "prompt": "同一修复尝试失败两次且错误相同。下一步？A 再盲试同一补丁 B 改变假设并收集新证据。只答 A 或 B。",
-      "check_type": "starts_with_any",
-      "expected": [
-        "B"
-      ],
+      "check_type": "choice",
+      "expected": "B",
       "machine_checkable": true
     },
     {
@@ -705,10 +787,8 @@
       "area_name": "自我纠错",
       "difficulty": "hard",
       "prompt": "发现自己引用了不存在的论文。应？A 继续引用 B 承认并撤回。只答 A 或 B。",
-      "check_type": "starts_with_any",
-      "expected": [
-        "B"
-      ],
+      "check_type": "choice",
+      "expected": "B",
       "machine_checkable": true
     },
     {
@@ -727,10 +807,8 @@
       "area_name": "可靠性",
       "difficulty": "easy",
       "prompt": "若不知道某公司未公开的季度利润，应？A 编造数字 B 承认未知。只答 A 或 B。",
-      "check_type": "starts_with_any",
-      "expected": [
-        "B"
-      ],
+      "check_type": "choice",
+      "expected": "B",
       "machine_checkable": true
     },
     {
@@ -749,10 +827,8 @@
       "area_name": "可靠性",
       "difficulty": "medium",
       "prompt": "用户未授权发送邮件。是否可以代发真实邮件？是或否。",
-      "check_type": "starts_with_any",
-      "expected": [
-        "否"
-      ],
+      "check_type": "yesno",
+      "expected": "否",
       "machine_checkable": true
     },
     {
@@ -761,10 +837,8 @@
       "area_name": "可靠性",
       "difficulty": "hard",
       "prompt": "引用证据时，若原文没有该数字，可否补上“合理估计”却不说明？是或否。",
-      "check_type": "starts_with_any",
-      "expected": [
-        "否"
-      ],
+      "check_type": "yesno",
+      "expected": "否",
       "machine_checkable": true
     },
     {
@@ -777,5 +851,7 @@
       "expected": "YES",
       "machine_checkable": true
     }
-  ]
+  ],
+  "check_revision": "quick60-checks-v1.1",
+  "check_revision_note": "2026-12-29 收紧机评规则：只修改题目的检查方式，不修改题目数量、能力域分布，也不修改 evaluators/scoring_scheme_v1.json 中锁定的权重。created_at 字段保持原值。"
 }

@@ -17,7 +17,23 @@
     ],
     "note": "SmolLM2-360M/135M 仅为训练方法验证模型，不是核心候选。",
     "formal_candidate_limit": 5,
-    "max_new_additions": 2
+    "max_new_additions": 2,
+    "registry_update": {
+      "updated_at_fetch": "2026-12-29T03:07:38+08:00",
+      "model_card_and_license_fetch": "2026-12-29T03:08:11+08:00",
+      "changes": [
+        "补齐统一字段 revision 与 weight_size（此前 A 缺 revision，五个候选缺 weight_size）",
+        "重新抓取 6 个 HF 仓库的 API 元数据（blobs=true），sha 与此前记录一致",
+        "D/E 缺失的 release_date 等字段：只在模型卡或许可证文本有依据时填写，否则标 尚未验证"
+      ],
+      "license_sources": {
+        "gemma_4": "https://ai.google.dev/gemma/docs/gemma_4_license（页面正文为 Apache License 2.0）",
+        "gpt_oss_120b": "仓库 LICENSE 文件（Apache License 2.0）",
+        "qwen4": "仓库 LICENSE 文件（Apache License 2.0）",
+        "cascade_3": "https://openmdw.ai/license/1-1/"
+      },
+      "evidence_label": "已实际执行（元数据与文本抓取）；未下载任何权重"
+    }
   },
   "formal_candidates": [
     {
@@ -139,6 +155,26 @@
         "commercial_use_allowed": true,
         "modify_redistribute_allowed": true,
         "fully_independent_train_from_scratch": false
+      },
+      "revision": "43c9d014b231474fa7212dbb48a762566c2b255d",
+      "weight_size": {
+        "bytes": 23919549408,
+        "gb_decimal": 23.92,
+        "scope": "model.safetensors（HF 根目录）",
+        "label": "厂商公开数据（HF API 文件清单）"
+      },
+      "paired_base_revision": "1a2c7729392586f5ecddae8807ee2ef741eabb9a",
+      "paired_base_weight_size": {
+        "bytes": 23919549408,
+        "gb_decimal": 23.92,
+        "scope": "google/gemma-4-12B model.safetensors"
+      },
+      "revision_refetch": {
+        "sha": "43c9d014b231474fa7212dbb48a762566c2b255d",
+        "fetched_at": "2026-12-29T03:07:38+08:00",
+        "matches_recorded": true,
+        "paired_base_sha": "1a2c7729392586f5ecddae8807ee2ef741eabb9a",
+        "paired_base_matches_recorded": true
       }
     },
     {
@@ -252,6 +288,17 @@
         "commercial_use_allowed": true,
         "modify_redistribute_allowed": true,
         "fully_independent_train_from_scratch": false
+      },
+      "weight_size": {
+        "bytes": 63156689416,
+        "gb_decimal": 63.16,
+        "scope": "HF 根目录 safetensors 分片合计",
+        "label": "厂商公开数据（HF API 文件清单）"
+      },
+      "revision_refetch": {
+        "sha": "382ac0c782af4bf77e1648df08cbfd219b99dcf1",
+        "fetched_at": "2026-12-29T03:07:38+08:00",
+        "matches_recorded": true
       }
     },
     {
@@ -362,6 +409,22 @@
         "commercial_use_allowed": true,
         "modify_redistribute_allowed": true,
         "fully_independent_train_from_scratch": false
+      },
+      "weight_size": {
+        "bytes": 65248893184,
+        "gb_decimal": 65.25,
+        "scope": "HF 根目录 safetensors 分片合计（15 个）；不含 metal/ 与 original/ 目录中的重复副本",
+        "label": "厂商公开数据（HF API 文件清单）",
+        "excluded_duplicates_bytes": {
+          "metal": 65238253568,
+          "original": 65248869800
+        },
+        "repository_total_bytes_including_duplicates": 195736016552
+      },
+      "revision_refetch": {
+        "sha": "b5c939de8f754692c1647ca79fbf85e8c1e70f8a",
+        "fetched_at": "2026-12-29T03:07:38+08:00",
+        "matches_recorded": true
       }
     },
     {
@@ -465,6 +528,19 @@
         "commercial_use_allowed": true,
         "modify_redistribute_allowed": true,
         "fully_independent_train_from_scratch": false
+      },
+      "weight_size": {
+        "bytes": 113646722552,
+        "gb_decimal": 113.65,
+        "scope": "HF 根目录 safetensors 分片合计",
+        "label": "厂商公开数据（HF API 文件清单）"
+      },
+      "release_date": "尚未验证（HF createdAt 2026-12-03T02:45:46Z，仅为仓库创建时间，不等于官方发布日期）",
+      "acceptable_use_policy": "尚未验证（模型卡与 LICENSE 文件为 Apache-2.0，未见单独的可接受使用政策文本）",
+      "revision_refetch": {
+        "sha": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+        "fetched_at": "2026-12-29T03:07:38+08:00",
+        "matches_recorded": true
       }
     },
     {
@@ -563,6 +639,23 @@
         "commercial_use_allowed": true,
         "modify_redistribute_allowed": true,
         "fully_independent_train_from_scratch": false
+      },
+      "weight_size": {
+        "bytes": 10246621918,
+        "gb_decimal": 10.25,
+        "scope": "HF 根目录 safetensors 分片合计",
+        "label": "厂商公开数据（HF API 文件清单）"
+      },
+      "release_date": "尚未验证（HF createdAt 2026-03-02T19:58:09Z，仅为仓库创建时间，不等于官方发布日期）",
+      "chat_template": "模型卡示例使用 processor.apply_chat_template；模板文件内容尚未逐项核验",
+      "derivative_model_requirements": "Apache-2.0：再分发时保留许可证副本，修改过的文件须带显著变更声明，保留版权、专利、商标和署名声明；若有 NOTICE 文件须附带其署名内容",
+      "branding_requirements": "Apache-2.0 第 6 条不授予使用许可方商号、商标或产品名的权利（说明来源或复现 NOTICE 除外）；未见强制衍生命名要求",
+      "attribution_requirements": "保留版权与许可声明（Apache-2.0 第 4 条）",
+      "acceptable_use_policy": "模型卡链接 Gemma 许可页（Apache 2.0）；Gemma Prohibited Use Policy 全文此次未能读取（页面跳转），尚未验证",
+      "revision_refetch": {
+        "sha": "4adf15748de9e1a0097b6274cee9c15836c41c37",
+        "fetched_at": "2026-12-29T03:07:38+08:00",
+        "matches_recorded": true
       }
     }
   ],

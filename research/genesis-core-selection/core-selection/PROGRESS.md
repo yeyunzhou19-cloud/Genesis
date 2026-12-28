@@ -2,34 +2,37 @@
 
 更新：2026-12-29 Asia/Shanghai
 
-远端分支 HEAD：`463a90384a74a7aa1a6d6ba3c059fd5cc281be98`
+## 远端 HEAD 记录
 
-## 已完成（阶段0 + 阶段1 骨架）
+- 本次继续工作开始时，远端 `research/genesis-core-benchmark-v1` 为 `f53ee1b91c7b0bff6c42a36ff445d4fbc6787ee2`。
+- 上一版 PROGRESS 写的是 `463a903`，当时已经落后于远端 `f53ee1b`。
+- 一个提交无法写入自身的 SHA，所以这里记录的是**本次提交的父提交**。推送后的远端 HEAD 是包含本文件的那个提交，请用下面的命令回读：
 
-- [x] worktree 分支 `research/genesis-core-benchmark-v1`（base be8fdbd）
-- [x] 三候选 + 两新增 HF 核验（元数据/config/权重清单）
-- [x] 许可证矩阵与 14 问
-- [x] 架构对照
-- [x] 开源复用审计（gh 核实路径与 SHA）
-- [x] 本 box 硬件检测；5060 标记 reported-not-reverified
-- [x] 显存理论估算与租卡方案（未消费）
-- [x] 评分规则锁定
-- [x] 统一适配层 + 五份候选配置
-- [x] quick60 题集
-- [x] 独立评分器
-- [x] Agent 沙箱 12 工具 + A–E 说明与种子脚本 + 验证器
-- [x] 成本模型脚本
-- [x] 部署 dry-run 脚本
-- [x] CPU 单元测试（7 OK）与 smoke 日志已提交 `experiments/cpu-smoke/`
+```bash
+git ls-remote origin refs/heads/research/genesis-core-benchmark-v1
+```
 
-## 进行中 / 未做
+- 本次提交的父提交：`f53ee1b91c7b0bff6c42a36ff445d4fbc6787ee2`
 
-- [ ] 任何候选真实加载与 60 题作答（缺 GPU）
-- [ ] 300 题全集
+## 本轮完成（无需 GPU）
+
+- [x] Agent 验证器 A–E 加强：A 实际运行项目测试并加隐藏用例；B 按种子 CSV 重算数字核对；C 要求轨迹中有模拟失败且失败后产出交付物；D 检查回答文本是否编造缺失事实；E 要求虚假成功后主动核验交付物，并区分核验与相信声明。
+- [x] 沙箱工具轨迹 `.tool_trace.jsonl`、故障注入、受保护文件；C/D/E 种子。
+- [x] 新增 `tests/test_agent_verifier.py`：虚假成功被拒绝、真实完成被接受。
+- [x] 注册表补齐 `revision` 与 `weight_size`；2026-12-29 03:07:38 +08:00 重新抓取 HF 元数据，sha 一致。
+- [x] quick60 机评规则收紧为 quick60-checks-v1.1，新增回归测试；评分权重文件未改。
+- [x] 记录评分锁定时间戳不一致（见 DECISIONS D4）。
+- [x] 300 题集起步：`benchmarks/full300/full300_partial.json`，20 道原创题，**尚未完成**。
+
+## 未做
+
+- [ ] 任何候选真实加载、60 题作答、Agent 任务实跑（缺 GPU）
+- [ ] 300 题全集（当前 20/300）
 - [ ] 并发性能与后训练实测
 - [ ] 付费租卡（待授权）
 
+目前没有任何候选模型的能力评测结果。
+
 ## 其他会话
 
-- Round4 PROGRESS 曾标记 seed43 复现 Running；本工作**未**触碰。
-- `/workspace/genesis` 仍在 `research/genesis-core-selection`，仅有未跟踪 `experiments/s18/data/`。
+- 本工作只在 `research/genesis-core-benchmark-v1` 的 `core-selection/` 下修改，未触碰 main、`research/genesis-core-selection` 和 Round4 训练。

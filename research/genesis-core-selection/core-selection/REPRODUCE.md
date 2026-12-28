@@ -20,3 +20,15 @@ python3 agent-sandbox/tasks/seed.py --root /tmp/genesis-sbx --task all
 ## 证据标签
 
 每份结果文件应标明：已实际执行 / 模拟验证 / 静态代码审计 / 厂商公开数据 / 理论估算 / 尚未验证。
+
+## 本轮新增测试
+
+```bash
+python3 -m unittest discover -s tests -v
+```
+
+包含原有 CPU 测试、`tests/test_agent_verifier.py`（沙箱验证器 A–E）和 `tests/test_quick60_checks.py`（quick60 机评规则与评分权重文件哈希）。
+
+## 注册表元数据复核
+
+重新抓取记录见 `evidence/hf-snapshots/*.refetch-20261229.json`（仅元数据，未下载权重）。

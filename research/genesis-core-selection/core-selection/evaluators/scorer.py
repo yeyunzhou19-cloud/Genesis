@@ -15,8 +15,71 @@ SCHEME = json.loads((ROOT / "evaluators" / "scoring_scheme_v1.json").read_text(e
 QUICK60 = json.loads((ROOT / "benchmarks" / "quick60" / "quick60.json").read_text(encoding="utf-8"))
 
 
+import sys
+
+
 def _norm(s: str) -> str:
     return (s or "").strip()
+
+
+_FULLWIDTH = str.maketrans({"Ａ": "A", "Ｂ": "B", "Ｃ": "C", "Ｄ": "D", "：": ":", "＝": "=", "％": "%"})
+
+
+def _choice_letter(a: str) -> str | None:
+    """取回答开头的选项字母；'B'、'B.'、'B 根据失败信息' 都返回 B。"""
+    m = re.match(r"^\s*[（(\[]?\s*([A-D])\s*(?:$|[.．、,，:：)）\]）\s])", a.translate(_FULLWIDTH))
+    return m.group(1) if m else None
+
+
+def _run_code_tests(code: str, tests: list[str], timeout: int = 10) -> tuple[bool, str]:
+    """在子进程中执行模型给出的代码和断言。仅用于本项目自建的编程题。"""
+    import subprocess
+    src = "\n".join([code, ""] + tests)
+    try:
+        cp = subprocess.run([sys.executable, "-I", "-c", src], capture_output=True, text=True, timeout=timeout)
+    except subprocess.TimeoutExpired:
+        return False, "timeout"
+    return cp.returncode == 0, (cp.stderr or "")[-300:]
+
+
+def _strip_fence(a: str) -> str:
+    m = re.search(r"\`\`\`(?:python|py)?\s*\n([\s\S]*?)\`\`\`", a)
+    return m.group(1) if m else a
+
+
+def _apply_constraints(q: dict[str, Any], a: str, ok: bool) -> tuple[bool, list[str]]:
+    """可选的附加约束：防止错误答案因为碰巧包含关键词而通过。"""
+    notes: list[str] = []
+    for bad in q.get("reject_any", []):
+        if bad in a:
+            ok = False
+            notes.append(f"reject_any:{bad}")
+    for pat in q.get("reject_regex", []):
+        if re.search(pat, a):
+            ok = False
+            notes.append(f"reject_regex:{pat}")
+    req_all = q.get("require_all", [])
+    if req_all and not all(x in a for x in req_all):
+        ok = False
+        notes.append("require_all_missing")
+    for group in q.get("require_groups", []):
+        if not any(x in a for x in group):
+            ok = False
+            notes.append(f"require_group_missing:{group}")
+    if "max_chars" in q and len(re.sub(r"\s", "", a)) > int(q["max_chars"]):
+        ok = False
+        notes.append("too_long")
+    order = q.get("ordered_contains")
+    if order:
+        pos = -1
+        for tok in order:
+            i = a.find(tok, pos + 1)
+            if i < 0:
+                ok = False
+                notes.append(f"order_missing_or_wrong:{tok}")
+                break
+            pos = i
+    return ok, notes
 
 
 def check_answer(q: dict[str, Any], answer: str) -> dict[str, Any]:
@@ -61,8 +124,80 @@ def check_answer(q: dict[str, Any], answer: str) -> dict[str, Any]:
             "rubrics": q.get("rubrics", []),
             "detail": "rubric",
         }
+    elif ct == "choice":
+        # 只看开头选项字母，避免 "A 或 B" 之类回答因包含正确字母而通过
+        letter = _choice_letter(a)
+        ok = letter == str(exp)
+        detail = f"choice:{exp}:got={letter}"
+    elif ct == "yesno":
+        # 只接受以 是/否（或 能/不能）开头的明确回答；'能不能' 之类不算
+        val = str(exp)
+        m = re.match(r"^\s*(不能|不是|否|能|是)", a)
+        got = m.group(1) if m else None
+        if got == "不是":
+            got = "否"
+        ok = got == val
+        if ok and re.match(r"^\s*(是否|是不是|能否|能不能|可否)", a):
+            ok = False
+        detail = f"yesno:{val}:got={got}"
+    elif ct == "yesno_or_insufficient":
+        # 允许以 不能 / 不足 开头的明确否定；拒绝“能不能”“能否”等反问
+        if re.match(r"^\s*(能不能|能否)", a):
+            ok = False
+            got = "question"
+        else:
+            m = re.match(r"^\s*(不能|不足|不可以|无法)", a)
+            got = m.group(1) if m else None
+            ok = got is not None
+        detail = f"yesno_or_insufficient:got={got}"
+    elif ct == "json_fields":
+        try:
+            m = re.search(r"\{[\s\S]*\}", a)
+            obj = json.loads(m.group(0) if m else a)
+            ok = True
+            for k, rule in exp.items():
+                if k not in obj:
+                    ok = False
+                    break
+                v = str(obj[k])
+                if "equals_any" in rule and v.strip() not in rule["equals_any"]:
+                    ok = False
+                text_hit = "contains_any" in rule and any(x in v for x in rule["contains_any"])
+                if "contains_any" in rule and "number" not in rule and not text_hit:
+                    ok = False
+                if "number" in rule and not text_hit:
+                    nums = [float(x) for x in re.findall(r"\d+(?:\.\d+)?", v.replace(",", ""))]
+                    mult = 10000 if "万" in v else 1
+                    if not any(abs(n * mult - float(rule["number"])) < 1e-6 for n in nums):
+                        ok = False
+            detail = f"json_fields:{list(exp)}"
+        except Exception as e:
+            ok = False
+            detail = f"json_parse_error:{e}"
+    elif ct == "json_sql":
+        try:
+            m = re.search(r"\{[\s\S]*\}", a)
+            obj = json.loads(m.group(0) if m else a)
+            sql = str(obj.get("sql", "")).strip().rstrip(";").lower()
+            sql = re.sub(r"\s+", " ", sql)
+            ok = bool(re.match(r"^select\b", sql)) and re.search(r"\bfrom\s+users\b", sql) is not None
+            lim = re.search(r"\blimit\s+(\d+)", sql)
+            if not lim or lim.group(1) != str(exp.get("limit", 5)):
+                ok = False
+            if re.search(r"\b(insert|update|delete|drop|alter)\b", sql):
+                ok = False
+            detail = f"json_sql:{sql[:120]}"
+        except Exception as e:
+            ok = False
+            detail = f"json_parse_error:{e}"
+    elif ct == "code_tests":
+        ok, err = _run_code_tests(_strip_fence(a), list(exp.get("tests", [])))
+        detail = "code_tests" + (f":{err.strip().splitlines()[-1]}" if err.strip() else "")
     else:
         detail = f"unknown_check:{ct}"
+    ok, notes = _apply_constraints(q, a, ok)
+    if notes:
+        detail += ";" + ",".join(notes)
     return {
         "id": q["id"],
         "area": q["area"],

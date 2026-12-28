@@ -1,0 +1,21 @@
+{
+  "model_id": "google/gemma-4-E2B-it",
+  "fetched_at": "2026-12-29T03:07:38+08:00",
+  "source": "https://huggingface.co/api/models/google/gemma-4-E2B-it?blobs=true",
+  "sha": "4adf15748de9e1a0097b6274cee9c15836c41c37",
+  "lastModified": "2026-11-03T16:10:29.000Z",
+  "createdAt": "2026-03-02T19:58:09.000Z",
+  "gated": false,
+  "card_license": "apache-2.0",
+  "weight_files": [
+    {
+      "path": "model.safetensors",
+      "size": 10246621918
+    }
+  ],
+  "bytes_by_dir": {
+    "(root)": 10246621918
+  },
+  "serving_weight_bytes_root_safetensors": 10246621918,
+  "evidence_label": "已实际执行（仅元数据，未下载权重）"
+}

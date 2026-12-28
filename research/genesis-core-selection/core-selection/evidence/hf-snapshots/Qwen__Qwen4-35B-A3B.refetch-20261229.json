@@ -1,0 +1,149 @@
+{
+  "model_id": "Qwen/Qwen4-35B-A3B",
+  "fetched_at": "2026-12-29T03:07:38+08:00",
+  "source": "https://huggingface.co/api/models/Qwen/Qwen4-35B-A3B?blobs=true",
+  "sha": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+  "lastModified": "2026-12-08T06:25:25.000Z",
+  "createdAt": "2026-12-03T02:45:46.000Z",
+  "gated": false,
+  "card_license": "apache-2.0",
+  "weight_files": [
+    {
+      "path": "model-00001-of-00033.safetensors",
+      "size": 3840087952
+    },
+    {
+      "path": "model-00002-of-00033.safetensors",
+      "size": 3840087968
+    },
+    {
+      "path": "model-00003-of-00033.safetensors",
+      "size": 3840087968
+    },
+    {
+      "path": "model-00004-of-00033.safetensors",
+      "size": 3840087968
+    },
+    {
+      "path": "model-00005-of-00033.safetensors",
+      "size": 3840087968
+    },
+    {
+      "path": "model-00006-of-00033.safetensors",
+      "size": 3840087968
+    },
+    {
+      "path": "model-00007-of-00033.safetensors",
+      "size": 3840087968
+    },
+    {
+      "path": "model-00008-of-00033.safetensors",
+      "size": 3840087968
+    },
+    {
+      "path": "model-00009-of-00033.safetensors",
+      "size": 3840087976
+    },
+    {
+      "path": "model-00010-of-00033.safetensors",
+      "size": 3840087976
+    },
+    {
+      "path": "model-00011-of-00033.safetensors",
+      "size": 3657863056
+    },
+    {
+      "path": "model-00012-of-00033.safetensors",
+      "size": 3758097088
+    },
+    {
+      "path": "model-00013-of-00033.safetensors",
+      "size": 3221226048
+    },
+    {
+      "path": "model-00014-of-00033.safetensors",
+      "size": 3221226048
+    },
+    {
+      "path": "model-00015-of-00033.safetensors",
+      "size": 3221226048
+    },
+    {
+      "path": "model-00016-of-00033.safetensors",
+      "size": 3221226048
+    },
+    {
+      "path": "model-00017-of-00033.safetensors",
+      "size": 3221291720
+    },
+    {
+      "path": "model-00018-of-00033.safetensors",
+      "size": 3221226048
+    },
+    {
+      "path": "model-00019-of-00033.safetensors",
+      "size": 3238003400
+    },
+    {
+      "path": "model-00020-of-00033.safetensors",
+      "size": 3223389032
+    },
+    {
+      "path": "model-00021-of-00033.safetensors",
+      "size": 3225420512
+    },
+    {
+      "path": "model-00022-of-00033.safetensors",
+      "size": 3221226048
+    },
+    {
+      "path": "model-00023-of-00033.safetensors",
+      "size": 3221242576
+    },
+    {
+      "path": "model-00024-of-00033.safetensors",
+      "size": 3221226048
+    },
+    {
+      "path": "model-00025-of-00033.safetensors",
+      "size": 3222274752
+    },
+    {
+      "path": "model-00026-of-00033.safetensors",
+      "size": 3221226048
+    },
+    {
+      "path": "model-00027-of-00033.safetensors",
+      "size": 3292529656
+    },
+    {
+      "path": "model-00028-of-00033.safetensors",
+      "size": 3223323344
+    },
+    {
+      "path": "model-00029-of-00033.safetensors",
+      "size": 3221291736
+    },
+    {
+      "path": "model-00030-of-00033.safetensors",
+      "size": 3221242576
+    },
+    {
+      "path": "model-00031-of-00033.safetensors",
+      "size": 3990681344
+    },
+    {
+      "path": "model-00032-of-00033.safetensors",
+      "size": 3983571640
+    },
+    {
+      "path": "model-00033-of-00033.safetensors",
+      "size": 1775812056
+    }
+  ],
+  "bytes_by_dir": {
+    "(root)": 113646722552
+  },
+  "serving_weight_bytes_root_safetensors": 113646722552,
+  "evidence_label": "已实际执行（仅元数据，未下载权重）"
+}
