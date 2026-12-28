@@ -23,3 +23,8 @@
 - 评分：`evaluators/full300_checker.py` 的 `score_full300(answers)`。rubric 题需人工评审。
 - 校验：`python3 benchmarks/full300/validate_full300.py`。
 - 下一步：人工抽查题目与答案；获得算力后先跑 quick60，再对剩余候选跑 full300。
+
+## GPT-OSS-120B 路线
+
+- 交接以 `gpt-oss-120b/HANDOFF.md` 为准。
+- 底座已定，停止扩大选型；保留历史资产。

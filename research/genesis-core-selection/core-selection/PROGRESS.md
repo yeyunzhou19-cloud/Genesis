@@ -57,3 +57,9 @@ git ls-remote origin refs/heads/research/genesis-core-benchmark-v1
 - [x] `research/full-usable-model-survey-2026-12-29.md` 与 `.json`：按明确边界重新调研官方开放权重文本/Agent 模型，共记录 101 个；可用 68、有条件可用 30、不可用 3；另列非开放权重或排除项 5 条。
 - 正式五席不变，未新增正式候选。只核对公开资料和目录，没有调用任何模型，没有分数，没有产生费用。
 - 非正式模型中较值得以后对照：Qwen3.8-27B、Gemma 4 26B-A4B / 31B、DeepSeek-V4.1-Flash-1214、GLM-5.3-Flash、Inkling-2-Mini、Ling-3.2-air、Nemotron 3.5 Lightning。
+
+## GPT-OSS-120B 正式路线接管（2026-12-29）
+
+- 负责人已指定底座 `openai/gpt-oss-120b`；详见 D8/D9 与 `gpt-oss-120b/`。
+- 工作分支改为推进 `research/genesis-gpt-oss-120b-baseline`（本文件所在提交所属分支以 git 为准）。
+- 详细进度：`gpt-oss-120b/PROGRESS.md`。能力分数仍无。
