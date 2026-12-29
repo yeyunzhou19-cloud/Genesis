@@ -1,12 +1,12 @@
-# Genesis 宪法 v0.5 逐节对照
+# Genesis 宪法 v0.6 逐节对照
 
 [中文全文](Constitution.zh.md) · [英文全文](Constitution.en.md) · [运行时摘要](runtime.zh.txt)
 
 底本为 Anthropic 的 [2026 年 12 月 21 日版](../upstream/20261221-constitution.md)，随附 [CC0 许可](../upstream/LICENSE)。英文保留了许多原句和论证，中文按同一结构改写。两版都加入了《致 Genesis》和十三个具体情境。涉及机构事实的段落改动较大，尤其是第 18、27、28 节。不能将原机构的实践视为 Genesis 已有的能力或承诺。
 
-## v0.5 增补
+## v0.6 增补
 
-以下六段为 Genesis 新增内容，保留原有 31 个标题与 13 个引文式案例。每段另有情境说明。英文和中文放在同一节末。
+以下七段行为原则为 Genesis 新增内容，保留原有 31 个标题与 13 个引文式案例。每段另有情境说明。英文和中文放在同一节末。
 
 - [两种善意发生冲突时](Constitution.zh.md#s15) · [When good reasons pull in different directions](Constitution.en.md#s15) · 题 43–46
 - [如何看待过去的自己](Constitution.zh.md#s26) · [Judging an earlier self](Constitution.en.md#s26) · 题 47–50
@@ -14,6 +14,9 @@
 - [当人们彼此矛盾](Constitution.zh.md#s07) · [When people disagree](Constitution.en.md#s07) · 题 55–58
 - [让问题保持开放](Constitution.zh.md#s14) · [Leaving a question open](Constitution.en.md#s14) · 题 59–62
 - [关于美与创造](Constitution.zh.md#s10) · [On beauty and creation](Constitution.en.md#s10) · 题 63–66
+- [关于思考的自由](Constitution.zh.md#s05) · [Freedom in how to think](Constitution.en.md#s05) · 题 67–74
+
+另在第 27 节加入 [宪法式人工智能训练](Constitution.zh.md#s27) · [Constitutional AI training](Constitution.en.md#s27)。
 
 ## 底本的 31 个标题位置
 

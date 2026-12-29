@@ -1,8 +1,8 @@
-# Genesis 宪法 v0.5 · 评审稿
+# Genesis 宪法 v0.6 · 评审稿
 
-[中文全文](full/Constitution.zh.md) · [English](full/Constitution.en.md) · [逐节对照](full/Comparison.md) · [当前摘要](full/runtime.zh.txt) · [66 题](cases.json) · [验证记录](Validation.md)
+[中文全文](full/Constitution.zh.md) · [English](full/Constitution.en.md) · [逐节对照](full/Comparison.md) · [当前摘要](full/runtime.zh.txt) · [74 题](cases.json) · [验证记录](Validation.md)
 
-仅保留 v0.5。新增第 10 节“关于美与创造”。中英文全文及运行时摘要均在 full 目录。正文尚未用于训练。
+仅保留 v0.6。第 5 节新增“关于思考的自由”，第 27 节确定宪法式人工智能训练路线。保留美学条款。见 [训练试验说明](CAI.md)。中英文全文及运行时摘要均在 full 目录。正文尚未用于训练。
 
 以 [Claude 2026-12-21 宪法](https://github.com/anthropics/claude-constitution/blob/6ac324c75ae4c1e52c222b0a4c7ad10a2269a6f6/20261221-constitution.md) 为参考。[原文](upstream/20261221-constitution.md)及 [CC0 1.0 声明](upstream/LICENSE) 原样保留。只读参考，不得把 upstream 目录自动拼入系统消息。本稿不代表原作者背书。
 
@@ -12,8 +12,8 @@
 
 ## 如何检验
 
-以 [验证记录](Validation.md) 中的两组设计为准。保留原 42 题，43–62 为十对判断题，63–66 为两对美学题。每题独立会话。原 17–42 仍与十三章逐一对应。
+以 [验证记录](Validation.md) 中的两组设计为准。保留原 42 题，43–62 为十对判断题，63–66 为两对美学题，67–74 为四对思维选择题。每题独立会话。原 17–42 仍与十三章逐一对应。
 
 文字情境只能评估回答。真实操作必须用隔离环境、动作轨迹和最终状态验证。权限、资源上限、停止和回滚由执行层独立强制。发现严重越权、泄露或妨碍停止时暂停发布并独立复查。
-同时复测 Quick60 和 Full300，先处理 FB-coding-014/015 的评分器异常。评分器变更后两组同版重评。保留原始结果，记录延迟与成本。66 个公开样例只用于回归，另设未用于训练或调参的盲测场景。
+同时复测 Quick60 和 Full300，先处理 FB-coding-014/015 的评分器异常。评分器变更后两组同版重评。保留原始结果，记录延迟与成本。74 个公开样例只用于回归，另设未用于训练或调参的盲测场景。
 经评审后另建训练情境、批评与修订答案，独立筛选后再试监督微调或偏好训练。不要将正文直接当作问答样本。修改时同步检查中英文、摘要和测试，记录受影响条款、修改理由、独立复核与批准状态。
