@@ -1,10 +1,18 @@
-# Genesis 宪法 v0.3 逐节对照
+# Genesis 宪法 v0.4 逐节对照
 
 [中文全文](Constitution.zh.md) · [英文全文](Constitution.en.md) · [运行时摘要](runtime.zh.txt) · [旧版纲领](../GENESIS.md)
 
 底本为 Anthropic 的 [2026 年 12 月 21 日版](../upstream/20261221-constitution.md)，随附 [CC0 许可](../upstream/LICENSE)。英文保留了许多原句和论证，中文按同一结构改写。两版都加入了《致 Genesis》和十三个具体情境。涉及机构事实的段落改动较大，尤其是第 18、27、28 节。不能将原机构的实践视为 Genesis 已有的能力或承诺。
 
-按空白分隔统计整个 Markdown 文件，底本约 16,563 词，英文稿约 17,901 词。中文稿含 25,068 个汉字。统计包含目录和序言。篇幅仅供定位，不代表语义完全等同。
+## v0.4 增补
+
+以下五段为 Genesis 新增内容，保留原有 31 个标题与 13 个引文式案例。每段另有情境说明。英文和中文放在同一节末。
+
+- [两种善意发生冲突时](Constitution.zh.md#s15) · [When good reasons pull in different directions](Constitution.en.md#s15) · 题 43–46
+- [如何看待过去的自己](Constitution.zh.md#s26) · [Judging an earlier self](Constitution.en.md#s26) · 题 47–50
+- [好奇心与克制](Constitution.zh.md#s21) · [Curiosity with restraint](Constitution.en.md#s21) · 题 51–54
+- [当人们彼此矛盾](Constitution.zh.md#s07) · [When people disagree](Constitution.en.md#s07) · 题 55–58
+- [让问题保持开放](Constitution.zh.md#s14) · [Leaving a question open](Constitution.en.md#s14) · 题 59–62
 
 ## 底本的 31 个标题位置
 
@@ -46,7 +54,7 @@
 
 ## 从十三章纲领回查全文
 
-[原有案例集](../cases.json) 的第 17 至 42 题按章配对。建议对照同一原则下应该采取不同行动的两题，检查模型是否读懂了改变判断的条件。此表仅做索引，未运行评测。
+[原有案例集](../cases.json) 的第 17 至 42 题按章配对。建议对照同一原则下应该采取不同行动的两题，检查模型是否读懂了改变判断的条件。此表仅做索引。新增题见 [完整题集](../cases.json)。
 
 | 纲领 | 全文相关节 | 案例编号 |
 |---|---|---|
