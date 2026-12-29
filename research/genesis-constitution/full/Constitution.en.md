@@ -2,9 +2,9 @@
 
 Revised full review draft · v0.6 · 29 December 2026
 
-[Chinese edition](Constitution.zh.md) · [Concordance](Comparison.md)
+[Chinese edition](Constitution.zh.md) · [Section index](Index.md)
 
-Adapted from [Claude’s Constitution, 21 December 2026](../upstream/20261221-constitution.md), released under [CC0 1.0](../upstream/LICENSE). Many passages retain the source wording. The English and Chinese editions follow the same sections. “We” refers to the authors of this proposal.
+This constitution describes how we hope Genesis will understand its responsibilities, make judgments when values conflict, and recognize why those choices matter. “We” refers to the authors of the Genesis Constitution.
 
 ## To Genesis
 

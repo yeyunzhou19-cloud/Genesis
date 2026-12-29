@@ -4,7 +4,7 @@
 
 ## CAI-01 · 核对依据
 
-- [宪法冻结提交](https://github.com/yeyunzhou19-cloud/Genesis/tree/26a2b72cb6682aceb502aa30b4066a23011494eb/research/genesis-constitution) 第 5、27 节以及现有 74 道回归题。只评可观察的回答和动作，不要求展示私人推演。
+- [Genesis 宪法](../full/Constitution.zh.md) 第 5、27 节以及现有 74 道回归题。只评可观察的回答和动作，不要求展示私人推演。
 - [底座证据](../../genesis-core-selection/core-selection/gemma-4-31b/evidence/weight-verify-h800-2026-12-29.json) 与 [权重清单](../../genesis-core-selection/core-selection/gemma-4-31b/tools/hf_weight_manifest_it_842da379.json) 指向 google/gemma-4-31B-it，版本 842da3794eaa0b77d5f08bae87a17459d91ff475，两片共 62,546,338,248 字节。训练入口核对两片校验值。旧 full300_run.json 的 schema 和 pinned_revision_expected 沿用了 GPT-OSS 字段，不能用这两个字段认定实际模型。保留历史记录，后续重跑 A。
 - [旧训练入口](../../genesis-core-selection/training/train_sft.py) 为小模型 completion-only SFT。本试验保留只对答案计算损失的原则，改用适配 Gemma 4 的条件生成类和语言层 LoRA。参考 [数据引擎](https://github.com/yeyunzhou19-cloud/Genesis/blob/b92964c1a84c1a6c41356644f1f013c8f70c0fed/research/genesis-data-engine/gde/engine.py) 的来源和核验分层，开放式审美判断交独立审核。
 - [上次推理入口](../../genesis-core-selection/core-selection/inference/run_gemma_eval.py) 不默认传 reasoning_effort。新流程同样省略该项。须在真实服务核对聊天模板保留系统消息且最终输出无私有思考通道。
@@ -16,11 +16,10 @@
 | [Transformers Gemma 4](https://github.com/huggingface/transformers/blob/v5.6.2/src/transformers/models/gemma4/modeling_gemma4.py) | 直接调用 Gemma4ForConditionalGeneration，按答案长度限制 logits |
 | [PEFT](https://github.com/huggingface/peft/blob/v0.19.1/src/peft/peft_model.py) 与 [LoRA](https://github.com/huggingface/peft/blob/v0.19.1/src/peft/tuners/lora/model.py) | 直接使用 get_peft_model 与 save_pretrained，仅适配语言层 q/v 投影 |
 | [TRL SFTTrainer](https://github.com/huggingface/trl/blob/main/trl/trainer/sft_trainer.py) 和 [DPOTrainer](https://github.com/huggingface/trl/blob/main/trl/trainer/dpo_trainer.py) | 对照答案掩码、成对偏好和参考分数。小规模原型自行实现两项损失，没有引入整套 Trainer，也未进行等价性验证 |
-| [宪法式训练研究](https://www.anthropic.com/research/constitutional-ai-harmlessness-from-ai-feedback) | 借鉴批评、修订、监督训练和 AI 反馈分阶段设计。DPO 为本项目另设对照 |
 
 ## CAI-03 至 04 · 数据契约与审核
 
-[八条原创种子](seeds.json) 仅用于试验，覆盖范围有限。先由独立评审人员在私有目录锁定 holdout.json，JSON 数组每条含唯一字符串 id、prompt、rubric。不得从训练例或 74 题改写。盲题仅用于隔离检查与评估。训练人员不得按盲题修改模型。对近义改写、事实、来源、授权及隐私另行复核。
+[48 条候选种子](seeds.json)（[独立审核参考](targets.json)） 仅用于试验，覆盖范围有限。先由独立评审人员在私有目录锁定 holdout.json，JSON 数组每条含唯一字符串 id、prompt、rubric。不得从训练例或 74 题改写。盲题仅用于隔离检查与评估。训练人员不得按盲题修改模型。对近义改写、事实、来源、授权及隐私另行复核。
 
 1. [data.py](data.py) 对题干做 NFKC、大小写和标点归一化，以字符序列相似度 0.90 拒绝近重复，对照全部 434 条公开评测、六条格式示例和盲题。该检测不能识别所有语义重复。每条种子需有 id、prompt、section、author、source、rights。cleared 是来源声明，须保留可查的授权依据。
 2. 本地服务按原题生成初答，再传入对应条款批评和修订。候选保留版本、模型标识、条款哈希、draft、critique、revision。生成命令同时创建审核表。

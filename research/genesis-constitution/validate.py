@@ -21,7 +21,7 @@ def verify():
     check(all(x["rubric"].strip() and x["prompt"].strip() for x in cases), "blank")
     baseline = json.dumps(cases[:42], ensure_ascii=False, separators=(",",":"))
     check(digest(baseline) == "7342d82742794b8afbeb167280f6fc2a2391c3f901c8a8faed566856122937a0", "original cases changed")
-    index = read("full/Comparison.md")
+    index = read("full/Index.md")
     for lang in ("en","zh"):
         doc = read("full/Constitution."+lang+".md")
         for i in range(1,32):

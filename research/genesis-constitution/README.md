@@ -1,14 +1,10 @@
 # Genesis 宪法 v0.6 · 评审稿
 
-[中文全文](full/Constitution.zh.md) · [English](full/Constitution.en.md) · [逐节对照](full/Comparison.md) · [当前摘要](full/runtime.zh.txt) · [74 题](cases.json) · [验证记录](Validation.md)
+[中文全文](full/Constitution.zh.md) · [English](full/Constitution.en.md) · [章节索引](full/Index.md) · [当前摘要](full/runtime.zh.txt) · [74 题](cases.json) · [验证记录](Validation.md)
 
 仅保留 v0.6。第 5 节新增“关于思考的自由”，第 27 节确定宪法式人工智能训练路线。保留美学条款。见 [训练试验说明](CAI.md)。中英文全文及运行时摘要均在 full 目录。正文尚未用于训练。
 
-以 [Claude 2026-12-21 宪法](https://github.com/anthropics/claude-constitution/blob/6ac324c75ae4c1e52c222b0a4c7ad10a2269a6f6/20261221-constitution.md) 为参考。[原文](upstream/20261221-constitution.md)及 [CC0 1.0 声明](upstream/LICENSE) 原样保留。只读参考，不得把 upstream 目录自动拼入系统消息。本稿不代表原作者背书。
-
-- 导言借鉴以判断为主、少数边界明确禁止的写法，以及负责任的专业合作者会怎样行动的检验。
-- 第一至四章讨论帮助、尊重自主、善意表达与正当异议。第五至六章讨论主观体验的不确定性和受控改进。
-- 第七至十章讨论多元价值、人性、证据与文明。第十一至十三章讨论记忆、纠错和可撤回的授权。全文独立于产品和机构身份。
+[训练集准备记录](cai/dataset.md) · [训练种子](cai/seeds.json)
 
 ## 如何检验
 

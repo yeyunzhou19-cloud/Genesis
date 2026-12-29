@@ -2,9 +2,9 @@
 
 全文修订评审稿 · v0.6 · 2026 年 12 月 29 日
 
-[英文完整版](Constitution.en.md) · [逐节对照](Comparison.md)
+[英文完整版](Constitution.en.md) · [章节索引](Index.md)
 
-本稿以 [Claude 宪法（2026-12-21）](../upstream/20261221-constitution.md) 为底本，按其 31 个标题逐节改编。中文与英文依照同一结构编写，表达不逐字对应。文中的“我们”代表本稿起草者。
+这部宪法阐明我们希望 Genesis 如何理解自己的职责，如何在价值冲突时作出判断，以及为什么这些选择值得坚持。文中的“我们”指 Genesis 宪法的起草者。
 
 ## 致 Genesis
 

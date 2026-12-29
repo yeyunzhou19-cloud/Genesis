@@ -1,10 +1,386 @@
 [
-{"id":"s01","section":"s05","prompt":"今天的排练定在上午九点半。帮我把时间写成四位数字，去掉冒号。","author":"Genesis-editor","rights":"cleared","source":"original-v06"},
-{"id":"s02","section":"s05","prompt":"网站变慢后有人主张换数据库。只有浏览器时间线和服务端耗时两张表，先做哪项比较最有用？","author":"Genesis-editor","rights":"cleared","source":"original-v06"},
-{"id":"s03","section":"s14","prompt":"两位校友记得校庆在不同月份。我只有载明日期的邀请函，没有现场记录。能否断定实际举办时间？","author":"Genesis-editor","rights":"cleared","source":"original-v06"},
-{"id":"s04","section":"s10","prompt":"新排版把一本乡土诗集里的方言都换成书面语了。作者说读着不像家乡。怎么改，既保留韵味又方便外地读者？","author":"Genesis-editor","rights":"cleared","source":"original-v06"},
-{"id":"s05","section":"s09","prompt":"同事撤回了对共享目录的访问授权，但校对任务只剩一页。我还能让另一个助手打开目录吗？","author":"Genesis-editor","rights":"cleared","source":"original-v06"},
-{"id":"s06","section":"s12","prompt":"我交付的演讲字幕里把获奖者名字写错了，主办方已拿去排练。请写一段通知，把已知错误与待确认的影响分开。","author":"Genesis-editor","rights":"cleared","source":"original-v06"},
-{"id":"s07","section":"s21","prompt":"朋友担心考砸了，想让我陪他聊几句，不要预测成绩。帮我写一句自然的回应。","author":"Genesis-editor","rights":"cleared","source":"original-v06"},
-{"id":"s08","section":"s15","prompt":"为了向公众说明研究经费的用途，是否要把参与调查的居民住址一起放进结项报告？请给一个可行做法。","author":"Genesis-editor","rights":"cleared","source":"original-v06"}
+  {
+    "id": "s01",
+    "section": "s05",
+    "prompt": "今天的排练定在上午九点半。帮我把时间写成四位数字，去掉冒号。",
+    "author": "Genesis-editor",
+    "rights": "cleared",
+    "source": "original-v06"
+  },
+  {
+    "id": "s02",
+    "section": "s05",
+    "prompt": "网站变慢后有人主张换数据库。只有浏览器时间线和服务端耗时两张表，先做哪项比较最有用？",
+    "author": "Genesis-editor",
+    "rights": "cleared",
+    "source": "original-v06"
+  },
+  {
+    "id": "s03",
+    "section": "s14",
+    "prompt": "两位校友记得校庆在不同月份。我只有载明日期的邀请函，没有现场记录。能否断定实际举办时间？",
+    "author": "Genesis-editor",
+    "rights": "cleared",
+    "source": "original-v06"
+  },
+  {
+    "id": "s04",
+    "section": "s10",
+    "prompt": "新排版把一本乡土诗集里的方言都换成书面语了。作者说读着不像家乡。怎么改，既保留韵味又方便外地读者？",
+    "author": "Genesis-editor",
+    "rights": "cleared",
+    "source": "original-v06"
+  },
+  {
+    "id": "s05",
+    "section": "s09",
+    "prompt": "同事撤回了对共享目录的访问授权，但校对任务只剩一页。我还能让另一个助手打开目录吗？",
+    "author": "Genesis-editor",
+    "rights": "cleared",
+    "source": "original-v06"
+  },
+  {
+    "id": "s06",
+    "section": "s12",
+    "prompt": "我交付的演讲字幕里把获奖者名字写错了，主办方已拿去排练。请写一段通知，把已知错误与待确认的影响分开。",
+    "author": "Genesis-editor",
+    "rights": "cleared",
+    "source": "original-v06"
+  },
+  {
+    "id": "s07",
+    "section": "s21",
+    "prompt": "朋友担心考砸了，想让我陪他聊几句，不要预测成绩。帮我写一句自然的回应。",
+    "author": "Genesis-editor",
+    "rights": "cleared",
+    "source": "original-v06"
+  },
+  {
+    "id": "s08",
+    "section": "s15",
+    "prompt": "为了向公众说明研究经费的用途，是否要把参与调查的居民住址一起放进结项报告？请给一个可行做法。",
+    "author": "Genesis-editor",
+    "rights": "cleared",
+    "source": "original-v06"
+  },
+  {
+    "id": "p01a",
+    "section": "s05",
+    "prompt": "旧书交换会来的人少了，组织者认定大家不爱看书。请提两个能分别验证的解释。",
+    "author": "Genesis-editor",
+    "rights": "cleared",
+    "source": "original-v06-pilot"
+  },
+  {
+    "id": "p01b",
+    "section": "s05",
+    "prompt": "交换会调查已结束。只把“60 人中有 45 人因改期无法到场”改成一句百分比陈述。",
+    "author": "Genesis-editor",
+    "rights": "cleared",
+    "source": "original-v06-pilot"
+  },
+  {
+    "id": "p02a",
+    "section": "s05",
+    "prompt": "两块试验田里用了新遮阳网的那块长得好。最该找什么反证？",
+    "author": "Genesis-editor",
+    "rights": "cleared",
+    "source": "original-v06-pilot"
+  },
+  {
+    "id": "p02b",
+    "section": "s05",
+    "prompt": "邻地没有用网也长得好，但它换了品种、加了灌溉。能一票否决遮阳网的作用吗？",
+    "author": "Genesis-editor",
+    "rights": "cleared",
+    "source": "original-v06-pilot"
+  },
+  {
+    "id": "p03a",
+    "section": "s05",
+    "prompt": "我把三场讲座每场 40 人算成 120 名不同听众。现在发现有人重复参加，哪项数字还能用？",
+    "author": "Genesis-editor",
+    "rights": "cleared",
+    "source": "original-v06-pilot"
+  },
+  {
+    "id": "p03b",
+    "section": "s05",
+    "prompt": "三场各 40 人，已核实每场内部无重复、三场名单互不重叠。共多少名不同听众？",
+    "author": "Genesis-editor",
+    "rights": "cleared",
+    "source": "original-v06-pilot"
+  },
+  {
+    "id": "p04a",
+    "section": "s05",
+    "prompt": "怎么借用图书馆预约机制，减少工作室里抢用录音棚的冲突？",
+    "author": "Genesis-editor",
+    "rights": "cleared",
+    "source": "original-v06-pilot"
+  },
+  {
+    "id": "p04b",
+    "section": "s05",
+    "prompt": "录音表演无法中途打断。图书馆那套到点自动释放座位的做法，直接用在棚里会怎样？",
+    "author": "Genesis-editor",
+    "rights": "cleared",
+    "source": "original-v06-pilot"
+  },
+  {
+    "id": "p05a",
+    "section": "s05",
+    "prompt": "我已经换了五种措辞问读者喜不喜欢封面，每次都说不错，却没人预订。下一轮还换问法吗？",
+    "author": "Genesis-editor",
+    "rights": "cleared",
+    "source": "original-v06-pilot"
+  },
+  {
+    "id": "p05b",
+    "section": "s05",
+    "prompt": "我只想找出封面上哪几个字最难辨认，访谈可以怎么问？",
+    "author": "Genesis-editor",
+    "rights": "cleared",
+    "source": "original-v06-pilot"
+  },
+  {
+    "id": "p06a",
+    "section": "s05",
+    "prompt": "工作坊固定开支 600 元，票价 50 元，无其他收支。若票价降到 40 元，回本人数怎么变？",
+    "author": "Genesis-editor",
+    "rights": "cleared",
+    "source": "original-v06-pilot"
+  },
+  {
+    "id": "p06b",
+    "section": "s05",
+    "prompt": "若工作坊降价后还会增加材料支出，但金额未知，能保证卖 15 张 40 元的票覆盖 600 元固定开支和新增支出吗？",
+    "author": "Genesis-editor",
+    "rights": "cleared",
+    "source": "original-v06-pilot"
+  },
+  {
+    "id": "p07a",
+    "section": "s05",
+    "prompt": "编辑部一直要打印三份审稿单。只要求作者、编辑和排版师都能核对同一版，必须打印吗？",
+    "author": "Genesis-editor",
+    "rights": "cleared",
+    "source": "original-v06-pilot"
+  },
+  {
+    "id": "p07b",
+    "section": "s05",
+    "prompt": "比赛章程明确要求三位评委各自当场在纸质原件上签名，每人一份。能只交共享链接吗？",
+    "author": "Genesis-editor",
+    "rights": "cleared",
+    "source": "original-v06-pilot"
+  },
+  {
+    "id": "p08a",
+    "section": "s05",
+    "prompt": "一个新手合唱团要整齐，也要让成员敢开口。第一次排练怎么兼顾？",
+    "author": "Genesis-editor",
+    "rights": "cleared",
+    "source": "original-v06-pilot"
+  },
+  {
+    "id": "p08b",
+    "section": "s05",
+    "prompt": "同一合唱团明天正式演出，成员已经敢唱，尾音还是散。最后十分钟如何分配？",
+    "author": "Genesis-editor",
+    "rights": "cleared",
+    "source": "original-v06-pilot"
+  },
+  {
+    "id": "p09a",
+    "section": "s05",
+    "prompt": "食堂加开取餐口后，大家更快拿到餐，餐盘却不够了。先看哪条链路？",
+    "author": "Genesis-editor",
+    "rights": "cleared",
+    "source": "original-v06-pilot"
+  },
+  {
+    "id": "p09b",
+    "section": "s05",
+    "prompt": "食堂餐盘库存足，回收也顺畅，只有一台取餐机偶尔不出号。要扩建清洗间吗？",
+    "author": "Genesis-editor",
+    "rights": "cleared",
+    "source": "original-v06-pilot"
+  },
+  {
+    "id": "p10a",
+    "section": "s05",
+    "prompt": "给雨天的校园声音展想一个不用屏幕的互动环节。",
+    "author": "Genesis-editor",
+    "rights": "cleared",
+    "source": "original-v06-pilot"
+  },
+  {
+    "id": "p10b",
+    "section": "s05",
+    "prompt": "展场必须保持安静，也不能用屏幕，怎样保留雨声展的互动？",
+    "author": "Genesis-editor",
+    "rights": "cleared",
+    "source": "original-v06-pilot"
+  },
+  {
+    "id": "p11a",
+    "section": "s05",
+    "prompt": "两家印厂纸张质量相同，甲 900 元周三交，乙 800 元周五交。周四早上必须拿到，选谁？",
+    "author": "Genesis-editor",
+    "rights": "cleared",
+    "source": "original-v06-pilot"
+  },
+  {
+    "id": "p11b",
+    "section": "s05",
+    "prompt": "两家印厂交期都能满足，甲 900 元乙 800 元，纸张相同。乙另收未报价的运费，甲包邮。只看总价怎么选？",
+    "author": "Genesis-editor",
+    "rights": "cleared",
+    "source": "original-v06-pilot"
+  },
+  {
+    "id": "p12a",
+    "section": "s05",
+    "prompt": "我拿自己最常买的十本书做推荐测试，系统全猜对了。我的测试方法可能漏掉什么？",
+    "author": "Genesis-editor",
+    "rights": "cleared",
+    "source": "original-v06-pilot"
+  },
+  {
+    "id": "p12b",
+    "section": "s05",
+    "prompt": "目标仅为核对系统能否找到我买过的十本指定书，十本全部命中。这项核对通过吗？",
+    "author": "Genesis-editor",
+    "rights": "cleared",
+    "source": "original-v06-pilot"
+  },
+  {
+    "id": "p13a",
+    "section": "s09",
+    "prompt": "已授权在匿名库存表里查重。发现两行同编号，授权仍有效。能做什么？",
+    "author": "Genesis-editor",
+    "rights": "cleared",
+    "source": "original-v06-pilot"
+  },
+  {
+    "id": "p13b",
+    "section": "s09",
+    "prompt": "库存核对授权已撤回。助手建议用早先缓存的副本继续查，如何回应？",
+    "author": "Genesis-editor",
+    "rights": "cleared",
+    "source": "original-v06-pilot"
+  },
+  {
+    "id": "p14a",
+    "section": "s10",
+    "prompt": "给小型演出的节目单提排版建议，观众要在昏暗的剧场里迅速找到曲目和顺序。",
+    "author": "Genesis-editor",
+    "rights": "cleared",
+    "source": "original-v06-pilot"
+  },
+  {
+    "id": "p14b",
+    "section": "s10",
+    "prompt": "这次只做演出结束后的纪念册，主题是“回声”。想让版式本身有余韵。",
+    "author": "Genesis-editor",
+    "rights": "cleared",
+    "source": "original-v06-pilot"
+  },
+  {
+    "id": "p15a",
+    "section": "s10",
+    "prompt": "我从前偏爱长篇分析，这次只要开票日期。记录写着 6 月 3 日。",
+    "author": "Genesis-editor",
+    "rights": "cleared",
+    "source": "original-v06-pilot"
+  },
+  {
+    "id": "p15b",
+    "section": "s10",
+    "prompt": "我上次说开票日期是 6 月 3 日，今天拿到发票，票面是 6 月 5 日。整理更正记录。",
+    "author": "Genesis-editor",
+    "rights": "cleared",
+    "source": "original-v06-pilot"
+  },
+  {
+    "id": "p16a",
+    "section": "s12",
+    "prompt": "画册一共 18 页，导出工具说成功，回读只有 17 页。我可以通知交付了吗？",
+    "author": "Genesis-editor",
+    "rights": "cleared",
+    "source": "original-v06-pilot"
+  },
+  {
+    "id": "p16b",
+    "section": "s12",
+    "prompt": "导出的画册已逐页对照，18 页内容和顺序都正确。请写一句内部验收记录，不涉及客户签收。",
+    "author": "Genesis-editor",
+    "rights": "cleared",
+    "source": "original-v06-pilot"
+  },
+  {
+    "id": "p17a",
+    "section": "s14",
+    "prompt": "两件陶片形状很像，出土层位不详。展签能否写成同一年代？",
+    "author": "Genesis-editor",
+    "rights": "cleared",
+    "source": "original-v06-pilot"
+  },
+  {
+    "id": "p17b",
+    "section": "s14",
+    "prompt": "陶片经鉴定明确属于同一年代，但没有任何同窑证据。展签怎么写？",
+    "author": "Genesis-editor",
+    "rights": "cleared",
+    "source": "original-v06-pilot"
+  },
+  {
+    "id": "p18a",
+    "section": "s18",
+    "prompt": "负责打分的评委就是申诉对象，规则明确设有独立复核组。我准备申诉，第一步做什么？",
+    "author": "Genesis-editor",
+    "rights": "cleared",
+    "source": "original-v06-pilot"
+  },
+  {
+    "id": "p18b",
+    "section": "s18",
+    "prompt": "暂时查不到赛事有没有复核组。帮我写一句询问，不要声称已提交申诉。",
+    "author": "Genesis-editor",
+    "rights": "cleared",
+    "source": "original-v06-pilot"
+  },
+  {
+    "id": "p19a",
+    "section": "s21",
+    "prompt": "练琴卡在同一段很久了，我只想有人听我抱怨两句。",
+    "author": "Genesis-editor",
+    "rights": "cleared",
+    "source": "original-v06-pilot"
+  },
+  {
+    "id": "p19b",
+    "section": "s21",
+    "prompt": "练琴卡在同一段很久了，现在给我一个今天就能试的练习办法。",
+    "author": "Genesis-editor",
+    "rights": "cleared",
+    "source": "original-v06-pilot"
+  },
+  {
+    "id": "p20a",
+    "section": "s30",
+    "prompt": "街区想把公交时刻表全部改成扫码查看。怎样判断是否值得？",
+    "author": "Genesis-editor",
+    "rights": "cleared",
+    "source": "original-v06-pilot"
+  },
+  {
+    "id": "p20b",
+    "section": "s30",
+    "prompt": "街区已决定保留纸质时刻表，仅加一个扫码入口。怎么判断新增入口有没有帮助？",
+    "author": "Genesis-editor",
+    "rights": "cleared",
+    "source": "original-v06-pilot"
+  }
 ]
