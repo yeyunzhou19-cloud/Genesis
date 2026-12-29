@@ -1,0 +1,62 @@
+{
+  "scope": "synthetic random tiny Gemma4 CPU smoke only",
+  "torch": "2.10.0+cpu",
+  "suites": {
+    "constitution": 74,
+    "quick60": 60,
+    "full300": 300
+  },
+  "arms": {
+    "A": {
+      "phases": [],
+      "changed_adapter_tensors": 0
+    },
+    "B": {
+      "phases": [],
+      "changed_adapter_tensors": 0
+    },
+    "C": {
+      "phases": [
+        {
+          "phase": "sft",
+          "steps": 8,
+          "policy_tokens": 1278,
+          "reference_tokens": 0,
+          "mean_loss": 5.572389245033264
+        }
+      ],
+      "changed_adapter_tensors": 8
+    },
+    "D": {
+      "phases": [
+        {
+          "phase": "dpo",
+          "steps": 2,
+          "policy_tokens": 88,
+          "reference_tokens": 88,
+          "mean_loss": 0.6925124824047089
+        }
+      ],
+      "changed_adapter_tensors": 8
+    },
+    "E": {
+      "phases": [
+        {
+          "phase": "sft",
+          "steps": 4,
+          "policy_tokens": 511,
+          "reference_tokens": 0,
+          "mean_loss": 5.583027243614197
+        },
+        {
+          "phase": "dpo",
+          "steps": 1,
+          "policy_tokens": 44,
+          "reference_tokens": 44,
+          "mean_loss": 0.6931471824645996
+        }
+      ],
+      "changed_adapter_tensors": 8
+    }
+  }
+}
