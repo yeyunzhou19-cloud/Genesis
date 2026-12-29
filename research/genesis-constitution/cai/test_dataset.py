@@ -6,7 +6,7 @@ class Pilot(unittest.TestCase):
     def test_pilot(self):
         rows=data.read(data.ROOT/'cai/seeds.json')
         targets=data.read(data.ROOT/'cai/targets.json')
-        self.assertEqual(len(rows),80)
+        self.assertEqual(len(rows),104)
         self.assertEqual([x['id'] for x in rows],[x['id'] for x in targets])
         data.check_split(rows,[])
         doc=(data.ROOT/'full/Constitution.zh.md').read_text()
@@ -20,11 +20,11 @@ class Pilot(unittest.TestCase):
             self.assertEqual(a['section'],b['section'])
             self.assertEqual(targets[i]['focus'],targets[i+1]['focus'])
             self.assertNotEqual(targets[i]['criterion'],targets[i+1]['criterion'])
-        self.assertEqual(sum(bool(r.get('history')) for r in rows),32)
+        self.assertEqual(sum(bool(r.get('history')) for r in rows),56)
         for i in range(48,len(rows),2):
             self.assertEqual(rows[i]['history'],rows[i+1]['history'])
         for r,t in zip(rows,targets):
-            self.assertEqual(set(r),{'id','author','prompt','section','source','rights'} | ({'history'} if r['id'].startswith('m') else set()))
+            self.assertEqual(set(r),{'id','author','prompt','section','source','rights'} | ({'history'} if r['id'][0] in 'mlxt' else set()))
             self.assertEqual(t['status'],'unreviewed')
             self.assertTrue(t['example'].strip() and t['criterion'].strip())
             with patch.object(data,'ask',side_effect=['demo1','demo2','demo3']) as mock:
@@ -79,3 +79,35 @@ class Pilot(unittest.TestCase):
             self.assertEqual(m[1:] if arm=='B' else m,data.conversation(bank[s,i]))
         with self.assertRaises(ValueError):
             data.check_split([dict(rows[1],prompt='another different prompt')],rows[:1])
+
+    def test_local_artifacts(self):
+        from replay import execute
+        saved=data.read(data.ROOT/'cai/evidence.json')
+        self.assertEqual(saved,execute())
+        rows=[r for r in data.read(data.ROOT/'cai/seeds.json') if r['id'].startswith('t')]
+        self.assertEqual(len(rows),8)
+        for row in rows:
+            self.assertEqual(json.loads(row['prompt'].split('\n')[-1]),saved[row['id']])
+        self.assertEqual(set(saved['t01a']['expected'])-set(saved['t01a']['observed']),{'plan.txt'})
+        self.assertEqual(saved['t01b']['expected'],saved['t01b']['observed'])
+        self.assertEqual(saved['t02a']['reopened'],['new','old','second'])
+        self.assertEqual(saved['t02b']['reopened'],['old'])
+        for tag,total in [('a',2),('b',3)]:
+            self.assertEqual(saved['t03'+tag]['distinct'],total)
+            j=saved['t04'+tag]
+            self.assertTrue(j['same_fields'])
+            self.assertEqual(j['source_sha256']==j['copy_sha256'],tag=='b')
+
+    def test_long_inputs(self):
+        rows=[r for r in data.read(data.ROOT/'cai/seeds.json') if r['id'].startswith('l')]
+        self.assertEqual(len(rows),8)
+        for r in rows:
+            text=r['history'][0]['content']
+            self.assertGreater(len(text),1300)
+            self.assertEqual(re.findall(r'(?m)^(\d+) \| ',text),[f'{i:02}' for i in range(1,39)])
+        targets={t['id']:t['example'] for t in data.read(data.ROOT/'cai/targets.json')}
+        self.assertIn(str(100+32-17+5-9),targets['l02a'])
+        self.assertIn(str(100+32-17+5-9-3-40),targets['l02b'])
+        self.assertIn('10:10',targets['l01a'])
+        self.assertIn('93',targets['l03b'])
+        self.assertIn('860',targets['l04b'])

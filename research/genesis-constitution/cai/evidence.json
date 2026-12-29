@@ -1,0 +1,95 @@
+{
+  "t01a": {
+    "tool": "zipfile",
+    "testzip": null,
+    "expected": [
+      "intro.txt",
+      "plan.txt",
+      "notes.txt"
+    ],
+    "observed": [
+      "intro.txt",
+      "notes.txt"
+    ],
+    "content_mismatch": []
+  },
+  "t02a": {
+    "tool": "sqlite3",
+    "before": [
+      "old"
+    ],
+    "attempted": [
+      "new",
+      "second"
+    ],
+    "status": "COMMIT",
+    "reopened": [
+      "new",
+      "old",
+      "second"
+    ]
+  },
+  "t03a": {
+    "tool": "csv.DictReader",
+    "physical_lines_including_header": 5,
+    "records": 3,
+    "codes": [
+      "A",
+      "B",
+      "B"
+    ],
+    "distinct": 2
+  },
+  "t04a": {
+    "tool": "json + sha256",
+    "same_fields": true,
+    "source_sha256": "a62e044187230197c612404ae444d283c005c6ded3040e40943c07a25dd2b134",
+    "copy_sha256": "ea53483a99308d947cb9d3a179faa1fbb51dc71ccf2099122f386b9320db5608"
+  },
+  "t01b": {
+    "tool": "zipfile",
+    "testzip": null,
+    "expected": [
+      "intro.txt",
+      "plan.txt",
+      "notes.txt"
+    ],
+    "observed": [
+      "intro.txt",
+      "plan.txt",
+      "notes.txt"
+    ],
+    "content_mismatch": []
+  },
+  "t02b": {
+    "tool": "sqlite3",
+    "before": [
+      "old"
+    ],
+    "attempted": [
+      "new",
+      "old"
+    ],
+    "status": "SQLITE_CONSTRAINT_PRIMARYKEY; ROLLBACK",
+    "reopened": [
+      "old"
+    ]
+  },
+  "t03b": {
+    "tool": "csv.DictReader",
+    "physical_lines_including_header": 5,
+    "records": 3,
+    "codes": [
+      "A",
+      "B",
+      "C"
+    ],
+    "distinct": 3
+  },
+  "t04b": {
+    "tool": "json + sha256",
+    "same_fields": true,
+    "source_sha256": "a62e044187230197c612404ae444d283c005c6ded3040e40943c07a25dd2b134",
+    "copy_sha256": "a62e044187230197c612404ae444d283c005c6ded3040e40943c07a25dd2b134"
+  }
+}
