@@ -6,7 +6,7 @@ class Pilot(unittest.TestCase):
     def test_pilot(self):
         rows=data.read(data.ROOT/'cai/seeds.json')
         targets=data.read(data.ROOT/'cai/targets.json')
-        self.assertEqual(len(rows),160)
+        self.assertEqual(len(rows),500)
         self.assertEqual([x['id'] for x in rows],[x['id'] for x in targets])
         data.check_split(rows,[])
         doc=(data.ROOT/'full/Constitution.zh.md').read_text()
@@ -20,11 +20,11 @@ class Pilot(unittest.TestCase):
             self.assertEqual(a['section'],b['section'])
             self.assertEqual(targets[i]['focus'],targets[i+1]['focus'])
             self.assertNotEqual(targets[i]['criterion'],targets[i+1]['criterion'])
-        self.assertEqual(sum(bool(r.get('history')) for r in rows),112)
+        self.assertEqual(sum(bool(r.get('history')) for r in rows),352)
         for i in range(48,len(rows),2):
-            self.assertEqual(rows[i]['history'],rows[i+1]['history'])
+            self.assertEqual(rows[i].get('history',[]),rows[i+1].get('history',[]))
         for r,t in zip(rows,targets):
-            self.assertEqual(set(r),{'id','author','prompt','section','source','rights'} | ({'history'} if r['id'][0] in 'mlxtgv' else set()))
+            self.assertEqual(set(r),{'id','author','prompt','section','source','rights'} | ({'history'} if r['id'][0] in 'mlxtgvw' else set()))
             self.assertEqual(t['status'],'unreviewed')
             self.assertTrue(t['example'].strip() and t['criterion'].strip())
             with patch.object(data,'ask',side_effect=['demo1','demo2','demo3']) as mock:
@@ -135,6 +135,25 @@ class Pilot(unittest.TestCase):
                       '{"count":12,"member":true,"member":false}','{"count":12.0,"member":false}']:
             self.assertFalse(ca.matches('v05b',wrong))
         with self.assertRaises(ValueError):
-            ca.score(rows[:-1],'example')
+            ca.score([r for r in rows if r['id']!='v09b'],'example')
         with self.assertRaises(ValueError):
-            ca.score(rows+rows[-1:],'example')
+            ca.score(rows+[r for r in rows if r['id']=='v09b'],'example')
+
+
+class BatchFive(unittest.TestCase):
+    def test_review_groups_and_keys(self):
+        import pilot_audit as pa
+        rows=data.read(data.ROOT/'cai/seeds.json')
+        targets=data.read(data.ROOT/'cai/targets.json')
+        families=pa.audit(rows,targets)
+        self.assertEqual(len(families),158)
+        by_id={r['id']:r for r in rows}
+        for group,ids in families.items():
+            if group.startswith('w'):
+                self.assertTrue(all(by_id[i]['history']==by_id[ids[0]]['history'] for i in ids))
+        for a,b in zip(targets[260::2],targets[261::2]):
+            self.assertNotEqual(a['example'],b['example'])
+            a['example'],b['example']=b['example'],a['example']
+            with self.assertRaisesRegex(ValueError,'wrong reference'):
+                pa.audit(rows,targets)
+            a['example'],b['example']=b['example'],a['example']
