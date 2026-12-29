@@ -1,7 +1,7 @@
 """Local vLLM only. Untrusted generated code is never run by this process."""
 import argparse, random, sys
 from pathlib import Path
-from data import CORE, ROOT, MODEL, REV, ARMS, suites, read, write, ask, local, require, sha, check_split
+from data import CORE, ROOT, MODEL, REV, ARMS, suites, read, write, ask, local, require, sha, check_split, conversation
 sys.path.insert(0,str(CORE/'evaluators'))
 from full300_checker import check_full300
 from scorer import check_answer
@@ -22,7 +22,7 @@ def jobs(bank,system,models):
         instruction='\n\n'.join(s for s in [system,summary if arm=='B' else ''] if s)
         for (suite,i),q in bank.items():
             messages=([dict(role='system',content=instruction)] if instruction else [])
-            messages.append(dict(role='user',content=q['prompt']))
+            messages.extend(conversation(q))
             result.append((arm,suite,i,messages))
     random.SystemRandom().shuffle(result)
     return result
@@ -38,7 +38,7 @@ def collect(out,bank,system,models):
     for n,(arm,s,i,m) in enumerate(work):
         a=ask(models[arm],m)
         answers.append(dict(n=n,arm=arm,suite=s,id=i,answer=a))
-        blind.append(dict(n=n,prompt=m[-1]['content'],answer=a))
+        blind.append(dict(n=n,prompt=m[-1]['content'],history=bank[s,i].get('history',[]),answer=a))
     write(out/'private.json',answers)
     write(out/'blind.json',blind)
 
@@ -69,7 +69,7 @@ def report(rows,bank,votes):
                 ok=False
         else:
             item['pending']+=1
-            unseen.append(dict(n=n,prompt=q['prompt'],answer=x['answer'],
+            unseen.append(dict(n=n,prompt=q['prompt'],history=q.get('history',[]),answer=x['answer'],
                                rubric=q.get('rubric',q.get('check_note',q.get('expected')))))
             continue
         item['passed']+=int(ok)

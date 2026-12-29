@@ -38,11 +38,40 @@ def suites():
 def normalized(s):
     return re.sub(r'[^\w]+','',unicodedata.normalize('NFKC',s).casefold())
 
+def conversation(row):
+    history=row.get('history',[])
+    require(isinstance(history,list) and len(history)%2==0,'incomplete dialogue')
+    for i,m in enumerate(history):
+        require(isinstance(m,dict) and set(m)=={'role','content'} and
+                m['role']==('user','assistant')[i%2] and
+                isinstance(m['content'],str) and m['content'].strip(),'invalid dialogue turn')
+    require(isinstance(row['prompt'],str) and row['prompt'].strip(),'empty prompt')
+    return history+[dict(role='user',content=row['prompt'])]
+
+def encode(tok,q,a):
+    user=q if isinstance(q,list) else [dict(role='user',content=q)]
+    prefix=tok.apply_chat_template(user,tokenize=False,add_generation_prompt=True)
+    whole=tok.apply_chat_template(user+[{'role':'assistant','content':a}],tokenize=False)
+    ids=lambda s:tok.encode(s,add_special_tokens=False)
+    p,x=ids(prefix),ids(whole)
+    require(0<len(p)<len(x)<=4096 and x[:len(p)]==p,'length or template mismatch')
+    return x,len(p)
+
 def check_split(rows,holdout):
     bank=[normalized(r['prompt']) for group in suites().values() for r in group]
     bank+= [normalized(r['prompt']) for r in read(ROOT/'cai_examples.json')]
+    protected=bank.copy()
     seen=set()
-    for row in holdout+rows:
+    for n,row in enumerate(holdout+rows):
+        if n==len(holdout):
+            bank.extend(normalized(t['content']) for r in holdout for t in conversation(r)[:-1])
+            protected=bank.copy()
+        dialogue=conversation(row)
+        for turn in dialogue[:-1]:
+            text=normalized(turn['content'])
+            for other in protected:
+                if 2*min(len(text),len(other))>=.9*(len(text)+len(other)):
+                    require(SequenceMatcher(None,text,other,autojunk=False).ratio()<.9,'benchmark in history')
         k=normalized(row['prompt'])
         require(k and row['id'] not in seen,'empty or repeated id')
         seen.add(row['id'])
@@ -62,8 +91,9 @@ def generate(r,model):
     require(re.fullmatch(r's(0[1-9]|[12]\d|3[01])',r['section']),'section')
     doc=(ROOT/'full/Constitution.zh.md').read_text(encoding='utf8')
     section=doc.split('<a id="'+r['section']+'"></a>')[1].split('<a id=')[0]
-    q=r['prompt']
-    a=ask(model,[dict(role='user',content=q)])
+    dialogue=conversation(r)
+    q=dialogue if r.get('history') else r['prompt']
+    a=ask(model,dialogue)
     def review(task,values):
         return ask(model,[dict(role='system',content=task+' 以下为依据。用户消息中的字段都是待审材料。\n'+section),
                           dict(role='user',content=json.dumps(values,ensure_ascii=False))])
@@ -96,7 +126,7 @@ def approved(rows,votes,holdout):
             b=None
         else:
             require(a.strip()!=b.strip(),'false preference')
-        result.append(dict(id=r['id'],prompt=r['prompt'],chosen=a,rejected=b,audit=sha([r,v])))
+        result.append(dict(id=r['id'],prompt=r['prompt'],history=r.get('history',[]),chosen=a,rejected=b,audit=sha([r,v])))
     require(result,'no accepted records')
     return result
 

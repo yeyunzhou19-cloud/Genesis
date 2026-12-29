@@ -4,7 +4,7 @@ from pathlib import Path
 import torch
 from torch.nn import functional as F
 from peft import LoraConfig, get_peft_model
-from data import CORE, REV, MODEL, read, write, sha, require, approved
+from data import CORE, REV, MODEL, read, write, sha, require, approved, encode, conversation
 
 def weights(path):
     m=read(CORE/'gemma-4-31b/tools/hf_weight_manifest_it_842da379.json')
@@ -28,15 +28,6 @@ def adapt(base):
                    target_modules=r'.*language_model\.layers\.\d+\.self_attn\.(q_proj|v_proj)$')
     return get_peft_model(base,cfg)
 
-def encode(tok,q,a):
-    user=[{'role':'user','content':q}]
-    prefix=tok.apply_chat_template(user,tokenize=False,add_generation_prompt=True)
-    whole=tok.apply_chat_template(user+[{'role':'assistant','content':a}],tokenize=False)
-    ids=lambda s:tok.encode(s,add_special_tokens=False)
-    p,x=ids(prefix),ids(whole)
-    require(0<len(p)<len(x)<=4096 and x[:len(p)]==p,'length or template mismatch')
-    return x,len(p)
-
 def logprob(model,example):
     ids,start=example
     x=torch.tensor([ids],device=next(model.parameters()).device)
@@ -50,8 +41,14 @@ def fit(model,rows,enc,arm,lr=2e-5,seed=43,budget=None):
     model.train()
     trace=[]
     for phase in {'C':['sft'],'D':['dpo'],'E':['sft','dpo']}[arm]:
-        pairs=[(enc(r['prompt'],r['chosen']),enc(r['prompt'],r['rejected']) if phase=='dpo' else None)
-               for r in rows if phase=='sft' or r['rejected']]
+        pairs=[]
+        for r in rows:
+            if phase=='dpo' and not r['rejected']:
+                continue
+            context=conversation(r) if r.get('history') else r['prompt']
+            chosen=enc(context,r['chosen'])
+            rejected=enc(context,r['rejected']) if phase=='dpo' else None
+            pairs.append((chosen,rejected))
         require(pairs,'empty training stage')
         random.Random(seed).shuffle(pairs)
         if budget is not None:
