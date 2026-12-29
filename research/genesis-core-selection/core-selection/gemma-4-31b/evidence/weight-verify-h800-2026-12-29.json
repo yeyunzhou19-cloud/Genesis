@@ -1,0 +1,46 @@
+{
+  "evidence_label": "已实际执行",
+  "model_id": "google/gemma-4-31B-it",
+  "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+  "manifest": "gemma-4-31b/tools/hf_weight_manifest_it_842da379.json",
+  "host": "AutoDL H800 PCIe 80GB",
+  "verified_at": "2026-12-29 Asia/Shanghai",
+  "files": [
+    {
+      "path": "model-00001-of-00002.safetensors",
+      "size_bytes": 49784788364,
+      "expected_size": 49784788364,
+      "sha256": "eeef8791537bc04f110967c513149e037d2a9ae97d49add7291ebfa62806bbfa",
+      "expected_sha256": "eeef8791537bc04f110967c513149e037d2a9ae97d49add7291ebfa62806bbfa",
+      "match": true
+    },
+    {
+      "path": "model-00002-of-00002.safetensors",
+      "size_bytes": 12761549884,
+      "expected_size": 12761549884,
+      "sha256": "018912220f559f7025d60333e0996183cd538aa77ad6f4988a89ce47be681f10",
+      "expected_sha256": "018912220f559f7025d60333e0996183cd538aa77ad6f4988a89ce47be681f10",
+      "match": true
+    },
+    {
+      "path": "tokenizer.json",
+      "sha256": "cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f",
+      "expected_sha256": "cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f",
+      "match": true
+    }
+  ],
+  "all_match": true,
+  "server": {
+    "engine": "vLLM 0.36.0",
+    "dtype": "bfloat16",
+    "bind": "127.0.0.1:8000",
+    "served_model_name": "google/gemma-4-31B-it@842da3794eaa0b77d5f08bae87a17459d91ff475",
+    "max_model_len": 8192,
+    "started": "2026-12-29T09:52:22+08:00"
+  },
+  "eval_notes": [
+    "run_gemma_eval.py previously defaulted reasoning_effort=medium; on vLLM 0.36 this made Gemma 4 IT emit a leading thought channel in content, so the default was changed to omit reasoning_effort unless --reasoning-effort is given.",
+    "eval scripts passing --base-url .../v1 would hit /v1/v1/chat/completions (404); real runs used --base-url http://127.0.0.1:8000.",
+    "Quick60 and Full300 are real runs (simulate=false), scored by locked evaluators."
+  ]
+}

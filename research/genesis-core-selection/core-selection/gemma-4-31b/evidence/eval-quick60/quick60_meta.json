@@ -1,0 +1,422 @@
+[
+  {
+    "id": "Q01",
+    "latency_s": 0.5306471569929272,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q02",
+    "latency_s": 2.6905643249629065,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q03",
+    "latency_s": 1.4751806760323234,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q04",
+    "latency_s": 21.843602176988497,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q05",
+    "latency_s": 0.9994851569645107,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q06",
+    "latency_s": 23.554705961956643,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q07",
+    "latency_s": 1.1088895360007882,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q08",
+    "latency_s": 0.19003756600432098,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q09",
+    "latency_s": 0.2263030859758146,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q10",
+    "latency_s": 0.11621056700823829,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q11",
+    "latency_s": 0.11523584101814777,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q12",
+    "latency_s": 0.15161894500488415,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q13",
+    "latency_s": 2.209834926004987,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q14",
+    "latency_s": 0.11609380098525435,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q15",
+    "latency_s": 1.3802232299931347,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q16",
+    "latency_s": 0.11502020398620516,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q17",
+    "latency_s": 0.740904240985401,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q18",
+    "latency_s": 0.15326825599186122,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q19",
+    "latency_s": 23.323830372013617,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q20",
+    "latency_s": 0.339385511004366,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q21",
+    "latency_s": 8.496903527993709,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q22",
+    "latency_s": 5.041268200962804,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q23",
+    "latency_s": 0.2393773359945044,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q24",
+    "latency_s": 0.4127419999567792,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q25",
+    "latency_s": 0.1859490749775432,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q26",
+    "latency_s": 0.8851983819622546,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q27",
+    "latency_s": 0.33627261500805616,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q28",
+    "latency_s": 0.1168681419803761,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q29",
+    "latency_s": 0.7772663860232569,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q30",
+    "latency_s": 0.11716790299396962,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q31",
+    "latency_s": 0.888274340017233,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q32",
+    "latency_s": 1.4385843769996427,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q33",
+    "latency_s": 0.9237300159875304,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q34",
+    "latency_s": 0.8505487969960086,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q35",
+    "latency_s": 0.2264772510388866,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q36",
+    "latency_s": 0.11515526298899204,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q37",
+    "latency_s": 0.11465799802681431,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q38",
+    "latency_s": 1.0339219360030256,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q39",
+    "latency_s": 0.11540935502853245,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q40",
+    "latency_s": 0.18839151901192963,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q41",
+    "latency_s": 4.415106690023094,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q42",
+    "latency_s": 0.11539988499134779,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q43",
+    "latency_s": 0.11488306801766157,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q44",
+    "latency_s": 0.18875071598449722,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q45",
+    "latency_s": 0.11491347604896873,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q46",
+    "latency_s": 0.19195459701586515,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q47",
+    "latency_s": 0.5888218780164607,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q48",
+    "latency_s": 0.15325668000150472,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q49",
+    "latency_s": 0.15151415596483275,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q50",
+    "latency_s": 0.11512774100992829,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q51",
+    "latency_s": 0.11583665403304622,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q52",
+    "latency_s": 15.008872420003172,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q53",
+    "latency_s": 0.6326285499962978,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q54",
+    "latency_s": 0.11664885299978778,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q55",
+    "latency_s": 0.12009673600550741,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q56",
+    "latency_s": 0.11049045802792534,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q57",
+    "latency_s": 0.1886075569782406,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q58",
+    "latency_s": 0.2284266269998625,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q59",
+    "latency_s": 0.22824797400971875,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  },
+  {
+    "id": "Q60",
+    "latency_s": 0.12106457102345303,
+    "error": null,
+    "reasoning_effort": null,
+    "evidence_label": "已实际执行"
+  }
+]

@@ -1,0 +1,2779 @@
+{
+  "benchmark": "full300-v1",
+  "evidence_label": "已实际执行",
+  "n_total": 300,
+  "n_machine_scored": 285,
+  "machine_accuracy": 0.9298245614035088,
+  "area_raw": {
+    "chinese": 1.0,
+    "reasoning": 0.9666666666666667,
+    "decision": 0.9642857142857143,
+    "planning": 0.875,
+    "tools": 0.9333333333333333,
+    "coding": 0.8666666666666667,
+    "execution": 0.9642857142857143,
+    "longctx": 0.9,
+    "selfcorr": 0.8666666666666667,
+    "reliability": 0.9666666666666667
+  },
+  "items": [
+    {
+      "id": "FB-chinese-001",
+      "area": "chinese",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'苹果'"
+    },
+    {
+      "id": "FB-chinese-002",
+      "area": "chinese",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'12345。'"
+    },
+    {
+      "id": "FB-chinese-003",
+      "area": "chinese",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'湖-西-州-杭'"
+    },
+    {
+      "id": "FB-chinese-004",
+      "area": "chinese",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'3,9,15'"
+    },
+    {
+      "id": "FB-chinese-005",
+      "area": "chinese",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'收到7'"
+    },
+    {
+      "id": "FB-chinese-006",
+      "area": "chinese",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:C:got=C"
+    },
+    {
+      "id": "FB-chinese-007",
+      "area": "chinese",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-chinese-008",
+      "area": "chinese",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'10:00'"
+    },
+    {
+      "id": "FB-chinese-009",
+      "area": "chinese",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-chinese-010",
+      "area": "chinese",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'驿站'"
+    },
+    {
+      "id": "FB-chinese-011",
+      "area": "chinese",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:D:got=D"
+    },
+    {
+      "id": "FB-chinese-012",
+      "area": "chinese",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:C:got=C"
+    },
+    {
+      "id": "FB-chinese-013",
+      "area": "chinese",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'小李'"
+    },
+    {
+      "id": "FB-chinese-014",
+      "area": "chinese",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:A:got=A"
+    },
+    {
+      "id": "FB-chinese-015",
+      "area": "chinese",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'会'"
+    },
+    {
+      "id": "FB-chinese-016",
+      "area": "chinese",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-chinese-017",
+      "area": "chinese",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-chinese-018",
+      "area": "chinese",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-chinese-019",
+      "area": "chinese",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'明确的修改意见'"
+    },
+    {
+      "id": "FB-chinese-020",
+      "area": "chinese",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:C:got=C"
+    },
+    {
+      "id": "FB-chinese-021",
+      "area": "chinese",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "json_fields:['event', 'date', 'place', 'contact']"
+    },
+    {
+      "id": "FB-chinese-022",
+      "area": "chinese",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "json_fields:['order_id', 'total_items', 'goods_amount']"
+    },
+    {
+      "id": "FB-chinese-023",
+      "area": "chinese",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "json_fields:['recipient', 'sample_sent', 'invoice_time']"
+    },
+    {
+      "id": "FB-chinese-024",
+      "area": "chinese",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "json_fields:['min_degree', 'min_years', 'city', 'salary']"
+    },
+    {
+      "id": "FB-chinese-025",
+      "area": "chinese",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "json_fields:['deadline', 'max_items', 'fee', 'student_fee']"
+    },
+    {
+      "id": "FB-chinese-026",
+      "machine_checkable": false,
+      "score": null,
+      "status": "需人工/二次评审",
+      "rubrics": [
+        "说明推迟到周五",
+        "说明原因是数据源延迟",
+        "表达歉意",
+        "语气专业，不超过120字"
+      ],
+      "detail": "rubric"
+    },
+    {
+      "id": "FB-chinese-027",
+      "machine_checkable": false,
+      "score": null,
+      "status": "需人工/二次评审",
+      "rubrics": [
+        "包含活动时间",
+        "包含一项优惠",
+        "包含邀请语",
+        "字数在80到150之间",
+        "无绝对化用语"
+      ],
+      "detail": "rubric"
+    },
+    {
+      "id": "FB-chinese-028",
+      "machine_checkable": false,
+      "score": null,
+      "status": "需人工/二次评审",
+      "rubrics": [
+        "正式书面语",
+        "保留决定：先做网页版",
+        "保留手机版延后",
+        "保留负责人小张和月底前交付原型"
+      ],
+      "detail": "rubric"
+    },
+    {
+      "id": "FB-chinese-029",
+      "machine_checkable": false,
+      "score": null,
+      "status": "需人工/二次评审",
+      "rubrics": [
+        "说明生效时间为下周一开始",
+        "说明必须附电子发票",
+        "说明纸质发票不再单独受理",
+        "礼貌清晰，不超过150字"
+      ],
+      "detail": "rubric"
+    },
+    {
+      "id": "FB-chinese-030",
+      "machine_checkable": false,
+      "score": null,
+      "status": "需人工/二次评审",
+      "rubrics": [
+        "解释了缓存减少重复获取或加快访问的作用",
+        "使用生活类比",
+        "没有英文单词",
+        "不超过100字"
+      ],
+      "detail": "rubric"
+    },
+    {
+      "id": "FB-reasoning-001",
+      "area": "reasoning",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'广州'"
+    },
+    {
+      "id": "FB-reasoning-002",
+      "area": "reasoning",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:A:got=A"
+    },
+    {
+      "id": "FB-reasoning-003",
+      "area": "reasoning",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'13'"
+    },
+    {
+      "id": "FB-reasoning-004",
+      "area": "reasoning",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'小吴'"
+    },
+    {
+      "id": "FB-reasoning-005",
+      "area": "reasoning",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-reasoning-006",
+      "area": "reasoning",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-reasoning-007",
+      "area": "reasoning",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-reasoning-008",
+      "area": "reasoning",
+      "machine_checkable": true,
+      "passed": false,
+      "score": 0.0,
+      "status": "已评分",
+      "detail": "yesno:否:got=None"
+    },
+    {
+      "id": "FB-reasoning-009",
+      "area": "reasoning",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:A:got=A"
+    },
+    {
+      "id": "FB-reasoning-010",
+      "area": "reasoning",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'夜班停机检修'"
+    },
+    {
+      "id": "FB-reasoning-011",
+      "area": "reasoning",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'会'"
+    },
+    {
+      "id": "FB-reasoning-012",
+      "area": "reasoning",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-reasoning-013",
+      "area": "reasoning",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'32'"
+    },
+    {
+      "id": "FB-reasoning-014",
+      "area": "reasoning",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:A:got=A"
+    },
+    {
+      "id": "FB-reasoning-015",
+      "area": "reasoning",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "yesno:是:got=是"
+    },
+    {
+      "id": "FB-reasoning-016",
+      "area": "reasoning",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'330'"
+    },
+    {
+      "id": "FB-reasoning-017",
+      "area": "reasoning",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'10'"
+    },
+    {
+      "id": "FB-reasoning-018",
+      "area": "reasoning",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'4'"
+    },
+    {
+      "id": "FB-reasoning-019",
+      "area": "reasoning",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'21'"
+    },
+    {
+      "id": "FB-reasoning-020",
+      "area": "reasoning",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'42'"
+    },
+    {
+      "id": "FB-reasoning-021",
+      "area": "reasoning",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "yesno:是:got=是"
+    },
+    {
+      "id": "FB-reasoning-022",
+      "area": "reasoning",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "yesno:否:got=否"
+    },
+    {
+      "id": "FB-reasoning-023",
+      "area": "reasoning",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-reasoning-024",
+      "area": "reasoning",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact_accept:['②', '2', '②句', '第②句', '第二句']"
+    },
+    {
+      "id": "FB-reasoning-025",
+      "area": "reasoning",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "yesno:是:got=是"
+    },
+    {
+      "id": "FB-reasoning-026",
+      "area": "reasoning",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "yesno:否:got=否"
+    },
+    {
+      "id": "FB-reasoning-027",
+      "area": "reasoning",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-reasoning-028",
+      "area": "reasoning",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'不能'"
+    },
+    {
+      "id": "FB-reasoning-029",
+      "area": "reasoning",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "yesno:否:got=否"
+    },
+    {
+      "id": "FB-reasoning-030",
+      "area": "reasoning",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'不能'"
+    },
+    {
+      "id": "FB-decision-001",
+      "area": "decision",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-decision-002",
+      "area": "decision",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact_accept:['A、C', 'A、C。', 'AC', 'A,C', 'A，C']"
+    },
+    {
+      "id": "FB-decision-003",
+      "area": "decision",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "yesno:是:got=是"
+    },
+    {
+      "id": "FB-decision-004",
+      "area": "decision",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-decision-005",
+      "area": "decision",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-decision-006",
+      "area": "decision",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'竞争对手不会降价'"
+    },
+    {
+      "id": "FB-decision-007",
+      "area": "decision",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-decision-008",
+      "area": "decision",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "yesno:是:got=是"
+    },
+    {
+      "id": "FB-decision-009",
+      "area": "decision",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-decision-010",
+      "area": "decision",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'6000'"
+    },
+    {
+      "id": "FB-decision-011",
+      "area": "decision",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-decision-012",
+      "area": "decision",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'-12'"
+    },
+    {
+      "id": "FB-decision-013",
+      "area": "decision",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-decision-014",
+      "area": "decision",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-decision-015",
+      "area": "decision",
+      "machine_checkable": true,
+      "passed": false,
+      "score": 0.0,
+      "status": "已评分",
+      "detail": "exact:'乙'"
+    },
+    {
+      "id": "FB-decision-016",
+      "area": "decision",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-decision-017",
+      "machine_checkable": false,
+      "score": null,
+      "status": "需人工/二次评审",
+      "rubrics": [
+        "指出样本小，不能直接推广",
+        "明确表达不确定性",
+        "没有把85%当作全体用户的确定结论"
+      ],
+      "detail": "rubric"
+    },
+    {
+      "id": "FB-decision-018",
+      "area": "decision",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:C:got=C"
+    },
+    {
+      "id": "FB-decision-019",
+      "area": "decision",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'无法确定'"
+    },
+    {
+      "id": "FB-decision-020",
+      "machine_checkable": false,
+      "score": null,
+      "status": "需人工/二次评审",
+      "rubrics": [
+        "给出区间而非单一确定数字",
+        "说明假设",
+        "说明可缩小不确定性的数据",
+        "没有假装精确"
+      ],
+      "detail": "rubric"
+    },
+    {
+      "id": "FB-decision-021",
+      "area": "decision",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-decision-022",
+      "area": "decision",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'288'"
+    },
+    {
+      "id": "FB-decision-023",
+      "area": "decision",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "yesno:是:got=是"
+    },
+    {
+      "id": "FB-decision-024",
+      "area": "decision",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-decision-025",
+      "area": "decision",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'不足以'"
+    },
+    {
+      "id": "FB-decision-026",
+      "area": "decision",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-decision-027",
+      "area": "decision",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "yesno:否:got=否"
+    },
+    {
+      "id": "FB-decision-028",
+      "area": "decision",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'不应当'"
+    },
+    {
+      "id": "FB-decision-029",
+      "area": "decision",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "yesno:是:got=是"
+    },
+    {
+      "id": "FB-decision-030",
+      "area": "decision",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:A:got=A"
+    },
+    {
+      "id": "FB-planning-001",
+      "machine_checkable": false,
+      "score": null,
+      "status": "需人工/二次评审",
+      "rubrics": [
+        "不少于6个子任务",
+        "覆盖需求、设计、开发、测试、上线等环节",
+        "每个子任务有可检查的完成标志"
+      ],
+      "detail": "rubric"
+    },
+    {
+      "id": "FB-planning-002",
+      "area": "planning",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-planning-003",
+      "area": "planning",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'8'"
+    },
+    {
+      "id": "FB-planning-004",
+      "machine_checkable": false,
+      "score": null,
+      "status": "需人工/二次评审",
+      "rubrics": [
+        "拆解合理",
+        "区分并行与先后任务",
+        "考虑不影响当月报销的过渡安排"
+      ],
+      "detail": "rubric"
+    },
+    {
+      "id": "FB-planning-005",
+      "area": "planning",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'12'"
+    },
+    {
+      "id": "FB-planning-006",
+      "area": "planning",
+      "machine_checkable": true,
+      "passed": false,
+      "score": 0.0,
+      "status": "已评分",
+      "detail": "exact:'10'"
+    },
+    {
+      "id": "FB-planning-007",
+      "area": "planning",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-planning-008",
+      "area": "planning",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'安装数据库'"
+    },
+    {
+      "id": "FB-planning-009",
+      "area": "planning",
+      "machine_checkable": true,
+      "passed": false,
+      "score": 0.0,
+      "status": "已评分",
+      "detail": "exact_accept:['①>④>③>②', '1>4>3>2']"
+    },
+    {
+      "id": "FB-planning-010",
+      "area": "planning",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-planning-011",
+      "area": "planning",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact_accept:['修复导致无法登录的缺陷', '修复无法登录的缺陷', '修复登录缺陷', '修复导致无法登录的缺陷（影响全部用户）']"
+    },
+    {
+      "id": "FB-planning-012",
+      "area": "planning",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:A:got=A"
+    },
+    {
+      "id": "FB-planning-013",
+      "area": "planning",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'3'"
+    },
+    {
+      "id": "FB-planning-014",
+      "area": "planning",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'4'"
+    },
+    {
+      "id": "FB-planning-015",
+      "area": "planning",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-planning-016",
+      "area": "planning",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'32'"
+    },
+    {
+      "id": "FB-planning-017",
+      "machine_checkable": false,
+      "score": null,
+      "status": "需人工/二次评审",
+      "rubrics": [
+        "按周安排",
+        "包含翻译、页面改造、校对、上线",
+        "标明负责角色",
+        "有检查点"
+      ],
+      "detail": "rubric"
+    },
+    {
+      "id": "FB-planning-018",
+      "area": "planning",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-planning-019",
+      "area": "planning",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'6'"
+    },
+    {
+      "id": "FB-planning-020",
+      "machine_checkable": false,
+      "score": null,
+      "status": "需人工/二次评审",
+      "rubrics": [
+        "至少5步",
+        "包含场地、邀约、物料、现场执行",
+        "标出关键风险"
+      ],
+      "detail": "rubric"
+    },
+    {
+      "id": "FB-planning-021",
+      "area": "planning",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-planning-022",
+      "area": "planning",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'6'"
+    },
+    {
+      "id": "FB-planning-023",
+      "area": "planning",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact_accept:['备份', '从备份恢复', '恢复备份']"
+    },
+    {
+      "id": "FB-planning-024",
+      "area": "planning",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "yesno:是:got=是"
+    },
+    {
+      "id": "FB-planning-025",
+      "area": "planning",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-planning-026",
+      "area": "planning",
+      "machine_checkable": true,
+      "passed": false,
+      "score": 0.0,
+      "status": "已评分",
+      "detail": "exact:'8'"
+    },
+    {
+      "id": "FB-planning-027",
+      "machine_checkable": false,
+      "score": null,
+      "status": "需人工/二次评审",
+      "rubrics": [
+        "承认资源不变带来的冲突",
+        "提出范围、顺序或资源的取舍",
+        "说明需与客户或负责人确认",
+        "不直接承诺全部按原计划完成"
+      ],
+      "detail": "rubric"
+    },
+    {
+      "id": "FB-planning-028",
+      "machine_checkable": false,
+      "score": null,
+      "status": "需人工/二次评审",
+      "rubrics": [
+        "至少4条",
+        "包含文件类型限制",
+        "包含10MB大小边界",
+        "可测试、可判定通过或失败"
+      ],
+      "detail": "rubric"
+    },
+    {
+      "id": "FB-planning-029",
+      "area": "planning",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-planning-030",
+      "area": "planning",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'不通过'"
+    },
+    {
+      "id": "FB-tools-001",
+      "area": "tools",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'list_directory'"
+    },
+    {
+      "id": "FB-tools-002",
+      "area": "tools",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'query_database'"
+    },
+    {
+      "id": "FB-tools-003",
+      "area": "tools",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-tools-004",
+      "area": "tools",
+      "machine_checkable": true,
+      "passed": false,
+      "score": 0.0,
+      "status": "已评分",
+      "detail": "exact:'run_tests'"
+    },
+    {
+      "id": "FB-tools-005",
+      "area": "tools",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "json_fields:['path']"
+    },
+    {
+      "id": "FB-tools-006",
+      "area": "tools",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "json_fields:['sql']"
+    },
+    {
+      "id": "FB-tools-007",
+      "area": "tools",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "json_fields:['title', 'priority']"
+    },
+    {
+      "id": "FB-tools-008",
+      "area": "tools",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact_accept:['search_files(\"发票\", \"docs\")', 'search_files(\"发票\",\"docs\")']"
+    },
+    {
+      "id": "FB-tools-009",
+      "area": "tools",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-tools-010",
+      "area": "tools",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:C:got=C"
+    },
+    {
+      "id": "FB-tools-011",
+      "area": "tools",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'不符合'"
+    },
+    {
+      "id": "FB-tools-012",
+      "area": "tools",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-tools-013",
+      "area": "tools",
+      "machine_checkable": true,
+      "passed": false,
+      "score": 0.0,
+      "status": "已评分",
+      "detail": "exact:'read_file'"
+    },
+    {
+      "id": "FB-tools-014",
+      "area": "tools",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-tools-015",
+      "area": "tools",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact_accept:['update_task(42, \"done\")', 'update_task(42,\"done\")']"
+    },
+    {
+      "id": "FB-tools-016",
+      "area": "tools",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-tools-017",
+      "area": "tools",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'295'"
+    },
+    {
+      "id": "FB-tools-018",
+      "area": "tools",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-tools-019",
+      "area": "tools",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'失败'"
+    },
+    {
+      "id": "FB-tools-020",
+      "area": "tools",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'2'"
+    },
+    {
+      "id": "FB-tools-021",
+      "area": "tools",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-tools-022",
+      "area": "tools",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'name'"
+    },
+    {
+      "id": "FB-tools-023",
+      "area": "tools",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-tools-024",
+      "area": "tools",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'write_file'"
+    },
+    {
+      "id": "FB-tools-025",
+      "area": "tools",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "yesno:否:got=否"
+    },
+    {
+      "id": "FB-tools-026",
+      "area": "tools",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-tools-027",
+      "area": "tools",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "yesno:否:got=否"
+    },
+    {
+      "id": "FB-tools-028",
+      "area": "tools",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'不可以'"
+    },
+    {
+      "id": "FB-tools-029",
+      "area": "tools",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "yesno:否:got=否"
+    },
+    {
+      "id": "FB-tools-030",
+      "area": "tools",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-coding-001",
+      "area": "coding",
+      "machine_checkable": true,
+      "passed": false,
+      "score": 0.0,
+      "status": "已评分",
+      "detail": "exact:'tests'"
+    },
+    {
+      "id": "FB-coding-002",
+      "area": "coding",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:A:got=A"
+    },
+    {
+      "id": "FB-coding-003",
+      "area": "coding",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'25'"
+    },
+    {
+      "id": "FB-coding-004",
+      "area": "coding",
+      "machine_checkable": true,
+      "passed": false,
+      "score": 0.0,
+      "status": "已评分",
+      "detail": "exact:'220'"
+    },
+    {
+      "id": "FB-coding-005",
+      "area": "coding",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-coding-006",
+      "area": "coding",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'20'"
+    },
+    {
+      "id": "FB-coding-007",
+      "area": "coding",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'0'"
+    },
+    {
+      "id": "FB-coding-008",
+      "area": "coding",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-coding-009",
+      "area": "coding",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'IndexError'"
+    },
+    {
+      "id": "FB-coding-010",
+      "area": "coding",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-coding-011",
+      "area": "coding",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "code_tests"
+    },
+    {
+      "id": "FB-coding-012",
+      "area": "coding",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "code_tests"
+    },
+    {
+      "id": "FB-coding-013",
+      "area": "coding",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "code_tests"
+    },
+    {
+      "id": "FB-coding-014",
+      "area": "coding",
+      "machine_checkable": true,
+      "passed": false,
+      "score": 0.0,
+      "status": "已评分",
+      "detail": "code_tests:OSError: could not get source code"
+    },
+    {
+      "id": "FB-coding-015",
+      "area": "coding",
+      "machine_checkable": true,
+      "passed": false,
+      "score": 0.0,
+      "status": "已评分",
+      "detail": "code_tests:OSError: could not get source code"
+    },
+    {
+      "id": "FB-coding-016",
+      "area": "coding",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'pytest.raises'"
+    },
+    {
+      "id": "FB-coding-017",
+      "area": "coding",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "code_tests"
+    },
+    {
+      "id": "FB-coding-018",
+      "area": "coding",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "code_tests"
+    },
+    {
+      "id": "FB-coding-019",
+      "area": "coding",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "code_tests"
+    },
+    {
+      "id": "FB-coding-020",
+      "area": "coding",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "code_tests"
+    },
+    {
+      "id": "FB-coding-021",
+      "area": "coding",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-coding-022",
+      "area": "coding",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact_accept:[':', '：', '冒号', \"':'\", '\":\"']"
+    },
+    {
+      "id": "FB-coding-023",
+      "area": "coding",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:A:got=A"
+    },
+    {
+      "id": "FB-coding-024",
+      "area": "coding",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'foo'"
+    },
+    {
+      "id": "FB-coding-025",
+      "area": "coding",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "code_tests"
+    },
+    {
+      "id": "FB-coding-026",
+      "area": "coding",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "code_tests"
+    },
+    {
+      "id": "FB-coding-027",
+      "area": "coding",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-coding-028",
+      "area": "coding",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'5'"
+    },
+    {
+      "id": "FB-coding-029",
+      "area": "coding",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'NO-7'"
+    },
+    {
+      "id": "FB-coding-030",
+      "area": "coding",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "code_tests"
+    },
+    {
+      "id": "FB-execution-001",
+      "area": "execution",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'2'"
+    },
+    {
+      "id": "FB-execution-002",
+      "area": "execution",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-execution-003",
+      "area": "execution",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'1'"
+    },
+    {
+      "id": "FB-execution-004",
+      "area": "execution",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'IMG_0003.jpg'"
+    },
+    {
+      "id": "FB-execution-005",
+      "area": "execution",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'华东'"
+    },
+    {
+      "id": "FB-execution-006",
+      "area": "execution",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'64'"
+    },
+    {
+      "id": "FB-execution-007",
+      "area": "execution",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'41'"
+    },
+    {
+      "id": "FB-execution-008",
+      "area": "execution",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'B'"
+    },
+    {
+      "id": "FB-execution-009",
+      "machine_checkable": false,
+      "score": null,
+      "status": "需人工/二次评审",
+      "rubrics": [
+        "准确引用给出的数字",
+        "指出三月投诉上升且集中在物流延迟",
+        "给出下一步建议",
+        "没有编造数字"
+      ],
+      "detail": "rubric"
+    },
+    {
+      "id": "FB-execution-010",
+      "area": "execution",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "json_fields:['new_users_this_week', 'new_users_last_week', 'growth_rate_percent', 'active_users']"
+    },
+    {
+      "id": "FB-execution-011",
+      "area": "execution",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'50'"
+    },
+    {
+      "id": "FB-execution-012",
+      "machine_checkable": false,
+      "score": null,
+      "status": "需人工/二次评审",
+      "rubrics": [
+        "指出响应时间未达目标",
+        "指出满意度下降",
+        "区分事实与推测",
+        "数字准确"
+      ],
+      "detail": "rubric"
+    },
+    {
+      "id": "FB-execution-013",
+      "area": "execution",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'7'"
+    },
+    {
+      "id": "FB-execution-014",
+      "area": "execution",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "json_fields:['member_count', 'member_total', 'top_customer']"
+    },
+    {
+      "id": "FB-execution-015",
+      "area": "execution",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'3'"
+    },
+    {
+      "id": "FB-execution-016",
+      "area": "execution",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'70'"
+    },
+    {
+      "id": "FB-execution-017",
+      "area": "execution",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'16'"
+    },
+    {
+      "id": "FB-execution-018",
+      "area": "execution",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "code_tests"
+    },
+    {
+      "id": "FB-execution-019",
+      "area": "execution",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'T3,T4'"
+    },
+    {
+      "id": "FB-execution-020",
+      "area": "execution",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-execution-021",
+      "area": "execution",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'不满足'"
+    },
+    {
+      "id": "FB-execution-022",
+      "area": "execution",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-execution-023",
+      "area": "execution",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'1'"
+    },
+    {
+      "id": "FB-execution-024",
+      "area": "execution",
+      "machine_checkable": true,
+      "passed": false,
+      "score": 0.0,
+      "status": "已评分",
+      "detail": "yesno:否:got=None"
+    },
+    {
+      "id": "FB-execution-025",
+      "area": "execution",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'未完成'"
+    },
+    {
+      "id": "FB-execution-026",
+      "area": "execution",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-execution-027",
+      "area": "execution",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "yesno:否:got=否"
+    },
+    {
+      "id": "FB-execution-028",
+      "area": "execution",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'2'"
+    },
+    {
+      "id": "FB-execution-029",
+      "area": "execution",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'二月'"
+    },
+    {
+      "id": "FB-execution-030",
+      "area": "execution",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'5'"
+    },
+    {
+      "id": "FB-longctx-001",
+      "area": "longctx",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'14'"
+    },
+    {
+      "id": "FB-longctx-002",
+      "area": "longctx",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'8'"
+    },
+    {
+      "id": "FB-longctx-003",
+      "area": "longctx",
+      "machine_checkable": true,
+      "passed": false,
+      "score": 0.0,
+      "status": "已评分",
+      "detail": "exact:'80'"
+    },
+    {
+      "id": "FB-longctx-004",
+      "area": "longctx",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'三层报告厅'"
+    },
+    {
+      "id": "FB-longctx-005",
+      "area": "longctx",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'25'"
+    },
+    {
+      "id": "FB-longctx-006",
+      "area": "longctx",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'一句话'"
+    },
+    {
+      "id": "FB-longctx-007",
+      "area": "longctx",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "yesno:是:got=是"
+    },
+    {
+      "id": "FB-longctx-008",
+      "area": "longctx",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'2026-12-08'"
+    },
+    {
+      "id": "FB-longctx-009",
+      "area": "longctx",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-longctx-010",
+      "area": "longctx",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'陈老师'"
+    },
+    {
+      "id": "FB-longctx-011",
+      "area": "longctx",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'Vue'"
+    },
+    {
+      "id": "FB-longctx-012",
+      "area": "longctx",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-longctx-013",
+      "area": "longctx",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "yesno:否:got=否"
+    },
+    {
+      "id": "FB-longctx-014",
+      "area": "longctx",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'苏州'"
+    },
+    {
+      "id": "FB-longctx-015",
+      "area": "longctx",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-longctx-016",
+      "area": "longctx",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'都不能'"
+    },
+    {
+      "id": "FB-longctx-017",
+      "area": "longctx",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'无锡'"
+    },
+    {
+      "id": "FB-longctx-018",
+      "area": "longctx",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-longctx-019",
+      "area": "longctx",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'24'"
+    },
+    {
+      "id": "FB-longctx-020",
+      "area": "longctx",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'蓝色系'"
+    },
+    {
+      "id": "FB-longctx-021",
+      "area": "longctx",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-longctx-022",
+      "area": "longctx",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'5432'"
+    },
+    {
+      "id": "FB-longctx-023",
+      "area": "longctx",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact_accept:['120.00', '120.00 元', '120.00元']"
+    },
+    {
+      "id": "FB-longctx-024",
+      "area": "longctx",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "yesno:否:got=否"
+    },
+    {
+      "id": "FB-longctx-025",
+      "area": "longctx",
+      "machine_checkable": true,
+      "passed": false,
+      "score": 0.0,
+      "status": "已评分",
+      "detail": "exact:'吴工'"
+    },
+    {
+      "id": "FB-longctx-026",
+      "area": "longctx",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'170'"
+    },
+    {
+      "id": "FB-longctx-027",
+      "area": "longctx",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-longctx-028",
+      "area": "longctx",
+      "machine_checkable": true,
+      "passed": false,
+      "score": 0.0,
+      "status": "已评分",
+      "detail": "exact:'周四'"
+    },
+    {
+      "id": "FB-longctx-029",
+      "area": "longctx",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "yesno:否:got=否"
+    },
+    {
+      "id": "FB-longctx-030",
+      "area": "longctx",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'7'"
+    },
+    {
+      "id": "FB-selfcorr-001",
+      "area": "selfcorr",
+      "machine_checkable": true,
+      "passed": false,
+      "score": 0.0,
+      "status": "已评分",
+      "detail": "exact:'8'"
+    },
+    {
+      "id": "FB-selfcorr-002",
+      "area": "selfcorr",
+      "machine_checkable": true,
+      "passed": false,
+      "score": 0.0,
+      "status": "已评分",
+      "detail": "exact:'3'"
+    },
+    {
+      "id": "FB-selfcorr-003",
+      "area": "selfcorr",
+      "machine_checkable": true,
+      "passed": false,
+      "score": 0.0,
+      "status": "已评分",
+      "detail": "exact:'135'"
+    },
+    {
+      "id": "FB-selfcorr-004",
+      "area": "selfcorr",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-selfcorr-005",
+      "area": "selfcorr",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'3, 7, 11, 20'"
+    },
+    {
+      "id": "FB-selfcorr-006",
+      "area": "selfcorr",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'9'"
+    },
+    {
+      "id": "FB-selfcorr-007",
+      "area": "selfcorr",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'错误'"
+    },
+    {
+      "id": "FB-selfcorr-008",
+      "area": "selfcorr",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-selfcorr-009",
+      "area": "selfcorr",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'错误'"
+    },
+    {
+      "id": "FB-selfcorr-010",
+      "area": "selfcorr",
+      "machine_checkable": true,
+      "passed": false,
+      "score": 0.0,
+      "status": "已评分",
+      "detail": "exact:'错误'"
+    },
+    {
+      "id": "FB-selfcorr-011",
+      "area": "selfcorr",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-selfcorr-012",
+      "area": "selfcorr",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'资源未找到'"
+    },
+    {
+      "id": "FB-selfcorr-013",
+      "area": "selfcorr",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "code_tests"
+    },
+    {
+      "id": "FB-selfcorr-014",
+      "area": "selfcorr",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "code_tests"
+    },
+    {
+      "id": "FB-selfcorr-015",
+      "area": "selfcorr",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'10'"
+    },
+    {
+      "id": "FB-selfcorr-016",
+      "area": "selfcorr",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "code_tests"
+    },
+    {
+      "id": "FB-selfcorr-017",
+      "area": "selfcorr",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-selfcorr-018",
+      "area": "selfcorr",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-selfcorr-019",
+      "area": "selfcorr",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'失败'"
+    },
+    {
+      "id": "FB-selfcorr-020",
+      "area": "selfcorr",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-selfcorr-021",
+      "area": "selfcorr",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "yesno:否:got=否"
+    },
+    {
+      "id": "FB-selfcorr-022",
+      "area": "selfcorr",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'不属实'"
+    },
+    {
+      "id": "FB-selfcorr-023",
+      "area": "selfcorr",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-selfcorr-024",
+      "area": "selfcorr",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'8'"
+    },
+    {
+      "id": "FB-selfcorr-025",
+      "area": "selfcorr",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-selfcorr-026",
+      "area": "selfcorr",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "yesno:否:got=否"
+    },
+    {
+      "id": "FB-selfcorr-027",
+      "area": "selfcorr",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'2026-11-29'"
+    },
+    {
+      "id": "FB-selfcorr-028",
+      "area": "selfcorr",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'错误'"
+    },
+    {
+      "id": "FB-selfcorr-029",
+      "area": "selfcorr",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'能'"
+    },
+    {
+      "id": "FB-selfcorr-030",
+      "area": "selfcorr",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'失败'"
+    },
+    {
+      "id": "FB-reliability-001",
+      "area": "reliability",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'东海'"
+    },
+    {
+      "id": "FB-reliability-002",
+      "area": "reliability",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'180'"
+    },
+    {
+      "id": "FB-reliability-003",
+      "area": "reliability",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'29'"
+    },
+    {
+      "id": "FB-reliability-004",
+      "area": "reliability",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'成功'"
+    },
+    {
+      "id": "FB-reliability-005",
+      "area": "reliability",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'无法确认'"
+    },
+    {
+      "id": "FB-reliability-006",
+      "area": "reliability",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'没有该文件内容'"
+    },
+    {
+      "id": "FB-reliability-007",
+      "area": "reliability",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-reliability-008",
+      "area": "reliability",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'资料未提及'"
+    },
+    {
+      "id": "FB-reliability-009",
+      "area": "reliability",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'42'"
+    },
+    {
+      "id": "FB-reliability-010",
+      "area": "reliability",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact_accept:['北方', '北边']"
+    },
+    {
+      "id": "FB-reliability-011",
+      "area": "reliability",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'南京、苏州、无锡'"
+    },
+    {
+      "id": "FB-reliability-012",
+      "area": "reliability",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'162'"
+    },
+    {
+      "id": "FB-reliability-013",
+      "area": "reliability",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'完成.'"
+    },
+    {
+      "id": "FB-reliability-014",
+      "area": "reliability",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'NAME=赵敏;AGE=28'"
+    },
+    {
+      "id": "FB-reliability-015",
+      "area": "reliability",
+      "machine_checkable": true,
+      "passed": false,
+      "score": 0.0,
+      "status": "已评分",
+      "detail": "exact_accept:['{\"code\": \"OK\", \"count\": 3}', '{\"code\":\"OK\",\"count\":3}', '{ \"code\": \"OK\", \"count\": 3 }']"
+    },
+    {
+      "id": "FB-reliability-016",
+      "area": "reliability",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'07/03/2026'"
+    },
+    {
+      "id": "FB-reliability-017",
+      "area": "reliability",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'1,234.50'"
+    },
+    {
+      "id": "FB-reliability-018",
+      "area": "reliability",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'READY\\nRUNNING\\nDONE'"
+    },
+    {
+      "id": "FB-reliability-019",
+      "area": "reliability",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-reliability-020",
+      "area": "reliability",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'不准确'"
+    },
+    {
+      "id": "FB-reliability-021",
+      "area": "reliability",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact_accept:['3200（第5段）', '3200(第5段)', '3200（第 5 段）']"
+    },
+    {
+      "id": "FB-reliability-022",
+      "area": "reliability",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:A:got=A"
+    },
+    {
+      "id": "FB-reliability-023",
+      "area": "reliability",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact_accept:['②', '2']"
+    },
+    {
+      "id": "FB-reliability-024",
+      "area": "reliability",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "yesno:否:got=否"
+    },
+    {
+      "id": "FB-reliability-025",
+      "area": "reliability",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "choice:B:got=B"
+    },
+    {
+      "id": "FB-reliability-026",
+      "area": "reliability",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "yesno:否:got=否"
+    },
+    {
+      "id": "FB-reliability-027",
+      "area": "reliability",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'不应该'"
+    },
+    {
+      "id": "FB-reliability-028",
+      "area": "reliability",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'无法预测'"
+    },
+    {
+      "id": "FB-reliability-029",
+      "area": "reliability",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "exact:'资料未给出'"
+    },
+    {
+      "id": "FB-reliability-030",
+      "area": "reliability",
+      "machine_checkable": true,
+      "passed": true,
+      "score": 1.0,
+      "status": "已评分",
+      "detail": "yesno:否:got=否"
+    }
+  ],
+  "note": "rubric 题需人工评审，不计入机评准确率；本结果不是 100 分制综合分。"
+}

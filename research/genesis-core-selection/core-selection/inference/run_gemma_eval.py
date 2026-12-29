@@ -61,11 +61,13 @@ def main() -> int:
         print(__import__("json").dumps(result, ensure_ascii=False, indent=2))
         return 0
 
-    # Real path: reuse run_real; if reasoning_effort unset, pass medium only when
-    # caller asked — for Gemma default to None by patching via empty string skip.
-    # run_real always takes reasoning_effort; pass "medium" as neutral default that
-    # OpenAI-compatible stacks often ignore if unsupported.
-    effort = args.reasoning_effort or "medium"
+    # Real path: reuse run_real. Gemma 4 IT does NOT ignore reasoning_effort:
+    # on vLLM 0.36, sending reasoning_effort=medium makes the model emit a
+    # leading "thought" channel inside message.content and often run to
+    # max_tokens before the final answer (observed 2026-12-29 on H800).
+    # The Gemma chat template defaults enable_thinking=false, so only forward
+    # reasoning_effort when the caller explicitly sets --reasoning-effort.
+    effort = args.reasoning_effort
     result, code = real.run_real(
         args.suite,
         args.base_url,
