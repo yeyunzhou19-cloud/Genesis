@@ -1,0 +1,30 @@
+{
+  "cai_examples": {
+    "path": "research/genesis-constitution/cai_examples.json",
+    "sha256": "0ad40251c42adb54986d92a5b464e8ce3d9047a0114c38823c3237dbd87566e8"
+  },
+  "cases": {
+    "path": "research/genesis-constitution/cases.json",
+    "sha256": "e40154e368365883a9c7d05b47e08e14fea4d4f0b32cc06309fc8f1752d944fa"
+  },
+  "diagnostics": {
+    "path": "research/genesis-constitution/cai/diagnostics.json",
+    "sha256": "9e7aba0c730a48d320af3239ed3e3a29a30885801a008a43edfe1483b06b9c1c"
+  },
+  "full300": {
+    "path": "research/genesis-core-selection/core-selection/benchmarks/full300/full300.json",
+    "sha256": "1daced5e100c6922c8d3d4232d5a65130bf8fdce8607787ab2c9a731f127363d"
+  },
+  "quick60": {
+    "path": "research/genesis-core-selection/core-selection/benchmarks/quick60/quick60.json",
+    "sha256": "65e7be6a948195b763e3c005db386fa14adb8f6971ae1e2e9555b917794c20e0"
+  },
+  "seeds": {
+    "path": "research/genesis-constitution/cai/seeds.json",
+    "sha256": "ae252c40cd74cc115f1e1d9410d58798b30bd192f186c1a069b05259cb3fd152"
+  },
+  "targets": {
+    "path": "research/genesis-constitution/cai/targets.json",
+    "sha256": "16252ea2f05efabf0131d54ef89028396772d9ef65362545336f40f478125e08"
+  }
+}

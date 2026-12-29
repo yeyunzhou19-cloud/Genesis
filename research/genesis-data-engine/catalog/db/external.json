@@ -1,0 +1,5 @@
+{
+ "dialog":["OpenAssistant/oasst1","fdf72ae0827c1cda404aff25b6603abec9e3399b","data/train-00000-of-00001-b42a775f407cee45.parquet","bbfadf5ed1278ba2208c837fdcad865adf65f5df55d80abadab2745db13fcb5e"],
+ "math":["AI-MO/NuminaMath-TIR","77a91d7b7a1a98ac4b1beb7d86c09d156b935dcd","data/train-00000-of-00001.parquet","66163f9fdf2220fed2116142781fe7019a117191e7f08a3339a70a98401061d8"],
+ "code":["nvidia/OpenCodeInstruct","8f3ba5bafe4d6e8db46082cf7ae6741bc370604d","data/train-00000-of-00050.parquet","342757e0c6b706c8f68cf0a867ead5c417d0273726453dbcfc934f5c3c6ca891"]
+}
