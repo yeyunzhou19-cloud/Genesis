@@ -43,7 +43,7 @@ def units(tag,path,card):
             yield group,str(r.get('domain','math')),[i],q,a,([] if status=='pending_review' else [status])
 
 
-def sample(db,raw,add):
+def sample(db,raw,add,extend=False):
     for tag,entry in json.loads((HERE/'external.json').read_text()).items():
         src,rev,part,sha = entry
         status,card = db.execute('SELECT status,card FROM source WHERE id=?',(src,)).fetchone()
@@ -53,9 +53,14 @@ def sample(db,raw,add):
         with file.open('rb') as fp:
             if hashlib.file_digest(fp,'sha256').hexdigest()!=sha:
                 raise ValueError('hash mismatch '+tag)
-        db.execute('INSERT INTO artifact VALUES(?,?,?,?,?)',(tag,*entry))
+        if extend:
+            previous = db.execute('SELECT * FROM artifact WHERE id=?',(tag,)).fetchone()
+            if previous!=(tag,*entry):
+                raise ValueError('artifact mismatch')
+        else:
+            db.execute('INSERT INTO artifact VALUES(?,?,?,?,?)',(tag,*entry))
         buckets = defaultdict(list)
-        seen = set()
+        seen = {g[len(tag)+1:] for g, in db.execute('SELECT group_id FROM item WHERE artifact=?',(tag,))}
         card = json.loads(card)
         for group,category,indices,q,a,flags in units(tag,file,card):
             if group in seen or not re.search(r'\w',q):
@@ -63,7 +68,7 @@ def sample(db,raw,add):
             seen.add(group)
             bucket = category+':'+str(int(len(q)>120)+int(len(q)>400))
             buckets[bucket].append((group,indices))
-        rng = random.Random(43)
+        rng = random.Random(59 if extend else 43)
         for v in buckets.values():
             rng.shuffle(v)
         ordered = [v for _,v in sorted(buckets.items())]
