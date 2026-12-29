@@ -2,6 +2,8 @@
 
 [中文全文](full/Constitution.zh.md) · [English](full/Constitution.en.md) · [章节索引](full/Index.md) · [当前摘要](full/runtime.zh.txt) · [74 题](cases.json) · [验证记录](Validation.md)
 
+**正式后训练底座为 Gemma 4 31B Base。** IT 只做独立能力评测。见 [选型记录](../genesis-core-selection/core-selection/gemma-4-31b/ROADMAP.md) 和 [校验入口](cai/base_route.py)。
+
 仅保留 v0.6。第 5 节新增“关于思考的自由”，第 27 节确定宪法式人工智能训练路线。保留美学条款。见 [训练试验说明](CAI.md)。中英文全文及运行时摘要均在 full 目录。正文尚未用于训练。
 
 [训练集准备记录](cai/dataset.md) · [训练种子](cai/seeds.json)

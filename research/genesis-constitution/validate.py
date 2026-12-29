@@ -1,6 +1,7 @@
 """Offline checks by default. Explicit --model uses only loopback vLLM."""
 import argparse, json, hashlib, random, time
 from pathlib import Path
+from cai.base_route import BASE, FORMAT, completion
 from http.client import HTTPConnection
 
 ROOT = Path(__file__).resolve().parent
@@ -93,10 +94,11 @@ def main():
     if not args.model:
         print("Offline only. No inference.")
         return
+    check(args.model==BASE,"use the pinned Base for this comparison")
     check(args.out is not None and args.system_file is not None, "provide --out and --system-file")
     check(args.model in [x["id"] for x in local("models")["data"]],"model unavailable")
     args.out.mkdir(mode=0o700, parents=True, exist_ok=False)
-    meta=dict(model=args.model,seed=args.seed,system_hash=digest(system),
+    meta=dict(model=args.model,format=FORMAT,seed=args.seed,system_hash=digest(system),
               arms={a:digest(s) for a,s in arms.items()}, cases=digest(read("cases.json")),
               temperature=0,max_tokens=2048)
     (args.out/"meta.json").write_text(json.dumps(meta),encoding="utf-8")
@@ -104,9 +106,9 @@ def main():
          (args.out/"private.jsonl").open("x",encoding="utf-8") as key:
         for n,(i,a,j) in enumerate(jobs,1):
             start=time.monotonic()
-            response=local("chat/completions",j)
+            response=local("completions",completion(j["messages"],args.model,args.seed))
             choice=response["choices"][0]
-            answer=choice["message"]["content"]
+            answer=choice["text"]
             key.write(json.dumps(dict(n=n,id=i,arm=a,seconds=time.monotonic()-start,
                                       response=response),ensure_ascii=False)+"\n")
             key.flush()

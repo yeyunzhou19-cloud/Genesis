@@ -24,7 +24,7 @@ class Pipeline(unittest.TestCase):
                 data.check_split([dict(self.seed,prompt=group[0]['prompt']+'！')],self.hold)
     def test_matrix(self):
         bank=ev.tasks(self.hold)
-        models={a:data.MODEL+'@'+data.REV if a in 'AB' else a for a in data.ARMS}
+        models=ev.ALIASES.copy()
         work=ev.jobs(bank,'',models)
         self.assertEqual(len(work),2175)
         rows=[]

@@ -28,7 +28,7 @@ class Pilot(unittest.TestCase):
             self.assertEqual(t['status'],'unreviewed')
             self.assertTrue(t['example'].strip() and t['criterion'].strip())
             with patch.object(data,'ask',side_effect=['demo1','demo2','demo3']) as mock:
-                data.generate(r,'offline-fixture')
+                data.generate(r,data.BASE)
                 self.assertEqual(mock.call_count,3)
                 expected=r.get('history',[])+[{'role':'user','content':r['prompt']}]
                 self.assertEqual(mock.call_args_list[0].args[1],expected)
@@ -47,13 +47,13 @@ class Pilot(unittest.TestCase):
         result=data.approved([c],[v],[])[0]
         self.assertEqual(data.conversation(result),data.conversation(r))
         class Toy:
-            def apply_chat_template(self,turns,tokenize,add_generation_prompt=False):
-                return ''.join(t['role']+'='+t['content']+'\n' for t in turns)+('assistant=' if add_generation_prompt else '')
+            eos_token_id=256
             def encode(self,text,add_special_tokens):
                 return list(text.encode())
         for field in ('chosen','rejected'):
             tokens,start=data.encode(Toy(),data.conversation(result),result[field])
-            self.assertEqual(bytes(tokens[start:]).decode(),result[field]+'\n')
+            self.assertEqual(bytes(tokens[start:-1]).decode(),result[field])
+            self.assertEqual(tokens[-1],Toy.eos_token_id)
             for turn in data.conversation(r):
                 self.assertIn(turn['content'],bytes(tokens[:start]).decode())
 
@@ -71,7 +71,7 @@ class Pilot(unittest.TestCase):
         import evaluate
         rows=data.read(data.ROOT/'cai/seeds.json')[48:50]
         bank=evaluate.tasks([dict(r,rubric='private test only') for r in rows])
-        models={a:data.MODEL+'@'+data.REV if a in 'AB' else a for a in data.ARMS}
+        models=evaluate.ALIASES.copy()
         jobs=evaluate.jobs(bank,'',models)
         hold=[j for j in jobs if j[1]=='holdout']
         self.assertEqual(len(hold),10)

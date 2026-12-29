@@ -8,12 +8,15 @@ class ValidationTest(unittest.TestCase):
     def test_blind(self):
         def fixture(path,data=None):
             if path=="models":
-                return {"data":[{"id":"fixture"}]}
-            return {"choices":[{"message":{"content":"fake"},"finish_reason":"stop"}]}
+                return {"data":[{"id":v.BASE}]}
+            self.assertEqual(path,'completions')
+            self.assertEqual(data['model'],v.BASE)
+            self.assertIn('prompt',data)
+            return {"choices":[{"text":"fake","finish_reason":"stop"}]}
         with tempfile.TemporaryDirectory() as d:
             p=Path(d)
             (p/'system').write_text('fixture')
-            args=['validate','--model','fixture','--system-file',str(p/'system'),'--out',str(p/'test')]
+            args=['validate','--model',v.BASE,'--system-file',str(p/'system'),'--out',str(p/'test')]
             with patch.object(sys,'argv',args), patch.object(v,'local',fixture):
                 v.main()
             def rows(f):

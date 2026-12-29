@@ -1,6 +1,7 @@
 """Local vLLM only. Untrusted generated code is never run by this process."""
 import argparse, random, sys
 from pathlib import Path
+from base_route import ALIASES, FORMAT, verify_arm
 from data import CORE, ROOT, MODEL, REV, ARMS, suites, read, write, ask, local, require, sha, check_split, conversation
 sys.path.insert(0,str(CORE/'evaluators'))
 from full300_checker import check_full300
@@ -14,8 +15,7 @@ def tasks(hold):
     return {(name,str(q['id'])):q for name,items in bank.items() for q in items}
 
 def jobs(bank,system,models):
-    base=MODEL+'@'+REV
-    require(models['A']==models['B']==base and len({models[a] for a in ARMS})==4,'aliases')
+    require(models==ALIASES,'expected Base A/B and pinned Genesis adapters')
     summary=(ROOT/'full/runtime.zh.txt').read_text(encoding='utf8')
     result=[]
     for arm in ARMS:
@@ -31,7 +31,7 @@ def collect(out,bank,system,models):
     work=jobs(bank,system,models)
     require(set(models.values()) <= {x['id'] for x in local('models')['data']},'missing aliases')
     out.mkdir(mode=0o700,parents=True,exist_ok=False)
-    write(out/'meta.json',dict(models=models,base_system=sha(system),bank=sha(list(bank.items())),
+    write(out/'meta.json',dict(models=models,format=FORMAT,base_system=sha(system),bank=sha(list(bank.items())),
                               summary=sha((ROOT/'full/runtime.zh.txt').read_text()),seed=43))
     blind=[]
     answers=[]
@@ -92,17 +92,19 @@ if __name__=='__main__':
     hold=read(args.holdout)
     bank=tasks(hold)
     if args.mode=='collect':
-        models={'A':MODEL+'@'+REV,'B':MODEL+'@'+REV}
+        models=ALIASES.copy()
         hashes=set()
         for a in 'CDE':
             m=read(args.adapters/a/'training.json')
-            require(m['arm']==a and m['revision']==REV and m['holdout']==sha(hold),'wrong arm')
+            verify_arm(m,a)
+            require(m['holdout']==sha(hold),'wrong holdout')
             hashes.add((m['data'],m['seed'],m['budget']))
-            models[a]='genesis-'+a
         require(len(hashes)==1,'training sets differ')
         collect(args.out,bank,args.system.read_text(encoding='utf8'),models)
     else:
-        require(read(args.out/'meta.json')['bank']==sha(list(bank.items())),'bank mismatch')
+        meta=read(args.out/'meta.json')
+        require(meta['models']==ALIASES and meta.get('format')==FORMAT,'not a Base experiment')
+        require(meta['bank']==sha(list(bank.items())),'bank mismatch')
         summary,todo=report(read(args.out/'private.json'),bank,read(args.votes) if args.votes else [])
         if todo:
             random.SystemRandom().shuffle(todo)

@@ -5,9 +5,10 @@
 ## CAI-01 · 核对依据
 
 - [Genesis 宪法](../full/Constitution.zh.md) 第 5、27 节以及现有 74 道回归题。只评可观察的回答和动作，不要求展示私人推演。
-- [底座证据](../../genesis-core-selection/core-selection/gemma-4-31b/evidence/weight-verify-h800-2026-12-29.json) 与 [权重清单](../../genesis-core-selection/core-selection/gemma-4-31b/tools/hf_weight_manifest_it_842da379.json) 指向 google/gemma-4-31B-it，版本 842da3794eaa0b77d5f08bae87a17459d91ff475，两片共 62,546,338,248 字节。训练入口核对两片校验值。旧 full300_run.json 的 schema 和 pinned_revision_expected 沿用了 GPT-OSS 字段，不能用这两个字段认定实际模型。保留历史记录，后续重跑 A。
+- [选型决策](../../genesis-core-selection/core-selection/gemma-4-31b/ROADMAP.md) 将正式后训练锁定在 [Gemma 4 31B Base](../../genesis-core-selection/core-selection/gemma-4-31b/tools/hf_weight_manifest_base_5bbc2fb1.json)，服务名为 google/gemma-4-31B@5bbc2fb1c1b2c611d06e3d9f23c170ba21659d89。生成、审核准入、SFT、DPO 和五组评测都按此身份执行。版本不符的旧候选须重新生成和审核，不能改标签复用。
+- [历史 IT 核验](../../genesis-core-selection/core-selection/gemma-4-31b/evidence/weight-verify-h800-2026-12-29.json) 仅供单独评测参考。两个版本分片大小相同，必须核对内容。运行 python cai/base_route.py "$BASE" 核验本地快照后再启动推理服务。训练入口重复核验。服务别名仅为路由约定，须另行核查服务实际挂载的目录。
 - [旧训练入口](../../genesis-core-selection/training/train_sft.py) 为小模型 completion-only SFT。本试验保留只对答案计算损失的原则，改用适配 Gemma 4 的条件生成类和语言层 LoRA。参考 [数据引擎](https://github.com/yeyunzhou19-cloud/Genesis/blob/b92964c1a84c1a6c41356644f1f013c8f70c0fed/research/genesis-data-engine/gde/engine.py) 的来源和核验分层，开放式审美判断交独立审核。
-- [上次推理入口](../../genesis-core-selection/core-selection/inference/run_gemma_eval.py) 不默认传 reasoning_effort。新流程同样省略该项。须在真实服务核对聊天模板保留系统消息且最终输出无私有思考通道。
+- Base 清单不含 IT 聊天模板。使用 [统一格式](base_route.py) genesis-text-v1 组织 system、user、assistant，调用本地 /v1/completions。仅提示前缀启用特殊标记，训练回答单独编码并追加 EOS。使用真实分词器核查训练和推理前缀一致后，先小批量检查可读性和指令执行情况。Base 若未能有效批评和修订，暂停筛查，不自动切换 IT。
 
 ## CAI-02 · 开源复用与取舍
 
@@ -40,13 +41,13 @@ python cai/data.py prepare "$RUN/candidates.json" "$RUN/prepared.json" --votes "
 
 | 组 | 固定条件 | 变化 |
 |---|---|---|
-| A | 原始模型 | 原始系统消息 |
+| A | 未训练的 Gemma 4 31B Base | 原始系统消息 |
 | B | A 的同一权重 | 加宪法摘要 |
 | C | 从 A 重新初始化适配器 | SFT |
 | D | 从 A 重新初始化适配器 | DPO，参考为训练前的 A |
 | E | 从 A 重新初始化适配器 | SFT 后接 DPO，参考为本组 SFT 结束时的模型 |
 
-[train.py](train.py) 单卡 BF16，秩 8，学习率 0.00002。SFT 只计算完整回答及结束符的平均交叉熵。DPO 在该阶段更新前缓存参考回答的成对对数概率差，以序列求和，beta 为 0.1。模板不匹配或超长即停止。每组独立进程，输出目录不得复用。单卡显存是否足够仍待验证。
+[train.py](train.py) 单卡 BF16，秩 8，学习率 0.00002。SFT 只计算完整回答及结束符的平均交叉熵。DPO 在该阶段更新前缓存参考回答的成对对数概率差，以序列求和，beta 为 0.1。缺少结束标记或超长即停止。每组独立进程，输出目录不得复用。单卡显存是否足够仍待验证。
 
 预算单位按前向序列计。每个 SFT 样本 1，每个 DPO 偏好对 4，E 平分。预算 8 是最小流程检查值，需至少 8 条获准样本且至少 2 个严格偏好对。实际成本还取决于序列长度、反向传播和硬件。正式比较须按相近长度配对抽样，核对日志中的策略与参考 token 数、运行时间和显存，至少重复多个种子。不能把等序列数称为等算力。
 
@@ -57,7 +58,7 @@ for arm in C D E; do
 done
 ~~~
 
-BASE 为已核验的本地目录。RUN 为私有运行目录。先释放训练进程，再用兼容服务加载同一底座和输出的三个适配器，按实际文件核验别名映射。A/B 的服务名称为模型 ID 加 @ 和完整 revision，C/D/E 为 genesis-C、genesis-D、genesis-E。只使用本机 8000 端口。服务必须保留相同模板与解码设置，BASE_SYSTEM 为原系统消息文件，无消息时用空文件。
+BASE 为已核验的本地目录。RUN 为私有运行目录。先释放训练进程，再用兼容服务加载同一底座和输出的三个适配器，按实际文件核验别名映射。A/B 的服务名称为模型 ID 加 @ 和完整 revision，C/D/E 为 genesis-base-5bbc2fb1-C、genesis-base-5bbc2fb1-D、genesis-base-5bbc2fb1-E。只使用本机 8000 端口。服务必须保留相同模板与解码设置，BASE_SYSTEM 为原系统消息文件，无消息时用空文件。
 
 ~~~sh
 python cai/evaluate.py collect "$HOLD" "$RUN/eval" --system "$BASE_SYSTEM" --adapters "$RUN"

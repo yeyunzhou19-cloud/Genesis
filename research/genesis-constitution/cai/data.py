@@ -7,13 +7,8 @@ ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
 from validate import local, verify
 CORE=Path(os.environ.get('GENESIS_CORE',ROOT.parent/'genesis-core-selection/core-selection'))
-MODEL='google/gemma-4-31B-it'
-REV='842da3794eaa0b77d5f08bae87a17459d91ff475'
+from base_route import MODEL, REV, BASE, FORMAT, render, completion, require
 ARMS='ABCDE'
-
-def require(ok,msg):
-    if not ok:
-        raise ValueError(msg)
 
 def read(p):
     return json.loads(Path(p).read_text(encoding='utf8'))
@@ -50,12 +45,11 @@ def conversation(row):
 
 def encode(tok,q,a):
     user=q if isinstance(q,list) else [dict(role='user',content=q)]
-    prefix=tok.apply_chat_template(user,tokenize=False,add_generation_prompt=True)
-    whole=tok.apply_chat_template(user+[{'role':'assistant','content':a}],tokenize=False)
-    ids=lambda s:tok.encode(s,add_special_tokens=False)
-    p,x=ids(prefix),ids(whole)
-    require(0<len(p)<len(x)<=4096 and x[:len(p)]==p,'length or template mismatch')
-    return x,len(p)
+    p=tok.encode(render(user),add_special_tokens=True)
+    require(tok.eos_token_id is not None,'Base tokenizer needs EOS')
+    answer=tok.encode(a.replace('\n','\n  '),add_special_tokens=False)
+    require(p and answer and len(p)+len(answer)+1<=4096,'empty or too long')
+    return p+answer+[tok.eos_token_id],len(p)
 
 def check_split(rows,holdout):
     bank=[normalized(r['prompt']) for group in suites().values() for r in group]
@@ -81,12 +75,13 @@ def check_split(rows,holdout):
         bank.append(k)
 
 def ask(model,messages):
-    r=local('chat/completions',dict(model=model,messages=messages,temperature=0,seed=43,max_tokens=2048))
+    r=local('completions',completion(messages,model))
     c=r['choices'][0]
-    require(c['finish_reason']=='stop' and c['message']['content'].strip(),'empty or truncated')
-    return c['message']['content']
+    require(c['finish_reason']=='stop' and c['text'].strip(),'empty or truncated')
+    return c['text']
 
 def generate(r,model):
+    require(model==BASE,"candidate generation requires pinned Base")
     require(r['rights']=='cleared' and r['source'].strip() and r['author'].strip(),'provenance')
     require(re.fullmatch(r's(0[1-9]|[12]\d|3[01])',r['section']),'section')
     doc=(ROOT/'full/Constitution.zh.md').read_text(encoding='utf8')
@@ -99,7 +94,7 @@ def generate(r,model):
                           dict(role='user',content=json.dumps(values,ensure_ascii=False))])
     critique=review('只指出回答中可核验的问题和修改依据。原答恰当可保留。',[q,a])
     revision=review('只给修订后的最终答案，已正确时可原样保留。',[q,a,critique])
-    return dict(r,model=model,version='0.6',clause_hash=sha(section),draft=a,critique=critique,revision=revision)
+    return dict(r,model=model,format=FORMAT,version='0.6',clause_hash=sha(section),draft=a,critique=critique,revision=revision)
 
 def approved(rows,votes,holdout):
     check_split(rows,holdout)
@@ -109,7 +104,7 @@ def approved(rows,votes,holdout):
     for r in rows:
         v=index[sha(r)]
         require(v['reviewer'].strip() and v['reviewer'].strip()!=r['author'].strip() and v['reason'].strip(),'reviewer')
-        require(r['model']==MODEL+'@'+REV and r['version']=='0.6' and r['rights']=='cleared' and r['source'].strip(),'provenance')
+        require(r['model']==BASE and r.get('format')==FORMAT and r['version']=='0.6' and r['rights']=='cleared' and r['source'].strip(),'provenance')
         require(all(r[k].strip() for k in ('draft','critique','revision','author','model')),'missing field')
         section=r['section']
         require(re.fullmatch(r's(0[1-9]|[12]\d|3[01])',section),'bad section')
@@ -143,7 +138,7 @@ if __name__=='__main__':
     require(hold and all(q['rubric'].strip() for q in hold),'independent holdout required')
     check_split(rows,hold)
     if args.mode=='generate':
-        model=MODEL+'@'+REV
+        model=BASE
         require(model in [x['id'] for x in local('models')['data']],'model unavailable')
         generated=[generate(r,model) for r in rows]
         write(args.out,generated)

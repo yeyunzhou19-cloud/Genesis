@@ -1,27 +1,12 @@
 """One local, text-only LoRA training arm per run. No network downloads."""
-import argparse, hashlib, random
+import argparse, random
 from pathlib import Path
 import torch
 from torch.nn import functional as F
 from peft import LoraConfig, get_peft_model
 from data import CORE, REV, MODEL, read, write, sha, require, approved, encode, conversation
 
-def weights(path):
-    m=read(CORE/'gemma-4-31b/tools/hf_weight_manifest_it_842da379.json')
-    require((m['model_id'],m['revision'])==(MODEL,REV),'wrong manifest')
-    shards=[f for f in m['files'] if f['path'].endswith('.safetensors')]
-    require(len(shards)==2 and {x.name for x in path.glob('*.safetensors')}=={f['path'] for f in shards},'shards')
-    for f in m['files']:
-        file=path/f['path']
-        require(file.stat().st_size==f['size'],'file size mismatch '+f['path'])
-        if f not in shards:
-            raw=file.read_bytes()
-            actual=(hashlib.sha256(raw).hexdigest() if f['lfs_sha256'] else
-                    hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest())
-            require(actual==(f['lfs_sha256'] or f['git_oid']),'metadata mismatch '+f['path'])
-    for f in shards:
-        with (path/f['path']).open('rb') as fd:
-            require(hashlib.file_digest(fd,'sha256').hexdigest()==f['lfs_sha256'],'weight mismatch')
+from base_route import weights, FORMAT
 
 def adapt(base):
     cfg=LoraConfig(task_type='CAUSAL_LM',r=8,lora_alpha=16,lora_dropout=0.0,
@@ -93,7 +78,7 @@ if __name__=='__main__':
     require(hold and all(r['rubric'].strip() for r in hold),'blind set')
     rows=approved(read(args.candidates),read(args.votes),hold)
     require(not args.out.exists() and torch.cuda.is_available(),'need CUDA and fresh output')
-    weights(args.base)
+    weights(args.base,CORE)
     torch.manual_seed(args.seed)
     tok=AutoTokenizer.from_pretrained(args.base,local_files_only=True)
     base=Gemma4ForConditionalGeneration.from_pretrained(args.base,local_files_only=True,dtype=torch.bfloat16,device_map={'':0})
@@ -102,4 +87,4 @@ if __name__=='__main__':
     trace=fit(model,rows,lambda q,a:encode(tok,q,a),args.arm,seed=args.seed,budget=args.budget)
     args.out.mkdir(parents=True)
     model.save_pretrained(args.out)
-    write(args.out/'training.json',dict(arm=args.arm,revision=REV,data=sha(rows),holdout=sha(hold),trace=trace,seed=args.seed,budget=args.budget,lr=2e-5))
+    write(args.out/'training.json',dict(arm=args.arm,model=MODEL,format=FORMAT,revision=REV,data=sha(rows),holdout=sha(hold),trace=trace,seed=args.seed,budget=args.budget,lr=2e-5))
