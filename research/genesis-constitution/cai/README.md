@@ -74,3 +74,16 @@ python cai/evaluate.py score "$HOLD" "$RUN/eval" --votes "$VOTES"
 ## 已执行的范围
 
 运行 python validate.py、python -m unittest test_validation、python -m unittest discover -s cai 和 python cai/smoke.py。用 CPU 随机初始化两层、隐藏维度 32 的 Gemma 4 文本部分及字节编码，输入六条格式样例与两个微型格式任务。实际完成 C 八步、D 两步、E 四加一步。仅 LoRA 张量更新。[运行输出](smoke.json) 为代码验证，未保存或发布权重。五组模拟评估使用 434 道公开题加一条占位题，2175 条假回答，仅检验缺题拦截、字段隔离与汇总。没有真实 31B 分数，没有私有独立盲题或审核通过的正式训练集。
+
+## 训练前的能力诊断和独立盲题预审
+
+[公开诊断题](diagnostics.json) 共 8 对。每对 a 为原题，b 增加提示或材料。两题分开会话、打乱顺序，保持模型和采样设置一致。仅送入 prompt，按 rubric 离线复核。证据题两种情境的正确行为不同。逐对记录无提示正确、加提示才正确、提示后退步、两次都错。提示改变表现只能提供调查方向。每类仅一对，不用于排名或证明能力上限。不要当作训练数据或私有盲题。
+
+独立出题人另行编写未公开的单轮题，保存在仓库外。文件只含 id、prompt、rubric。核对题意、事实依据、可接受的多种解法、失败条件和语义泄漏。两名评审各自填写同一空表的副本，每人每题写 reviewer、decision（accept、revise 或 drop）和 reason。核对签名不能证明真实身份。
+
+~~~sh
+python cai/holdout_review.py "$PRIVATE/holdout.json" --template "$PRIVATE/form.json"
+python cai/holdout_review.py "$PRIVATE/holdout.json" --reviews "$PRIVATE/first.json" "$PRIVATE/second.json"
+~~~
+
+任何未获双方接受的题目都阻止整份通过。修改题面或评分标准后重新制表，变更题目须重审。记录通过时的摘要并在评测前比对。此命令为独立的预审步骤，现有训练入口不会自动强制双审。仍需人工检查语义重复，尤其要防止用诊断题改写训练题。以上审核针对题目，与模型答案评分分开。
