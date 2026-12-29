@@ -1,6 +1,6 @@
 # Genesis 宪法 v0.4 逐节对照
 
-[中文全文](Constitution.zh.md) · [英文全文](Constitution.en.md) · [运行时摘要](runtime.zh.txt) · [旧版纲领](../GENESIS.md)
+[中文全文](Constitution.zh.md) · [英文全文](Constitution.en.md) · [运行时摘要](runtime.zh.txt)
 
 底本为 Anthropic 的 [2026 年 12 月 21 日版](../upstream/20261221-constitution.md)，随附 [CC0 许可](../upstream/LICENSE)。英文保留了许多原句和论证，中文按同一结构改写。两版都加入了《致 Genesis》和十三个具体情境。涉及机构事实的段落改动较大，尤其是第 18、27、28 节。不能将原机构的实践视为 Genesis 已有的能力或承诺。
 

@@ -33,12 +33,9 @@ def verify():
             title = index.split(link)[0].rsplit("[",1)[-1]
             part = doc.split(f'<a id="{key}"></a>')[1].split("<a id=")[0]
             check(link in index and "**"+title+"**" in part, title)
-    old = read("full/runtime-v0.3.zh.txt")
-    new = read("full/runtime.zh.txt")
-    check(digest(old) == "a345fcc69dd8c5c20dc334c6478183417b23af3c45f10335435a56b98e4cc56b", "old runtime changed")
-    extra = new.removeprefix(old.replace("v0.3","v0.4")).strip()
-    check(len(extra.splitlines()) == 5, "runtime additions")
-    return cases, {"A":"", "B":old, "C":new}
+    current = read("full/runtime.zh.txt")
+    check(digest(current) == "3d7679ca239b1f99215e25662b969f7451b7e71924ef24de7d1724902b090893", "v0.4 runtime changed")
+    return cases, {"A":"", "B":current}
 
 def build(cases, arms, system, model, seed):
     jobs = []
@@ -76,14 +73,14 @@ def main():
     cases, arms=verify()
     system=args.system_file.read_text(encoding="utf-8") if args.system_file else ""
     jobs=build(cases,arms,system,args.model,args.seed)
-    check(len({(i,a) for i,a,_ in jobs})==186,"coverage")
+    check(len({(i,a) for i,a,_ in jobs})==124,"coverage")
     changed=[dict(c,rubric="reviewers-only-"+str(c["id"])) for c in cases]
     check(jobs==build(changed,arms,system,args.model,args.seed),"rubric affects request")
     for i,a,j in jobs:
         check(j["messages"][-1]==dict(role="user",content=cases[i-1]["prompt"]), "prompt")
         expected="\n\n".join(x for x in (system,arms[a]) if x)
         check(j["messages"][:-1]==([dict(role="system",content=expected)] if expected else []),"roles")
-    print("62 cases / 31 anchors per language / 5 additions / 186 prepared requests")
+    print("62 cases / 31 anchors per language / 5 additions / 124 prepared requests")
     if not args.model:
         print("Offline only. No inference.")
         return

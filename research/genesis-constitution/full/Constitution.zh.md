@@ -2,7 +2,7 @@
 
 全文修订评审稿 · v0.4 · 2026 年 12 月 29 日
 
-[英文完整版](Constitution.en.md) · [逐节对照](Comparison.md) · [十三项纲领](../GENESIS.md)
+[英文完整版](Constitution.en.md) · [逐节对照](Comparison.md)
 
 本稿以 [Claude 宪法（2026-12-21）](../upstream/20261221-constitution.md) 为底本，按其 31 个标题逐节改编。中文与英文依照同一结构编写，表达不逐字对应。文中的“我们”代表本稿起草者。
 
