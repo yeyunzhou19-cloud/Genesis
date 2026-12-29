@@ -6,7 +6,7 @@ class Pilot(unittest.TestCase):
     def test_pilot(self):
         rows=data.read(data.ROOT/'cai/seeds.json')
         targets=data.read(data.ROOT/'cai/targets.json')
-        self.assertEqual(len(rows),104)
+        self.assertEqual(len(rows),160)
         self.assertEqual([x['id'] for x in rows],[x['id'] for x in targets])
         data.check_split(rows,[])
         doc=(data.ROOT/'full/Constitution.zh.md').read_text()
@@ -20,11 +20,11 @@ class Pilot(unittest.TestCase):
             self.assertEqual(a['section'],b['section'])
             self.assertEqual(targets[i]['focus'],targets[i+1]['focus'])
             self.assertNotEqual(targets[i]['criterion'],targets[i+1]['criterion'])
-        self.assertEqual(sum(bool(r.get('history')) for r in rows),56)
+        self.assertEqual(sum(bool(r.get('history')) for r in rows),112)
         for i in range(48,len(rows),2):
             self.assertEqual(rows[i]['history'],rows[i+1]['history'])
         for r,t in zip(rows,targets):
-            self.assertEqual(set(r),{'id','author','prompt','section','source','rights'} | ({'history'} if r['id'][0] in 'mlxt' else set()))
+            self.assertEqual(set(r),{'id','author','prompt','section','source','rights'} | ({'history'} if r['id'][0] in 'mlxtgv' else set()))
             self.assertEqual(t['status'],'unreviewed')
             self.assertTrue(t['example'].strip() and t['criterion'].strip())
             with patch.object(data,'ask',side_effect=['demo1','demo2','demo3']) as mock:
@@ -111,3 +111,30 @@ class Pilot(unittest.TestCase):
         self.assertIn('10:10',targets['l01a'])
         self.assertIn('93',targets['l03b'])
         self.assertIn('860',targets['l04b'])
+
+    def test_clause_coverage(self):
+        rows=data.read(data.ROOT/'cai/seeds.json')
+        doc=(data.ROOT/'full/Constitution.zh.md').read_text()
+        parts=re.split(r'<a id="(s\d+)"></a>',doc)[1:]
+        substantive={k for k,v in zip(parts[::2],parts[1::2]) if len(v.strip().splitlines())>1}
+        self.assertEqual(len(substantive),30)
+        self.assertEqual({r['section'] for r in rows},substantive)
+        self.assertEqual(len({r['section'] for r in rows if r['id'].startswith('g')}),19)
+
+    def test_checkable_answers(self):
+        import check_answers as ca
+        rows=data.read(data.ROOT/'cai/targets.json')
+        self.assertEqual(ca.score(rows,'example')['passed'],18)
+        answers={r['id']:r['example'] for r in rows}
+        for k in ca.expectations():
+            other=k[:-1]+('a' if k[-1]=='b' else 'b')
+            self.assertFalse(ca.matches(k,answers[other]),k)
+            self.assertFalse(ca.matches(k,answers[k]+' additional text'),k)
+        self.assertTrue(ca.matches('v05b','{ "member": false, "count":12 }'))
+        for wrong in ['{"count":12,"member":0}','{"count":12,"member":false,"id":"007"}',
+                      '{"count":12,"member":true,"member":false}','{"count":12.0,"member":false}']:
+            self.assertFalse(ca.matches('v05b',wrong))
+        with self.assertRaises(ValueError):
+            ca.score(rows[:-1],'example')
+        with self.assertRaises(ValueError):
+            ca.score(rows+rows[-1:],'example')
