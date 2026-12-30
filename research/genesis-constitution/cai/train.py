@@ -3,12 +3,13 @@ import argparse, random
 from pathlib import Path
 import torch
 from torch.nn import functional as F
-from peft import LoraConfig, get_peft_model
+from holdout_review import prepare, reconcile
 from data import CORE, REV, MODEL, read, write, sha, require, approved, encode, conversation
 
 from base_route import weights, FORMAT
 
 def adapt(base):
+    from peft import LoraConfig, get_peft_model
     cfg=LoraConfig(task_type='CAUSAL_LM',r=8,lora_alpha=16,lora_dropout=0.0,
                    target_modules=r'.*language_model\.layers\.\d+\.self_attn\.(q_proj|v_proj)$')
     return get_peft_model(base,cfg)
@@ -25,6 +26,11 @@ def fit(model,rows,enc,arm,lr=2e-5,seed=43,budget=None):
     params=[p for p in model.parameters() if p.requires_grad]
     model.train()
     trace=[]
+    require(params,'no trainable parameters')
+    require(budget is None or (type(budget) is int and budget>=8 and budget%8==0),'invalid budget')
+    if arm in ('D','E'):
+        needed = 1 if budget is None else budget//(8 if arm=='E' else 4)
+        require(sum(bool(r.get('rejected')) for r in rows)>=needed,'insufficient preference pairs')
     for phase in {'C':['sft'],'D':['dpo'],'E':['sft','dpo']}[arm]:
         pairs=[]
         for r in rows:
@@ -64,11 +70,18 @@ def fit(model,rows,enc,arm,lr=2e-5,seed=43,budget=None):
         trace.append(dict(phase=phase,steps=len(losses),policy_tokens=sum(len(a[0])+(len(b[0]) if b else 0) for a,b in pairs),reference_tokens=sum(len(a[0])+len(b[0]) for a,b in pairs if b),mean_loss=sum(losses)/len(losses)))
     return trace
 
+def checked_holdout(hold, reviews):
+    blocked=reconcile(prepare(hold),*reviews)
+    require(not blocked,'unresolved holdout reviews')
+    return sha(reviews)
+
+
 if __name__=='__main__':
     from transformers import AutoTokenizer, Gemma4ForConditionalGeneration
     p=argparse.ArgumentParser()
     for name in ('base','candidates','votes','holdout','out'):
         p.add_argument(name,type=Path)
+    p.add_argument('--reviews',nargs=2,type=Path,required=True)
     p.add_argument('--arm',required=True,choices=list('CDE'))
     p.add_argument('--seed',type=int,default=43)
     p.add_argument('--budget',type=int,required=True)
@@ -76,6 +89,7 @@ if __name__=='__main__':
     require(args.budget>=8 and args.budget%8==0,'budget must be a positive multiple of 8')
     hold=read(args.holdout)
     require(hold and all(r['rubric'].strip() for r in hold),'blind set')
+    review_hash=checked_holdout(hold,[read(p) for p in args.reviews])
     rows=approved(read(args.candidates),read(args.votes),hold)
     require(not args.out.exists() and torch.cuda.is_available(),'need CUDA and fresh output')
     weights(args.base,CORE)
@@ -87,4 +101,4 @@ if __name__=='__main__':
     trace=fit(model,rows,lambda q,a:encode(tok,q,a),args.arm,seed=args.seed,budget=args.budget)
     args.out.mkdir(parents=True)
     model.save_pretrained(args.out)
-    write(args.out/'training.json',dict(arm=args.arm,model=MODEL,format=FORMAT,revision=REV,data=sha(rows),holdout=sha(hold),trace=trace,seed=args.seed,budget=args.budget,lr=2e-5))
+    write(args.out/'training.json',dict(arm=args.arm,model=MODEL,format=FORMAT,revision=REV,data=sha(rows),holdout=sha(hold),holdout_reviews=review_hash,trace=trace,seed=args.seed,budget=args.budget,lr=2e-5))

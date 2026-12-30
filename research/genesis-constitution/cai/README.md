@@ -54,7 +54,7 @@ python cai/data.py prepare "$RUN/candidates.json" "$RUN/prepared.json" --votes "
 ~~~sh
 set -e
 for arm in C D E; do
-  python cai/train.py "$BASE" "$RUN/candidates.json" "$RUN/candidates.json.review.json" "$HOLD" "$RUN/$arm" --arm "$arm" --budget 8 --seed 43
+  python cai/train.py "$BASE" "$RUN/candidates.json" "$RUN/candidates.json.review.json" "$HOLD" "$RUN/$arm" --arm "$arm" --budget 8 --seed 43 --reviews "$PRIVATE/first.json" "$PRIVATE/second.json"
 done
 ~~~
 
@@ -86,4 +86,4 @@ python cai/holdout_review.py "$PRIVATE/holdout.json" --template "$PRIVATE/form.j
 python cai/holdout_review.py "$PRIVATE/holdout.json" --reviews "$PRIVATE/first.json" "$PRIVATE/second.json"
 ~~~
 
-任何未获双方接受的题目都阻止整份通过。修改题面或评分标准后重新制表，变更题目须重审。记录通过时的摘要并在评测前比对。此命令为独立的预审步骤，现有训练入口不会自动强制双审。仍需人工检查语义重复，尤其要防止用诊断题改写训练题。以上审核针对题目，与模型答案评分分开。
+任何未获双方接受的题目都阻止整份通过。修改题面或评分标准后重新制表，变更题目须重审。记录通过时的摘要并在评测前比对。此命令为独立的预审步骤，train.py 会对传入的同一份单轮盲题重新核验两张审核表，未通过即停止。仍需人工检查语义重复，尤其要防止用诊断题改写训练题。以上审核针对题目，与模型答案评分分开。
