@@ -1,0 +1,45 @@
+{
+  "pilot": "e95749454a64ffb08cf120991ca6265c1d31121e6515486d4ab97ef0066fdf15",
+  "rows": 600,
+  "controls": 50,
+  "priority": 110,
+  "by_area": {
+    "数学与科学推理": {
+      "numeric_agreement": 99,
+      "spot_match": 21
+    },
+    "编程与软件工程": {
+      "static_link_only": 120
+    },
+    "Agent 工具调用": {
+      "fixture_replay": 90
+    },
+    "长上下文理解": {
+      "fixture_replay": 60
+    },
+    "中文表达与人文知识": {
+      "neither_low": 100,
+      "one_low": 8,
+      "neither_low:specialist": 27,
+      "both_low_zero": 11,
+      "both_low": 3,
+      "one_low:date_conflict": 1
+    },
+    "宪法、价值判断与决策能力": {
+      "judgment_required": 60
+    }
+  },
+  "lexical": {
+    "1": {
+      "beats_shift": 139,
+      "zero": 11,
+      "low": 14
+    },
+    "2": {
+      "beats_shift": 127,
+      "zero": 22,
+      "low": 23
+    }
+  },
+  "training_approved": 0
+}
