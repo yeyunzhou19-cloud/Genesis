@@ -1,0 +1,19 @@
+[Unit]
+Description=Genesis private candidate intake and backup
+RequiresMountsFor=/srv/genesis /mnt/genesis-backup
+ConditionPathIsMountPoint=/mnt/genesis-backup
+
+[Service]
+Type=oneshot
+User=genesis
+Group=genesis
+UMask=0077
+WorkingDirectory=/opt/genesis/research/genesis-data-engine/catalog/db
+ExecStart=/opt/genesis/venv/bin/python vault09.py /srv/genesis/store tick /srv/genesis/raw --limit 500
+ExecStart=/opt/genesis/venv/bin/python vault09.py /srv/genesis/store backup /mnt/genesis-backup/store
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/srv/genesis/store /mnt/genesis-backup
+PrivateNetwork=true
+PrivateTmp=true
+NoNewPrivileges=true

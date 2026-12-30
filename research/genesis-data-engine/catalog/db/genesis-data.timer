@@ -1,0 +1,10 @@
+[Unit]
+Description=Daily Genesis CPU intake
+
+[Timer]
+OnCalendar=*-*-* 03:15:00 Asia/Shanghai
+Persistent=true
+Unit=genesis-data.service
+
+[Install]
+WantedBy=timers.target
