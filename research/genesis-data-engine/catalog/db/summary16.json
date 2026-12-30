@@ -1,0 +1,33 @@
+{
+  "checked": 600,
+  "priority": 125,
+  "signals": {
+    "both_flag": 25,
+    "not_flagged": 112,
+    "disagree": 13,
+    "unchanged": 330,
+    "tests_returned": 116,
+    "incomplete": 4
+  },
+  "test_flags": {
+    "P": 1177,
+    "N": 3,
+    "M": 10,
+    "T": 10
+  },
+  "diagnostics": {
+    "original": {
+      "total": 150,
+      "both_flag": 25,
+      "disagree": 13,
+      "both_keep": 112
+    },
+    "shuffled": {
+      "total": 150,
+      "both_flag": 140,
+      "disagree": 8,
+      "both_keep": 2
+    }
+  },
+  "training_approved": 0
+}
