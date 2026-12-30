@@ -1,0 +1,37 @@
+[
+  {
+    "name": "chat",
+    "file": "ultrachat_200k.parquet",
+    "url": "https://huggingface.co/datasets/HuggingFaceH4/ultrachat_200k/resolve/8049631c405ae6576f93f445c6b8166f76f5505a/data/train_gen-00000-of-00003-a6c9fb894be3e50b.parquet",
+    "sha256": "8172417116ff18bb0d1ecc2166a658ebabf79a6c9cf02d8cad411fa764548663",
+    "train_allowed": false
+  },
+  {
+    "name": "thinking",
+    "file": "Multilingual-Thinking.parquet",
+    "url": "https://huggingface.co/datasets/HuggingFaceH4/Multilingual-Thinking/resolve/f423949d2726f5a5633ea10ac45bc1ea1e0de6e7/data/train-00000-of-00001.parquet",
+    "sha256": "db53734e93e43a211c631b460fdfc6c01fa0c919f426046e89360928a6f85e26",
+    "train_allowed": false
+  },
+  {
+    "name": "aya",
+    "file": "aya_dataset.parquet",
+    "url": "https://huggingface.co/datasets/CohereForAI/aya_dataset/resolve/f9ea04583f02a8f86404ff6c58bf75fe637df8a2/data/train-00000-of-00001.parquet",
+    "sha256": "51baa85043b569ba117f41516b32d1b0e4e2647fb203a08933f98a556fb1fb06",
+    "train_allowed": false
+  },
+  {
+    "name": "belle",
+    "file": "belle.jsonl",
+    "url": "https://huggingface.co/datasets/BelleGroup/train_0.5M_CN/resolve/29c35e9b56c7fc91f04a613ed33896f7a19bad54/Belle_open_source_0.5M.json",
+    "sha256": "35f7cf4f4f17b50e931291aae30fdfd32507671a97d3c5059c85a020a2e59ae3",
+    "train_allowed": false
+  },
+  {
+    "name": "coig",
+    "file": "coig.jsonl",
+    "url": "https://huggingface.co/datasets/m-a-p/COIG-CQIA/resolve/8b55868c6168adf86c30e7ca0f782cca1c514297/COIG-CQIA-full.jsonl",
+    "sha256": "f2a6a758362b7fa5d5c29c9ae0946f2fbf8c9318b6fb48c0e62f8b774d8ff518",
+    "train_allowed": false
+  }
+]

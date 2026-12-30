@@ -1,0 +1,78 @@
+{
+  "chat": {
+    "total": 85344,
+    "screen": {
+      "queued": 84576,
+      "risk": 748,
+      "invalid": 17,
+      "empty_normalized": 2,
+      "repeat_start": 1
+    },
+    "queued_by_type": {
+      "open_multi": 84576
+    }
+  },
+  "thinking": {
+    "total": 1000,
+    "screen": {
+      "queued": 923,
+      "over_limit": 2,
+      "repeat_start": 63,
+      "risk": 9,
+      "empty_normalized": 1,
+      "echo": 1,
+      "invalid": 1
+    },
+    "queued_by_type": {
+      "French": 188,
+      "English": 190,
+      "German": 183,
+      "Spanish": 174,
+      "Italian": 188
+    }
+  },
+  "aya": {
+    "total": 202362,
+    "screen": {
+      "queued": 161112,
+      "repeat_start": 40869,
+      "risk": 199,
+      "empty_normalized": 56,
+      "over_limit": 51,
+      "echo": 65,
+      "invalid": 10
+    },
+    "queued_by_type": {
+      "other": 156670,
+      "zho": 4442
+    }
+  },
+  "belle": {
+    "total": 519255,
+    "screen": {
+      "queued": 510659,
+      "risk": 1760,
+      "empty_normalized": 156,
+      "repeat_start": 6636,
+      "echo": 18,
+      "invalid": 26
+    },
+    "queued_by_type": {
+      "direct": 510659
+    }
+  },
+  "coig": {
+    "total": 44694,
+    "screen": {
+      "queued": 43168,
+      "repeat_start": 1394,
+      "risk": 90,
+      "invalid": 1,
+      "empty_normalized": 41
+    },
+    "queued_by_type": {
+      "direct": 37738,
+      "with_input": 5430
+    }
+  }
+}
