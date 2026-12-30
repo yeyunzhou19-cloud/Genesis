@@ -1,0 +1,38 @@
+{
+  "grades": {
+    "A": 80,
+    "B": 760,
+    "C": 2980,
+    "Q": 20
+  },
+  "reasons": {
+    "collision": 11,
+    "contact": 9
+  },
+  "warehouse": {
+    "items": {
+      "cai_examples": 6,
+      "cases": 74,
+      "code": 1000,
+      "diagnostics": 16,
+      "dialog": 1000,
+      "full300": 300,
+      "general01": 108,
+      "general07": 40,
+      "math": 1000,
+      "math05": 48,
+      "quick60": 60,
+      "seeds": 500,
+      "skills12": 120,
+      "thinking04": 24
+    },
+    "sources": 31,
+    "candidate_groups": 3215,
+    "review_count": 0,
+    "flags": {
+      "unreviewed": 3840,
+      "rights_pending": 3340
+    },
+    "training": 0
+  }
+}
