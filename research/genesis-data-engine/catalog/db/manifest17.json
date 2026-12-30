@@ -1,0 +1,16 @@
+[
+  {
+    "name": "func-calling.json",
+    "url": "https://huggingface.co/datasets/NousResearch/hermes-function-calling-v1/resolve/dae3e1d28cfbcf4b915c04ea1e072030529b4bda/func-calling.json",
+    "sha256": "769478035a886678d525d057ea66e3fd1e247f43e35c8d6d7cc866e080b6742b",
+    "tag": "apache-2.0",
+    "train_allowed": false
+  },
+  {
+    "name": "glaive-function-calling-v2.json",
+    "url": "https://huggingface.co/datasets/glaiveai/glaive-function-calling-v2/resolve/e7f4b6456019f5d8bcb991ef0dd67d8ff23221ac/glaive-function-calling-v2.json",
+    "sha256": "e9b5d671812b5ca2fbd7b625a37d5c99a19576c37252cdc806defe256aea6dad",
+    "tag": "apache-2.0",
+    "train_allowed": false
+  }
+]

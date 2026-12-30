@@ -1,0 +1,35 @@
+{
+  "func-calling.json": {
+    "rows": 1893,
+    "checks": {
+      "multi": 511,
+      "single": 317,
+      "parse_or_pairing": 950,
+      "contact_control_or_empty": 72,
+      "enum": 26,
+      "type": 7,
+      "no_call": 10
+    },
+    "names": 1545,
+    "ordered_name_sequences": 816
+  },
+  "glaive-function-calling-v2.json": {
+    "rows": 112960,
+    "checks": {
+      "no_call": 49742,
+      "multi": 2360,
+      "single": 7888,
+      "repeat_prompt": 49528,
+      "contact_control_or_empty": 2636,
+      "unknown_function": 25,
+      "duplicate_declaration": 351,
+      "parse_or_pairing": 158,
+      "type": 36,
+      "missing": 170,
+      "extra": 65,
+      "enum": 1
+    },
+    "names": 826,
+    "ordered_name_sequences": 1131
+  }
+}

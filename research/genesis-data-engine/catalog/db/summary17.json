@@ -1,0 +1,21 @@
+{
+  "static": {
+    "eligible": 25379,
+    "outside_scope": 6350,
+    "indirect": 445,
+    "missing_assert": 81,
+    "few_tests": 32
+  },
+  "eligible_new": 24706,
+  "runs": 1000,
+  "all_p": 999,
+  "flags": {
+    "P": 9990,
+    "T": 10
+  },
+  "sample_seconds": 70.543,
+  "distinct_call_name_sequences": 1940,
+  "call_rows": 11076,
+  "no_calls_distinct_unmatched": 34587,
+  "training_approved": 0
+}
