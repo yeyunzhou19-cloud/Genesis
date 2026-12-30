@@ -75,7 +75,7 @@ def audit(db):
                 reasons=dict(Counter(x for k in pending for x in reasons[k])),warehouse=report(db))
 
 
-def build(old,new):
+def build(old,new,extend=expand):
     if new.exists(): raise FileExistsError(new)
     with tempfile.TemporaryDirectory(dir=new.parent) as tmp:
         path=Path(tmp)/'private.db'
@@ -88,7 +88,7 @@ def build(old,new):
                 db.execute('BEGIN')
                 if db.execute("SELECT count(*) FROM item WHERE purpose='protected'").fetchone()[0]!=456:
                     raise ValueError('protected bank incomplete')
-                expand(db)
+                extend(db)
                 result=audit(db)
                 if result['warehouse']['training'] or db.execute('PRAGMA foreign_key_check').fetchall() or db.execute('PRAGMA integrity_check').fetchone()!=('ok',):
                     raise ValueError('unsafe snapshot')
