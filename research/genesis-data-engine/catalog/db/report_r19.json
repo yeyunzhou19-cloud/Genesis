@@ -1,0 +1,56 @@
+{
+  "registry": {
+    "legacy": {
+      "candidate": 3840,
+      "protected": 456
+    },
+    "addresses": {
+      "13": 800438,
+      "14": 64872,
+      "17": 45663,
+      "18": 586735,
+      "in-G19-call": 2129,
+      "in-G19-help": 6007,
+      "in-G19-mag": 35066,
+      "in-G19-mb": 360,
+      "in-G19-swe": 15283,
+      "in-G19-zh": 4496
+    },
+    "states": {
+      "conflict": 4,
+      "hold": 770751,
+      "open": 84576,
+      "pending": 705718
+    },
+    "evidence": {
+      "clarify": 6793,
+      "pilot16": 540,
+      "retry17": 1,
+      "run17": 1000,
+      "sample18": 120,
+      "static17": 32287
+    },
+    "existing_evidence": 60,
+    "files": 30,
+    "training": 0
+  },
+  "review": {
+    "shard": 6,
+    "origin": 63341,
+    "related": 2639,
+    "scenario": 16,
+    "sample": 157,
+    "training": 0,
+    "pairs": 8136,
+    "families": 48049,
+    "old_questions": 2583,
+    "different": 75,
+    "status": {
+      "unseen": 157
+    },
+    "anchor": {
+      "raw_only": 443,
+      "registered": 2196
+    }
+  }
+}
