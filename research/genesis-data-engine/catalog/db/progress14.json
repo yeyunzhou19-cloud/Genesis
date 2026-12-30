@@ -1,0 +1,50 @@
+{
+  "数学与科学推理": {
+    "target": 200000,
+    "pilot": 120,
+    "review": {
+      "待补审": 120
+    },
+    "train_allowed": false
+  },
+  "编程与软件工程": {
+    "target": 200000,
+    "pilot": 120,
+    "review": {
+      "待补审": 120
+    },
+    "train_allowed": false
+  },
+  "Agent 工具调用": {
+    "target": 150000,
+    "pilot": 90,
+    "review": {
+      "待补审": 90
+    },
+    "train_allowed": false
+  },
+  "长上下文理解": {
+    "target": 100000,
+    "pilot": 60,
+    "review": {
+      "待补审": 60
+    },
+    "train_allowed": false
+  },
+  "中文表达与人文知识": {
+    "target": 250000,
+    "pilot": 150,
+    "review": {
+      "待补审": 150
+    },
+    "train_allowed": false
+  },
+  "宪法、价值判断与决策能力": {
+    "target": 100000,
+    "pilot": 60,
+    "review": {
+      "待补审": 60
+    },
+    "train_allowed": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "math": {
+    "rows": 72441,
+    "counts": {
+      "existing": 1276,
+      "numeric_agreement": 32425,
+      "not_comparable": 24207,
+      "no_unique_box": 8955,
+      "numeric_difference": 1416,
+      "repeat": 4117,
+      "risk": 45
+    }
+  },
+  "code": {
+    "rows": 100000,
+    "counts": {
+      "score_not_one": 63215,
+      "existing": 1024,
+      "risk": 3145,
+      "reported_pass": 32287,
+      "few_distinct_tests": 60,
+      "repeat": 269
+    }
+  }
+}
