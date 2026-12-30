@@ -1,0 +1,29 @@
+{
+  "legacy": {
+    "candidate": 3840,
+    "protected": 456
+  },
+  "addresses": {
+    "13": 800438,
+    "14": 64872,
+    "17": 45663,
+    "18": 586735
+  },
+  "states": {
+    "conflict": 4,
+    "hold": 770391,
+    "open": 84576,
+    "pending": 642737
+  },
+  "evidence": {
+    "clarify": 6793,
+    "pilot16": 540,
+    "retry17": 1,
+    "run17": 1000,
+    "sample18": 120,
+    "static17": 32287
+  },
+  "existing_evidence": 60,
+  "files": 24,
+  "training": 0
+}
