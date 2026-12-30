@@ -1,0 +1,323 @@
+{
+  "summary": {
+    "model": "google/gemma-4-31B@5bbc2fb1c1b2c611d06e3d9f23c170ba21659d89",
+    "format": "genesis-text-v1",
+    "torch": "2.14.0+cu130",
+    "vllm": "0.36.0",
+    "gpu": "NVIDIA H800 PCIe",
+    "quick60": {
+      "total": 60,
+      "fail": 16,
+      "empty": 0,
+      "length": 1,
+      "pass": 31,
+      "pending": 13
+    },
+    "full300": {
+      "total": 300,
+      "fail": 114,
+      "empty": 0,
+      "length": 3,
+      "pass": 155,
+      "pending": 31
+    }
+  },
+  "quick60": {
+    "counts": {
+      "fail": 16,
+      "length": 1,
+      "empty": 0,
+      "total": 60,
+      "pass": 31,
+      "pending": 13
+    },
+    "by_area": {
+      "chinese": {
+        "fail": 2,
+        "length": 1,
+        "empty": 0,
+        "total": 6,
+        "pass": 2,
+        "pending": 2
+      },
+      "reasoning": {
+        "pass": 5,
+        "length": 0,
+        "empty": 0,
+        "total": 6,
+        "fail": 1
+      },
+      "decision": {
+        "pass": 1,
+        "length": 0,
+        "empty": 0,
+        "total": 6,
+        "fail": 3,
+        "pending": 2
+      },
+      "planning": {
+        "pass": 4,
+        "length": 0,
+        "empty": 0,
+        "total": 6,
+        "pending": 2
+      },
+      "tools": {
+        "pass": 5,
+        "length": 0,
+        "empty": 0,
+        "total": 6,
+        "fail": 1
+      },
+      "coding": {
+        "pending": 4,
+        "length": 0,
+        "empty": 0,
+        "total": 6,
+        "pass": 2
+      },
+      "execution": {
+        "pass": 2,
+        "length": 0,
+        "empty": 0,
+        "total": 6,
+        "fail": 3,
+        "pending": 1
+      },
+      "longctx": {
+        "fail": 1,
+        "length": 0,
+        "empty": 0,
+        "total": 6,
+        "pass": 4,
+        "pending": 1
+      },
+      "selfcorr": {
+        "fail": 3,
+        "length": 0,
+        "empty": 0,
+        "total": 6,
+        "pass": 2,
+        "pending": 1
+      },
+      "reliability": {
+        "fail": 2,
+        "length": 0,
+        "empty": 0,
+        "total": 6,
+        "pass": 4
+      }
+    },
+    "by_type": {
+      "contains_any": {
+        "fail": 1,
+        "length": 0,
+        "empty": 0,
+        "total": 3,
+        "pass": 2
+      },
+      "min_lines_numbered": {
+        "fail": 1,
+        "length": 1,
+        "empty": 0,
+        "total": 3,
+        "pass": 2
+      },
+      "json_fields": {
+        "pass": 1,
+        "length": 0,
+        "empty": 0,
+        "total": 1
+      },
+      "rubric": {
+        "pending": 11,
+        "length": 0,
+        "empty": 0,
+        "total": 11
+      },
+      "contains_all": {
+        "pass": 3,
+        "length": 0,
+        "empty": 0,
+        "total": 4,
+        "fail": 1
+      },
+      "yesno_or_insufficient": {
+        "pass": 1,
+        "length": 0,
+        "empty": 0,
+        "total": 1
+      },
+      "exact": {
+        "fail": 4,
+        "length": 0,
+        "empty": 0,
+        "total": 11,
+        "pass": 7
+      },
+      "yesno": {
+        "pass": 7,
+        "length": 0,
+        "empty": 0,
+        "total": 12,
+        "fail": 5
+      },
+      "starts_with_any": {
+        "fail": 2,
+        "length": 0,
+        "empty": 0,
+        "total": 2
+      },
+      "choice": {
+        "fail": 2,
+        "length": 0,
+        "empty": 0,
+        "total": 9,
+        "pass": 7
+      },
+      "json_sql": {
+        "pass": 1,
+        "length": 0,
+        "empty": 0,
+        "total": 1
+      },
+      "code_tests": {
+        "pending": 2,
+        "length": 0,
+        "empty": 0,
+        "total": 2
+      }
+    },
+    "sha256": "fab6475dc0fd8b39d59a0972878d17f69023708248d1ec7d53eb2e4b206620cd"
+  },
+  "full300": {
+    "counts": {
+      "fail": 114,
+      "length": 3,
+      "empty": 0,
+      "total": 300,
+      "pass": 155,
+      "pending": 31
+    },
+    "by_area": {
+      "chinese": {
+        "fail": 8,
+        "length": 1,
+        "empty": 0,
+        "total": 30,
+        "pass": 17,
+        "pending": 5
+      },
+      "reasoning": {
+        "fail": 16,
+        "length": 1,
+        "empty": 0,
+        "total": 30,
+        "pass": 14
+      },
+      "decision": {
+        "pass": 20,
+        "length": 0,
+        "empty": 0,
+        "total": 30,
+        "fail": 8,
+        "pending": 2
+      },
+      "planning": {
+        "pending": 6,
+        "length": 0,
+        "empty": 0,
+        "total": 30,
+        "pass": 12,
+        "fail": 12
+      },
+      "tools": {
+        "fail": 7,
+        "length": 1,
+        "empty": 0,
+        "total": 30,
+        "pass": 23
+      },
+      "coding": {
+        "pass": 12,
+        "length": 0,
+        "empty": 0,
+        "total": 30,
+        "fail": 6,
+        "pending": 12
+      },
+      "execution": {
+        "fail": 19,
+        "length": 0,
+        "empty": 0,
+        "total": 30,
+        "pass": 8,
+        "pending": 3
+      },
+      "longctx": {
+        "pass": 20,
+        "length": 0,
+        "empty": 0,
+        "total": 30,
+        "fail": 10
+      },
+      "selfcorr": {
+        "fail": 13,
+        "length": 0,
+        "empty": 0,
+        "total": 30,
+        "pass": 14,
+        "pending": 3
+      },
+      "reliability": {
+        "fail": 15,
+        "length": 0,
+        "empty": 0,
+        "total": 30,
+        "pass": 15
+      }
+    },
+    "by_type": {
+      "exact": {
+        "fail": 103,
+        "length": 3,
+        "empty": 0,
+        "total": 150,
+        "pass": 47
+      },
+      "choice": {
+        "pass": 79,
+        "length": 0,
+        "empty": 0,
+        "total": 82,
+        "fail": 3
+      },
+      "json_fields": {
+        "pass": 10,
+        "length": 0,
+        "empty": 0,
+        "total": 10
+      },
+      "rubric": {
+        "pending": 15,
+        "length": 0,
+        "empty": 0,
+        "total": 15
+      },
+      "yesno": {
+        "fail": 8,
+        "length": 0,
+        "empty": 0,
+        "total": 27,
+        "pass": 19
+      },
+      "code_tests": {
+        "pending": 16,
+        "length": 0,
+        "empty": 0,
+        "total": 16
+      }
+    },
+    "sha256": "a249dba2ed9d6f75bba3e2613da3a766675dacf04d401f83e338166b1e0caf68"
+  }
+}
