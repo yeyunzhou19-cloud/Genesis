@@ -1,0 +1,479 @@
+[
+  {
+    "id": "OpenAssistant/oasst1",
+    "status": "review",
+    "train_allowed": false,
+    "license": "apache-2.0",
+    "url": "https://huggingface.co/datasets/OpenAssistant/oasst1",
+    "revision": "fdf72ae0827c1cda404aff25b6603abec9e3399b",
+    "gated": false,
+    "files": 11,
+    "train_examples": [
+      "data/train-00000-of-00001-b42a775f407cee45.parquet"
+    ],
+    "metadata": "ok"
+  },
+  {
+    "id": "AI-MO/NuminaMath-TIR",
+    "status": "review",
+    "train_allowed": false,
+    "license": "apache-2.0",
+    "url": "https://huggingface.co/datasets/AI-MO/NuminaMath-TIR",
+    "revision": "77a91d7b7a1a98ac4b1beb7d86c09d156b935dcd",
+    "gated": false,
+    "files": 4,
+    "train_examples": [
+      "data/train-00000-of-00001.parquet"
+    ],
+    "metadata": "ok"
+  },
+  {
+    "id": "nvidia/OpenCodeInstruct",
+    "status": "review",
+    "train_allowed": false,
+    "license": "cc-by-4.0",
+    "url": "https://huggingface.co/datasets/nvidia/OpenCodeInstruct",
+    "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+    "gated": false,
+    "files": 52,
+    "train_examples": [
+      "data/train-00000-of-00050.parquet",
+      "data/train-00001-of-00050.parquet"
+    ],
+    "metadata": "ok"
+  },
+  {
+    "id": "databricks/databricks-dolly-15k",
+    "status": "hold",
+    "train_allowed": false,
+    "license": "cc-by-sa-3.0",
+    "url": "https://huggingface.co/datasets/databricks/databricks-dolly-15k",
+    "revision": "bdd27f4d94b9c1f951818a7da7fd7aeea5dbff1a",
+    "gated": false,
+    "files": 3,
+    "train_examples": [],
+    "metadata": "ok"
+  },
+  {
+    "id": "HuggingFaceTB/smol-smoltalk",
+    "status": "hold",
+    "train_allowed": false,
+    "license": "apache-2.0",
+    "url": "https://huggingface.co/datasets/HuggingFaceTB/smol-smoltalk",
+    "revision": "f73fe857d519ff6ac5af2ea67c4d3834da7b8bcc",
+    "gated": false,
+    "files": 7,
+    "train_examples": [
+      "data/train-00000-of-00004.parquet",
+      "data/train-00001-of-00004.parquet"
+    ],
+    "metadata": "ok"
+  },
+  {
+    "id": "allenai/tulu-3-sft-mixture",
+    "status": "hold",
+    "train_allowed": false,
+    "license": "odc-by",
+    "url": "https://huggingface.co/datasets/allenai/tulu-3-sft-mixture",
+    "revision": "b14afda60f1bbebe55d5d2fa1e4df5042f97f8be",
+    "gated": false,
+    "files": 8,
+    "train_examples": [
+      "data/train-00000-of-00006.parquet",
+      "data/train-00001-of-00006.parquet"
+    ],
+    "metadata": "ok"
+  },
+  {
+    "id": "m-a-p/COIG-CQIA",
+    "status": "hold",
+    "train_allowed": false,
+    "license": null,
+    "url": "https://huggingface.co/datasets/m-a-p/COIG-CQIA",
+    "revision": "8b55868c6168adf86c30e7ca0f782cca1c514297",
+    "gated": false,
+    "files": 51,
+    "train_examples": [],
+    "metadata": "ok"
+  },
+  {
+    "id": "BelleGroup/train_0.5M_CN",
+    "status": "hold",
+    "train_allowed": false,
+    "license": "gpl-3.0",
+    "url": "https://huggingface.co/datasets/BelleGroup/train_0.5M_CN",
+    "revision": "29c35e9b56c7fc91f04a613ed33896f7a19bad54",
+    "gated": false,
+    "files": 3,
+    "train_examples": [],
+    "metadata": "ok"
+  },
+  {
+    "id": "BAAI/Infinity-Instruct",
+    "status": "hold",
+    "train_allowed": false,
+    "license": "cc-by-sa-4.0",
+    "url": "https://huggingface.co/datasets/BAAI/Infinity-Instruct",
+    "revision": "bddc39a8feadbd679c30623197f4e736b7e75b48",
+    "gated": "auto",
+    "files": 229,
+    "train_examples": [
+      "0625/train-00000-of-00007.parquet",
+      "0625/train-00001-of-00007.parquet"
+    ],
+    "metadata": "ok"
+  },
+  {
+    "id": "nvidia/Nemotron-Math-v2",
+    "status": "hold",
+    "train_allowed": false,
+    "license": [
+      "cc-by-4.0",
+      "cc-by-sa-4.0"
+    ],
+    "url": "https://huggingface.co/datasets/nvidia/Nemotron-Math-v2",
+    "revision": "4663e4d91f5e17e37fd0e2bee867716db8f63920",
+    "gated": false,
+    "files": 13,
+    "train_examples": [],
+    "metadata": "ok"
+  },
+  {
+    "id": "Salesforce/xlam-function-calling-60k",
+    "status": "hold",
+    "train_allowed": false,
+    "license": "cc-by-4.0",
+    "url": "https://huggingface.co/datasets/Salesforce/xlam-function-calling-60k",
+    "revision": "26d14ebfe18b1f7b524bd39b404b50af5dc97866",
+    "gated": "auto",
+    "files": 6,
+    "train_examples": [],
+    "metadata": "ok"
+  },
+  {
+    "id": "google-research-datasets/go_emotions",
+    "status": "hold",
+    "train_allowed": false,
+    "license": [
+      "apache-2.0"
+    ],
+    "url": "https://huggingface.co/datasets/google-research-datasets/go_emotions",
+    "revision": "add492243ff905527e67aeb8b80c082af02207c3",
+    "gated": false,
+    "files": 6,
+    "train_examples": [
+      "raw/train-00000-of-00001.parquet",
+      "simplified/train-00000-of-00001.parquet"
+    ],
+    "metadata": "ok"
+  },
+  {
+    "id": "HuggingFaceH4/ultrafeedback_binarized",
+    "status": "hold",
+    "train_allowed": false,
+    "license": "mit",
+    "url": "https://huggingface.co/datasets/HuggingFaceH4/ultrafeedback_binarized",
+    "revision": "3949bf5f8c17c394422ccfab0c31ea9c20bdeb85",
+    "gated": false,
+    "files": 9,
+    "train_examples": [
+      "data/train_gen-00000-of-00001.parquet",
+      "data/train_prefs-00000-of-00001.parquet"
+    ],
+    "metadata": "ok"
+  },
+  {
+    "id": "HuggingFaceH4/ultrachat_200k",
+    "status": "hold",
+    "train_allowed": false,
+    "license": "mit",
+    "url": "https://huggingface.co/datasets/HuggingFaceH4/ultrachat_200k",
+    "revision": "8049631c405ae6576f93f445c6b8166f76f5505a",
+    "gated": false,
+    "files": 10,
+    "train_examples": [
+      "data/train_gen-00000-of-00003-a6c9fb894be3e50b.parquet",
+      "data/train_gen-00001-of-00003-d6a0402e417f35ca.parquet"
+    ],
+    "metadata": "ok"
+  },
+  {
+    "id": "HuggingFaceH4/Multilingual-Thinking",
+    "status": "hold",
+    "train_allowed": false,
+    "license": "apache-2.0",
+    "url": "https://huggingface.co/datasets/HuggingFaceH4/Multilingual-Thinking",
+    "revision": "f423949d2726f5a5633ea10ac45bc1ea1e0de6e7",
+    "gated": false,
+    "files": 3,
+    "train_examples": [
+      "data/train-00000-of-00001.parquet"
+    ],
+    "metadata": "ok"
+  },
+  {
+    "id": "PleIAs/common_corpus",
+    "status": "hold",
+    "train_allowed": false,
+    "license": null,
+    "url": "https://huggingface.co/datasets/PleIAs/common_corpus",
+    "revision": "41a168bb09f9f77ab1161c1ad2dd6c82b0172d0b",
+    "gated": false,
+    "files": 10020,
+    "train_examples": [],
+    "metadata": "ok"
+  },
+  {
+    "id": "HuggingFaceH4/no_robots",
+    "status": "exclude",
+    "train_allowed": false,
+    "license": "cc-by-nc-4.0",
+    "url": "https://huggingface.co/datasets/HuggingFaceH4/no_robots",
+    "revision": "e6f9a4ac5c37faeb744ba9ecf0473184d7f8105b",
+    "gated": false,
+    "files": 6,
+    "train_examples": [
+      "data/train-00000-of-00001.parquet",
+      "data/train_sft-00000-of-00001.parquet"
+    ],
+    "metadata": "ok"
+  },
+  {
+    "id": "allenai/sciq",
+    "status": "exclude",
+    "train_allowed": false,
+    "license": [
+      "cc-by-nc-3.0"
+    ],
+    "url": "https://huggingface.co/datasets/allenai/sciq",
+    "revision": "2c94ad3e1aafab77146f384e23536f97a4849815",
+    "gated": false,
+    "files": 5,
+    "train_examples": [
+      "data/train-00000-of-00001.parquet"
+    ],
+    "metadata": "ok"
+  },
+  {
+    "id": "openai/gsm8k",
+    "status": "eval",
+    "train_allowed": false,
+    "license": [
+      "mit"
+    ],
+    "url": "https://huggingface.co/datasets/openai/gsm8k",
+    "revision": "740312add88f781978c0658806c59bc2815b9866",
+    "gated": false,
+    "files": 7,
+    "train_examples": [
+      "main/train-00000-of-00001.parquet",
+      "socratic/train-00000-of-00001.parquet"
+    ],
+    "metadata": "ok"
+  },
+  {
+    "id": "openai/openai_humaneval",
+    "status": "eval",
+    "train_allowed": false,
+    "license": [
+      "mit"
+    ],
+    "url": "https://huggingface.co/datasets/openai/openai_humaneval",
+    "revision": "7dce6050a7d6d172f3cc5c32aa97f52fa1a2e544",
+    "gated": false,
+    "files": 3,
+    "train_examples": [],
+    "metadata": "ok"
+  },
+  {
+    "id": "allenai/ai2_arc",
+    "status": "eval",
+    "train_allowed": false,
+    "license": [
+      "cc-by-sa-4.0"
+    ],
+    "url": "https://huggingface.co/datasets/allenai/ai2_arc",
+    "revision": "210d026faf9955653af8916fad021475a3f00453",
+    "gated": false,
+    "files": 8,
+    "train_examples": [
+      "ARC-Challenge/train-00000-of-00001.parquet",
+      "ARC-Easy/train-00000-of-00001.parquet"
+    ],
+    "metadata": "ok"
+  },
+  {
+    "id": "google-research-datasets/mbpp",
+    "status": "evaluation_only",
+    "train_allowed": false,
+    "license": [
+      "cc-by-4.0"
+    ],
+    "url": "https://huggingface.co/datasets/google-research-datasets/mbpp",
+    "revision": "4bb6404fdc6cacfda99d4ac4205087b89d32030c",
+    "gated": false,
+    "files": 10,
+    "train_examples": [
+      "full/train-00000-of-00001.parquet",
+      "sanitized/train-00000-of-00001.parquet"
+    ],
+    "metadata": "ok"
+  },
+  {
+    "id": "google/IFEval",
+    "status": "evaluation_only",
+    "train_allowed": false,
+    "license": "apache-2.0",
+    "url": "https://huggingface.co/datasets/google/IFEval",
+    "revision": "966cd89545d6b6acfd7638bc708b98261ca58e84",
+    "gated": false,
+    "files": 3,
+    "train_examples": [],
+    "metadata": "ok"
+  },
+  {
+    "id": "tau/commonsense_qa",
+    "status": "evaluation_only",
+    "train_allowed": false,
+    "license": [
+      "mit"
+    ],
+    "url": "https://huggingface.co/datasets/tau/commonsense_qa",
+    "revision": "94630fe30dad47192a8546eb75f094926d47e155",
+    "gated": false,
+    "files": 5,
+    "train_examples": [
+      "data/train-00000-of-00001.parquet"
+    ],
+    "metadata": "ok"
+  },
+  {
+    "id": "facebook/flores",
+    "status": "evaluation_only",
+    "train_allowed": false,
+    "license": [
+      "cc-by-sa-4.0"
+    ],
+    "url": "https://huggingface.co/datasets/facebook/flores",
+    "revision": "71abf77d8b7beb5cfef59898d6b24d92ab7654fc",
+    "gated": "auto",
+    "files": 1224,
+    "train_examples": [],
+    "metadata": "ok"
+  },
+  {
+    "id": "openai/gdpval",
+    "status": "evaluation_only",
+    "train_allowed": false,
+    "license": null,
+    "url": "https://huggingface.co/datasets/openai/gdpval",
+    "revision": "11e7900cdcac61bc4daf59e65feb238acda98fbf",
+    "gated": false,
+    "files": 552,
+    "train_examples": [
+      "data/train-00000-of-00001.parquet",
+      "deliverable_files/c487b5a45b1112538090c5a67635cb41/training requests final.pdf"
+    ],
+    "metadata": "ok"
+  },
+  {
+    "id": "google-research-datasets/tydiqa",
+    "status": "evaluation_only",
+    "train_allowed": false,
+    "license": [
+      "apache-2.0"
+    ],
+    "url": "https://huggingface.co/datasets/google-research-datasets/tydiqa",
+    "revision": "da78f23f9119363459acbaf46bf89426ff26c259",
+    "gated": false,
+    "files": 17,
+    "train_examples": [
+      "primary_task/train-00000-of-00012.parquet",
+      "primary_task/train-00001-of-00012.parquet"
+    ],
+    "metadata": "ok"
+  },
+  {
+    "id": "CohereForAI/aya_dataset",
+    "status": "hold",
+    "train_allowed": false,
+    "license": "apache-2.0",
+    "url": "https://huggingface.co/datasets/CohereForAI/aya_dataset",
+    "revision": "f9ea04583f02a8f86404ff6c58bf75fe637df8a2",
+    "gated": false,
+    "files": 6,
+    "train_examples": [
+      "data/train-00000-of-00001.parquet",
+      "demographics/train-00000-of-00001.parquet"
+    ],
+    "metadata": "ok"
+  },
+  {
+    "id": "allenai/WildChat-1M",
+    "status": "hold",
+    "train_allowed": false,
+    "license": "odc-by",
+    "url": "https://huggingface.co/datasets/allenai/WildChat-1M",
+    "revision": "f12f35c1a0a6084770f68fa40a6167d36b1984e1",
+    "gated": false,
+    "files": 17,
+    "train_examples": [
+      "data/train-00000-of-00014.parquet",
+      "data/train-00001-of-00014.parquet"
+    ],
+    "metadata": "ok"
+  },
+  {
+    "id": "google-research-datasets/natural_questions",
+    "status": "hold",
+    "train_allowed": false,
+    "license": [
+      "cc-by-sa-3.0"
+    ],
+    "url": "https://huggingface.co/datasets/google-research-datasets/natural_questions",
+    "revision": "e8103d566bef4154c2c12b17c6095ec5275840cc",
+    "gated": false,
+    "files": 303,
+    "train_examples": [
+      "default/train-00000-of-00287.parquet",
+      "default/train-00001-of-00287.parquet"
+    ],
+    "metadata": "ok"
+  },
+  {
+    "id": "github:exercism/problem-specifications",
+    "status": "hold",
+    "train_allowed": false,
+    "license": "MIT",
+    "url": "https://github.com/exercism/problem-specifications",
+    "branch": "main",
+    "metadata": "ok"
+  },
+  {
+    "id": "github:mledoze/countries",
+    "status": "hold",
+    "train_allowed": false,
+    "license": "ODbL-1.0",
+    "url": "https://github.com/mledoze/countries",
+    "branch": "master",
+    "metadata": "ok"
+  },
+  {
+    "id": "github:unicode-org/cldr-json",
+    "status": "hold",
+    "train_allowed": false,
+    "license": "NOASSERTION",
+    "url": "https://github.com/unicode-org/cldr-json",
+    "branch": "main",
+    "metadata": "ok"
+  },
+  {
+    "id": "github:github/gitignore",
+    "status": "hold",
+    "train_allowed": false,
+    "license": "CC0-1.0",
+    "url": "https://github.com/github/gitignore",
+    "branch": "main",
+    "metadata": "ok"
+  }
+]
