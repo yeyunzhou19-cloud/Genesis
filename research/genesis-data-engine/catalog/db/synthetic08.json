@@ -1,0 +1,62 @@
+{
+  "synthetic_only": true,
+  "summary": {
+    "grades": {
+      "A": 80,
+      "B": 640,
+      "C": 1500
+    },
+    "reasons": {},
+    "warehouse": {
+      "items": {
+        "cai_examples": 6,
+        "cases": 74,
+        "code": 500,
+        "diagnostics": 16,
+        "dialog": 500,
+        "full300": 300,
+        "general01": 108,
+        "general07": 40,
+        "math": 500,
+        "math05": 48,
+        "quick60": 60,
+        "seeds": 500,
+        "thinking04": 24
+      },
+      "sources": 31,
+      "candidate_groups": 1713,
+      "review_count": 0,
+      "flags": {
+        "unreviewed": 2220,
+        "rights_pending": 1720
+      },
+      "training": 0
+    }
+  },
+  "intake": {
+    "dialog": {
+      "added": 500
+    },
+    "math": {
+      "added": 500,
+      "seen_group": 1,
+      "sensitive_or_control": 1,
+      "echo": 2
+    },
+    "code": {
+      "added": 500,
+      "source_filter": 1
+    },
+    "sample": {
+      "code-0": 17,
+      "code-1": 17,
+      "code-2": 17,
+      "dialog-0": 17,
+      "dialog-1": 17,
+      "dialog-2": 17,
+      "math-0": 17,
+      "math-1": 17,
+      "math-2": 17
+    }
+  }
+}
