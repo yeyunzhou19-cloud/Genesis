@@ -1,0 +1,83 @@
+[
+  {
+    "id": "google-research-datasets/mbpp",
+    "url": "https://huggingface.co/datasets/google-research-datasets/mbpp",
+    "license_tag": "CC-BY-4.0",
+    "note": "974 Python tasks; reserve tests and check attribution",
+    "status": "evaluation_only",
+    "revision": null,
+    "train_allowed": false
+  },
+  {
+    "id": "google/IFEval",
+    "url": "https://huggingface.co/datasets/google/IFEval",
+    "license_tag": "Apache-2.0",
+    "note": "541 constraints; reserve train as evaluation",
+    "status": "evaluation_only",
+    "revision": null,
+    "train_allowed": false
+  },
+  {
+    "id": "tau/commonsense_qa",
+    "url": "https://huggingface.co/datasets/tau/commonsense_qa",
+    "license_tag": "MIT",
+    "note": "9.74k train; check answer artifacts",
+    "status": "evaluation_only",
+    "revision": null,
+    "train_allowed": false
+  },
+  {
+    "id": "facebook/flores",
+    "url": "https://huggingface.co/datasets/facebook/flores",
+    "license_tag": "CC-BY-SA-4.0",
+    "note": "200 languages; translation alignment and attribution",
+    "status": "evaluation_only",
+    "revision": null,
+    "train_allowed": false
+  },
+  {
+    "id": "openai/gdpval",
+    "url": "https://huggingface.co/datasets/openai/gdpval",
+    "license_tag": "unknown",
+    "note": "220 tasks; verify file rights before evaluation",
+    "status": "evaluation_only",
+    "revision": null,
+    "train_allowed": false
+  },
+  {
+    "id": "google-research-datasets/tydiqa",
+    "url": "https://huggingface.co/datasets/google-research-datasets/tydiqa",
+    "license_tag": "Apache-2.0",
+    "note": "167k primary train; check passage alignment",
+    "status": "evaluation_only",
+    "revision": null,
+    "train_allowed": false
+  },
+  {
+    "id": "CohereForAI/aya_dataset",
+    "url": "https://huggingface.co/datasets/CohereForAI/aya_dataset",
+    "license_tag": "Apache-2.0",
+    "note": "202k train; first sample multilingual instructions after upstream rights and length checks",
+    "status": "hold",
+    "revision": null,
+    "train_allowed": false
+  },
+  {
+    "id": "allenai/WildChat-1M",
+    "url": "https://huggingface.co/datasets/allenai/WildChat-1M",
+    "license_tag": "ODC-BY",
+    "note": "838k conversations; quarantine for privacy and provider terms",
+    "status": "hold",
+    "revision": null,
+    "train_allowed": false
+  },
+  {
+    "id": "google-research-datasets/natural_questions",
+    "url": "https://huggingface.co/datasets/google-research-datasets/natural_questions",
+    "license_tag": "CC-BY-SA-3.0",
+    "note": "307k train; Wikipedia provenance, attribution and share-alike review",
+    "status": "hold",
+    "revision": null,
+    "train_allowed": false
+  }
+]

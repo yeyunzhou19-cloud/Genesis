@@ -1,0 +1,27 @@
+{
+  "grades": {
+    "A": 80,
+    "B": 552
+  },
+  "reasons": {},
+  "warehouse": {
+    "candidate_groups": 200,
+    "flags": {
+      "rights_pending": 132,
+      "unreviewed": 632
+    },
+    "items": {
+      "cai_examples": 6,
+      "cases": 74,
+      "diagnostics": 16,
+      "full300": 300,
+      "general01": 108,
+      "quick60": 60,
+      "seeds": 500,
+      "thinking04": 24
+    },
+    "review_count": 0,
+    "sources": 31,
+    "training": 0
+  }
+}
