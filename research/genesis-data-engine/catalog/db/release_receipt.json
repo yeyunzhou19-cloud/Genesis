@@ -1,0 +1,123 @@
+{
+  "sha256": "3920bb45a7c67087ac5e575ca34766c7a1ac1ffa3cab79dfeb8ab6f36770f970",
+  "report": {
+    "version": "89ecc1e53f4d31ef502c4fde3fab5203176637b362d96feecf048051f09effd7",
+    "addresses": 1561049,
+    "grades": {
+      "excluded": 855331,
+      "review_first": 778,
+      "unverified": 564448,
+      "partial_check": 139380,
+      "tests_passed": 1112
+    },
+    "zh": {
+      "rows": 109,
+      "groups": 65,
+      "r22": 67,
+      "new": 19,
+      "derived": 10,
+      "consecutive": 14
+    },
+    "by_reason": {
+      "conflict": 4,
+      "different_preference": 61,
+      "entity_span_only": 4387,
+      "exact_span": 96768,
+      "hold": 770751,
+      "incomplete_tests": 5,
+      "no_local_verification": 6861,
+      "not_independently_checked": 533881,
+      "numeric_agreement": 32424,
+      "open": 84576,
+      "similar_code": 603,
+      "static_only": 23706,
+      "substring": 5801,
+      "ten_tests": 1112,
+      "zh_review": 109
+    },
+    "restrictions": [
+      "no_released_records",
+      "no_independent_opinions_on_locked_review_snapshot",
+      "rights_privacy_and_holdout_not_signed_off",
+      "no_approved_model_template_or_token_budget"
+    ],
+    "training_ready": false,
+    "baseline": {
+      "target": 1000000,
+      "weights": {
+        "chinese": 20,
+        "code": 20,
+        "constitution": 10,
+        "long": 10,
+        "science": 25,
+        "tools": 15
+      },
+      "allocation": {
+        "chinese": {
+          "target": 200000,
+          "sft_review": 31745,
+          "preference_review": 0,
+          "priority": 109,
+          "approved": 0,
+          "sft_inventory_gap": 168255,
+          "approval_gap": 200000
+        },
+        "code": {
+          "target": 200000,
+          "sft_review": 56317,
+          "preference_review": 0,
+          "priority": 608,
+          "approved": 0,
+          "sft_inventory_gap": 143683,
+          "approval_gap": 200000
+        },
+        "constitution": {
+          "target": 100000,
+          "sft_review": 0,
+          "preference_review": 0,
+          "priority": 0,
+          "approved": 0,
+          "sft_inventory_gap": 100000,
+          "approval_gap": 100000
+        },
+        "long": {
+          "target": 100000,
+          "sft_review": 3010,
+          "preference_review": 0,
+          "priority": 0,
+          "approved": 0,
+          "sft_inventory_gap": 96990,
+          "approval_gap": 100000
+        },
+        "science": {
+          "target": 250000,
+          "sft_review": 287964,
+          "preference_review": 0,
+          "priority": 0,
+          "approved": 0,
+          "sft_inventory_gap": 0,
+          "approval_gap": 250000
+        },
+        "tools": {
+          "target": 150000,
+          "sft_review": 82932,
+          "preference_review": 2129,
+          "priority": 61,
+          "approved": 0,
+          "sft_inventory_gap": 67068,
+          "approval_gap": 150000
+        },
+        "unassigned": {
+          "target": 0,
+          "sft_review": 234836,
+          "preference_review": 6007,
+          "priority": 0,
+          "approved": 0,
+          "sft_inventory_gap": 0,
+          "approval_gap": 0
+        }
+      },
+      "approved": 0
+    }
+  }
+}
