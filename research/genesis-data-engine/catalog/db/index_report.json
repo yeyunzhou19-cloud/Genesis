@@ -1,0 +1,52 @@
+{
+  "snapshot": {
+    "evidence": {
+      "zh": 4496,
+      "nearest": 512,
+      "probe": 477,
+      "triage": 2491,
+      "pair": 42032,
+      "overlaps": 0,
+      "training": 0,
+      "derived_priority": 9,
+      "unique_pair_endpoints": 37464,
+      "pair_groups": 10116,
+      "pair_endpoints_matching": 0,
+      "probe_with_peer": 424,
+      "priority_groups": {
+        "1": 4,
+        "2": 20,
+        "3": 4,
+        "4": 18,
+        "5": 2445
+      },
+      "priority_rows": {
+        "1": 8,
+        "2": 40,
+        "3": 8,
+        "4": 34
+      }
+    },
+    "addresses": 1561049,
+    "sources": 30,
+    "exact_matches": 1561049,
+    "partition_dry_run": {
+      "checked": 47005,
+      "groups": 12607,
+      "train_allowed": false
+    },
+    "blocked_split_fixtures": 3
+  },
+  "synthetic": {
+    "synthetic_only": true,
+    "rows": 10000000,
+    "segments": 10,
+    "segment_bytes": 469635072,
+    "build_seconds": 49.608,
+    "reopen_verify_seconds": 2.964,
+    "hits": 1000,
+    "misses": 1000,
+    "warm_hit_median_ms": 0.0663,
+    "warm_hit_p95_ms": 0.1937
+  }
+}
