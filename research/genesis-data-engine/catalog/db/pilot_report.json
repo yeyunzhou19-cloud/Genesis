@@ -1,0 +1,27 @@
+{
+  "inputs": {
+    "Registry-R19": "d065434c82ff38e7827414b7ef286bd98ba59c8ece0813f0c6c8895c3c7236e5",
+    "ReleasePlan-R22": "62b7eccb4d0180d209070aa79001e4308698bb620828ff011de8fca88cdacf57",
+    "Candidates-23": "607f5b8463567996279a4ebaadac7b230ff0f376b5f9968106625ccd4d972b2d"
+  },
+  "r23": {
+    "single_unique": 4910,
+    "multi_or_repeated": 2168,
+    "needs_reasoning_check": 3942,
+    "hold": 301
+  },
+  "registry_addresses": 1561049,
+  "released": 0,
+  "model": null,
+  "template": null,
+  "candidate": {
+    "rows": 128,
+    "families": 8,
+    "over_12000_chars": 16
+  },
+  "eval": {
+    "rows": 64,
+    "families": 4,
+    "over_12000_chars": 8
+  }
+}
