@@ -1,0 +1,7 @@
+.train/
+.serve/
+__pycache__/
+*.jsonl
+*.db*
+*.safetensors
+.env*
